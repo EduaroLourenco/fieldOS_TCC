@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#17153A">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Controle · FieldOS</title>
+<style>
+  :root{--bg:#17153A;--card:#221F4D;--line:#34306E;--ink:#F3F1FF;--mute:#A9A4D6;--acc:#7B6CFF;--acc2:#A99FFF;--ok:#2BD4A4;--warn:#FFC24B;--bad:#FF6F59}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body{display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));gap:14px;user-select:none;-webkit-user-select:none}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--acc2)}
+  .st{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--warn)}
+  .ok .dot{background:var(--ok)}.bad .dot{background:var(--bad)}
+  /* tela de conexão */
+  #join{flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;text-align:center}
+  #join h1{font-size:22px;margin:0}
+  #join p{margin:0;color:var(--mute)}
+  #code{font:700 44px/1 ui-monospace,monospace;letter-spacing:.3em;text-align:center;width:100%;padding:18px 0 18px .3em;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--ink);outline:none}
+  #code:focus{border-color:var(--acc)}
+  .btn{appearance:none;border:0;border-radius:20px;font:700 18px/1 system-ui,sans-serif;color:#fff;background:var(--acc);padding:20px;cursor:pointer}
+  .btn:active{transform:scale(.98);filter:brightness(1.1)}
+  .err{color:var(--bad);min-height:1.4em;font-size:14px}
+  /* tela do controle */
+  #ctl{flex:1;display:none;flex-direction:column;gap:14px;min-height:0}
+  .now{background:var(--card);border-radius:20px;padding:16px 18px}
+  .now .n{font:700 13px/1 ui-monospace,monospace;color:var(--acc2);letter-spacing:.08em}
+  .now .t{font-size:20px;font-weight:700;margin-top:6px}
+  .parts{display:flex;gap:5px;margin-top:12px}
+  .parts i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+  .parts i.on{background:var(--acc2)}
+  details{background:var(--card);border-radius:20px;padding:0 18px;flex:1;min-height:0;overflow:auto}
+  details[open]{padding-bottom:16px}
+  summary{padding:14px 0;color:var(--mute);font-weight:600;cursor:pointer;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:" ▾"}details[open] summary::after{content:" ▴"}
+  #notes{white-space:pre-wrap;font-size:16px;line-height:1.5;user-select:text;-webkit-user-select:text}
+  .row{display:grid;grid-template-columns:1fr 2fr;gap:12px}
+  #prev{background:var(--card);border:2px solid var(--line)}
+  #next{font-size:24px;padding:34px 20px}
+  #step{background:transparent;border:2px solid var(--line);color:var(--mute);font-size:15px;padding:14px}
+  .hint{text-align:center;font-size:12px;color:var(--mute)}
+  .link{background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline;padding:4px}
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">Field<span>OS</span> · controle</div>
+    <div class="st" id="st"><i class="dot"></i><span id="stTxt">desconectado</span></div>
+  </div>
+
+  <section id="join">
+    <h1>Conectar à apresentação</h1>
+    <p>Digite o código que aparece no canto da tela da apresentação.</p>
+    <input id="code" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="0000">
+    <button class="btn" id="go">Conectar</button>
+    <div class="err" id="err"></div>
+  </section>
+
+  <section id="ctl">
+    <div class="now">
+      <div class="n" id="num">SLIDE — / 31</div>
+      <div class="t" id="title">aguardando…</div>
+      <div class="parts" id="parts"></div>
+    </div>
+    <details id="det"><summary>Notas do slide</summary><div id="notes"></div></details>
+    <button class="btn" id="step">mostrar a próxima parte agora</button>
+    <div class="row">
+      <button class="btn" id="prev">◀ Voltar</button>
+      <button class="btn" id="next">Próximo ▶</button>
+    </div>
+    <div class="hint">dica: deixe o celular com o brilho baixo · <button class="link" id="leave">trocar código</button></div>
+  </section>
+
+<script src="vendor/peerjs/peerjs.min.js"></script>
+<script>
+(function () {
+  var PREFIX = 'fieldos-tcc-defesa-';
+  var $ = function (id) { return document.getElementById(id); };
+  var peer, conn, code, wake, retry;
+  function peerOpts() {   // ?peerhost=host:porta só para testes com servidor próprio
+    var h = new URLSearchParams(location.search).get('peerhost'); if (!h) return { debug: 0 };
+    var p = h.split(':'); return { debug: 0, host: p[0], port: +(p[1] || 443), path: '/', secure: location.protocol === 'https:' };
+  }
+
+  function status(cls, t) { $('st').className = 'st ' + (cls || ''); $('stTxt').textContent = t; }
+  function view(ctl) { $('join').style.display = ctl ? 'none' : 'flex'; $('ctl').style.display = ctl ? 'flex' : 'none'; }
+  function buzz() { if (navigator.vibrate) navigator.vibrate(18); }
+
+  function keepAwake() {
+    if (!('wakeLock' in navigator)) return;
+    navigator.wakeLock.request('screen').then(function (w) { wake = w; }).catch(function () {});
+  }
+
+  function render(s) {
+    $('num').textContent = 'SLIDE ' + (s.n || '—') + ' / ' + s.total;
+    $('title').textContent = s.title || '';
+    $('notes').textContent = s.notes || '(sem notas)';
+    var h = '';
+    for (var i = 1; i <= s.steps; i++) h += '<i class="' + (i <= s.step ? 'on' : '') + '"></i>';
+    $('parts').innerHTML = h;
+    $('parts').style.display = s.steps ? 'flex' : 'none';
+    $('step').style.display = (!s.manual && s.steps && s.step < s.steps) ? 'block' : 'none';
+    $('next').textContent = (s.manual && s.step < s.steps) ? 'Próxima parte ▶' : 'Próximo ▶';
+  }
+
+  function connect(c) {
+    code = c;
+    try { localStorage.setItem('fieldos-rc', code); } catch (e) {}
+    $('err').textContent = '';
+    status('', 'conectando…');
+    if (!peer || peer.destroyed) {
+      peer = new Peer(peerOpts());
+      peer.on('error', function (e) {
+        if (e && e.type === 'peer-unavailable') { $('err').textContent = 'Código não encontrado. Confira o número na tela.'; view(false); status('bad', 'código não encontrado'); }
+        else { status('bad', 'sem conexão'); scheduleRetry(); }
+      });
+      peer.on('disconnected', function () { if (!peer.destroyed) peer.reconnect(); });
+      peer.on('open', function () { dial(); });
+    } else if (peer.open) dial();
+  }
+  function dial() {
+    if (conn) { try { conn.close(); } catch (e) {} }
+    conn = peer.connect(PREFIX + code, { reliable: true });
+    conn.on('open', function () {
+      clearTimeout(retry);
+      status('ok', 'conectado · ' + code); view(true); keepAwake();
+    });
+    conn.on('data', function (d) { if (d && d.t === 'state') render(d); });
+    conn.on('close', function () { status('bad', 'desconectado'); scheduleRetry(); });
+    conn.on('error', function () { status('bad', 'erro na conexão'); scheduleRetry(); });
+  }
+  function scheduleRetry() {
+    clearTimeout(retry);
+    if (!code) return;
+    retry = setTimeout(function () { connect(code); }, 2500);
+  }
+  function send(t) {
+    buzz();
+    if (conn && conn.open) conn.send({ t: t });
+    else { status('bad', 'reconectando…'); connect(code); }
+  }
+
+  $('go').onclick = function () {
+    var c = $('code').value.replace(/\D/g, '');
+    if (c.length !== 4) { $('err').textContent = 'O código tem 4 números.'; return; }
+    connect(c);
+  };
+  $('code').addEventListener('input', function () { if (this.value.replace(/\D/g, '').length === 4) $('go').click(); });
+  $('next').onclick = function () { send('next'); };
+  $('prev').onclick = function () { send('prev'); };
+  $('step').onclick = function () { send('step'); };
+  $('leave').onclick = function () { clearTimeout(retry); code = null; if (conn) conn.close(); view(false); status('', 'desconectado'); $('code').value = ''; $('code').focus(); };
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState !== 'visible' || !code) return;
+    keepAwake();
+    if (!conn || !conn.open) connect(code);
+  });
+
+  try { var saved = localStorage.getItem('fieldos-rc'); if (saved) $('code').value = saved; } catch (e) {}
+})();
+</script>
+</body>
+</html>
