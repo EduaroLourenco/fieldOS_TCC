@@ -1,12 +1,14 @@
-/* FieldOS · controle remoto pelo celular
+/* FieldOS · controle remoto pelo celular (v2)
    A apresentação mostra um código de 4 dígitos. O celular abre /controle,
-   digita o código e os dois se conectam direto (PeerJS / WebRTC).
+   digita o código e os dois trocam mensagens por um retransmissor HTTPS
+   público (ntfy.sh): funciona em redes diferentes (4G + Wi-Fi), sem instalar nada.
    Tecla C: mostra ou esconde o código. */
 (function () {
-  if (!window.Peer || /print-pdf/.test(location.search)) return;
+  if (/print-pdf/.test(location.search) || !window.EventSource || !window.fetch) return;
+  var qs = new URLSearchParams(location.search);
+  var RELAY = (qs.get('relay') || 'https://ntfy.sh').replace(/\/$/, '');   // ?relay= só para testes
   var PREFIX = 'fieldos-tcc-defesa-';
-  var conns = [];
-  var peer, code;
+  var code, es, seen = {}, lastPhone = 0, sendTimer;
 
   // ---- etiqueta com o código ----
   var css = document.createElement('style');
@@ -33,10 +35,15 @@
     if (autoHide) hideTimer = setTimeout(function () { badge.classList.add('hide'); }, autoHide);
   }
   document.addEventListener('keydown', function (e) {
-    if ((e.key === 'c' || e.key === 'C') && !e.ctrlKey && !e.metaKey) badge.classList.toggle('hide');
+    if ((e.key === 'c' || e.key === 'C') && !e.ctrlKey && !e.metaKey && !e.altKey) badge.classList.toggle('hide');
   });
 
   // ---- estado do slide atual, enviado ao celular ----
+  function cut(s, max) {   // ntfy aceita até 4096 bytes por mensagem
+    var enc = new TextEncoder();
+    while (enc.encode(s).length > max) s = s.slice(0, Math.floor(s.length * 0.9));
+    return s;
+  }
   function state() {
     var d = window.deck; if (!d) return null;
     var s = d.getCurrentSlide(); if (!s) return null;
@@ -47,16 +54,22 @@
       t: 'state',
       n: s.getAttribute('data-n') || '',
       total: 31,
-      title: h ? h.textContent.replace(/\s+/g, ' ').trim() : (s.id || ''),
-      notes: notes ? notes.innerText.trim() : '',
+      title: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 120) : (s.id || ''),
+      notes: notes ? cut(notes.innerText.trim(), 2800) : '',
       step: typeof f === 'number' ? f + 1 : 0,
       steps: s.querySelectorAll('.fragment').length,
       manual: !!window.FIELDOS_MANUAL
     };
   }
-  function broadcast() {
-    var st = state(); if (!st) return;
-    conns.forEach(function (c) { if (c.open) { try { c.send(st); } catch (e) {} } });
+  function post(topic, obj) {
+    return fetch(RELAY + '/' + topic + '?cache=no&firebase=no', { method: 'POST', body: JSON.stringify(obj) });
+  }
+  function broadcast() {   // só envia se um celular falou nos últimos 30 min
+    if (!code || Date.now() - lastPhone > 30 * 60 * 1000) return;
+    clearTimeout(sendTimer);
+    sendTimer = setTimeout(function () {
+      var st = state(); if (st) post(PREFIX + code + '-st', st).catch(function () {});
+    }, 150);
   }
   function hookDeck() {
     if (!window.deck || !window.deck.on) return setTimeout(hookDeck, 300);
@@ -65,53 +78,38 @@
   hookDeck();
 
   function handle(msg) {
-    var nav = window.FIELDOS_NAV; if (!nav || !msg) return;
-    if (msg.t === 'next') nav.next();
-    else if (msg.t === 'prev') nav.prev();
-    else if (msg.t === 'step') nav.step();
-    else if (msg.t === 'goto' && msg.n) {
-      var el = document.querySelector('.reveal .slides > section[data-n="' + msg.n + '"]');
-      if (el) window.deck.slide(window.deck.getSlides().indexOf(el), 0, -1);
+    var nav = window.FIELDOS_NAV; if (!msg || !msg.t) return;
+    if (msg.id) { if (seen[msg.id]) return; seen[msg.id] = 1; }
+    var first = Date.now() - lastPhone > 60000;
+    lastPhone = Date.now();
+    if (first || msg.t === 'hello') show('ok', '📱 celular conectado', 'código ' + code + ' · tecla C mostra/esconde', 4000);
+    if (nav) {
+      if (msg.t === 'next') nav.next();
+      else if (msg.t === 'prev') nav.prev();
+      else if (msg.t === 'step') nav.step();
     }
-    setTimeout(broadcast, 120);
+    broadcast();
   }
 
-  // ---- conexão ----
-  function peerOpts() {   // ?peerhost=host:porta só para testes com servidor próprio
-    var h = new URLSearchParams(location.search).get('peerhost'); if (!h) return { debug: 0 };
-    var p = h.split(':'); return { debug: 0, host: p[0], port: +(p[1] || 443), path: '/', secure: location.protocol === 'https:' };
-  }
-  function newCode() { return String(Math.floor(1000 + Math.random() * 9000)); }
-  function start(tryCode) {
-    code = tryCode;
+  // ---- conexão (EventSource reconecta sozinho) ----
+  function start() {
+    try { code = sessionStorage.getItem('fieldos-rc'); } catch (e) {}
+    if (!/^\d{4}$/.test(code || '')) code = String(Math.floor(1000 + Math.random() * 9000));
     try { sessionStorage.setItem('fieldos-rc', code); } catch (e) {}
-    show('', 'controle: <b>' + code + '</b>', 'abra /controle no celular');
-    peer = new Peer(PREFIX + code, peerOpts());
-    peer.on('open', function () {
-      show('', 'controle: <b>' + code + '</b>', 'abra /controle no celular e digite o código');
-    });
-    peer.on('connection', function (c) {
-      conns.push(c);
-      c.on('open', function () {
-        show('ok', '📱 celular conectado', 'código ' + code + ' · tecla C mostra/esconde', 4000);
-        broadcast();
-      });
-      c.on('data', handle);
-      c.on('close', function () {
-        conns = conns.filter(function (x) { return x !== c; });
-        if (!conns.length) show('err', 'celular desconectado · <b>' + code + '</b>', 'reabra o controle no celular');
-      });
-    });
-    peer.on('disconnected', function () { setTimeout(function () { if (!peer.destroyed) peer.reconnect(); }, 1500); });
-    peer.on('error', function (err) {
-      if (err && err.type === 'unavailable-id') { peer.destroy(); start(newCode()); return; }
-      if (err && (err.type === 'network' || err.type === 'server-error' || err.type === 'socket-error')) {
-        show('err', 'controle sem conexão', 'use o teclado; tentando de novo…');
-        setTimeout(function () { if (!peer.destroyed) peer.reconnect(); }, 3000);
-      }
-    });
+    show('', 'controle: <b>' + code + '</b>', 'conectando…');
+    es = new EventSource(RELAY + '/' + PREFIX + code + '/sse');
+    es.onopen = function () {
+      if (Date.now() - lastPhone > 60000) show('', 'controle: <b>' + code + '</b>', 'abra /controle no celular e digite o código');
+    };
+    es.onerror = function () {
+      if (Date.now() - lastPhone > 60000) show('err', 'controle: <b>' + code + '</b>', 'sem internet · tentando de novo (o teclado funciona)');
+    };
+    es.onmessage = function (e) {
+      var d; try { d = JSON.parse(e.data); } catch (x) { return; }
+      if (d.event !== 'message' || !d.message) return;
+      var m; try { m = JSON.parse(d.message); } catch (x) { return; }
+      handle(m);
+    };
   }
-  var saved = null;
-  try { saved = sessionStorage.getItem('fieldos-rc'); } catch (e) {}
-  start(saved || newCode());
+  start();
 })();
