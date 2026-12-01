@@ -53,7 +53,7 @@
     return {
       t: 'state',
       n: s.getAttribute('data-n') || '',
-      total: 31,
+      total: document.querySelectorAll('.reveal .slides > section[data-n]').length,
       title: h ? h.textContent.replace(/\s+/g, ' ').trim().slice(0, 120) : (s.id || ''),
       notes: notes ? cut(notes.innerText.trim(), 2800) : '',
       step: typeof f === 'number' ? f + 1 : 0,

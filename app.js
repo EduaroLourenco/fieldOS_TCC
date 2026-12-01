@@ -1,8 +1,8 @@
 /* FieldOS · motor da apresentação (Reveal.js) — somente apresentação, não é o produto. */
 (function () {
   'use strict';
-  var ACTS = [['Problema', 2, 6], ['Proposta', 7, 15], ['Negócio', 16, 19], ['Engenharia', 20, 30]];
-  var TOTAL = 31;
+  var ACTS = [['Problema', 2, 6], ['Proposta', 7, 17], ['Negócio', 18, 23], ['Engenharia', 24, 35]];
+  var TOTAL = 36;
   var isPrint = /print-pdf/gi.test(location.search);
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hooks = {};
@@ -222,7 +222,7 @@
   /* ---------- montagem automática: cada parte aparece no tempo da fala (roteiro) ---------- */
   // ritmo fixo: começa logo e monta uma parte a cada poucos segundos até a tela final
   var FIRST = 2, GAP = 4, GAP_DADOS = 5.5;
-  var DADOS = { 'pesquisa': 1, 'caminho-problema': 1, 'retorno': 1, 'preco': 1, 'simulador': 1, 'dados': 1, 'testes': 1 };
+  var DADOS = { 'pesquisa': 1, 'caminho-problema': 1, 'retorno': 1, 'preco': 1, 'simulador': 1, 'aquisicao': 1, 'dados': 1, 'testes': 1 };
   var autoTimers = [];
   function clearAuto() { autoTimers.forEach(clearTimeout); autoTimers = []; }
   function curStep() { var f = deck.getIndices().f; return typeof f === 'number' ? f + 1 : 0; }
@@ -300,7 +300,7 @@
     });
   }
   // 18 · simulador do ponto de equilíbrio
-  var SIM = { cash: 221.73, contrib: 79.24, salary: 5000, max: 150 };
+  var SIM = { cash: 1266.08, contrib: 77.25, salary: 5000, max: 150 };
   function simRender(sec, n) {
     n = Math.round(n);
     var r = n * SIM.contrib - SIM.cash;
@@ -312,7 +312,7 @@
     if (r < 0) msg = 'ainda pagando as contas';
     else if (r < 100) msg = 'contas pagas! daqui pra frente, vai para a equipe';
     else if (r < SIM.salary) msg = 'contas pagas · R$ ' + brl(r / 100, 0) + ' por hora para a equipe';
-    else if (r - SIM.salary < 50) msg = 'salário cheio: R$ 50 por hora';
+    else if (r - SIM.salary < 100) msg = 'salário cheio: R$ 50 por hora';
     else msg = 'salário cheio + R$ ' + brl(r - SIM.salary, 0) + ' de lucro';
     sec.querySelector('#simMsg').textContent = msg;
     var rng = sec.querySelector('#simRange'); if (+rng.value !== n) rng.value = n;
@@ -327,7 +327,7 @@
       rng.addEventListener('change', function () { rng.blur(); });
       sec._n = 0;
     }
-    var target = [0, 3, 66, 95, 95][Math.min(step, 4)];
+    var target = [0, 17, 82, 95, 95][Math.min(step, 4)];
     var from = sec._n; sec._n = target;
     tween(from, target, instant ? 0 : 1200, function (v) { simRender(sec, v); });
   };
