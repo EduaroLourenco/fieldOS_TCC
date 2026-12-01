@@ -837,7 +837,7 @@
   <p class="A sub" style="left:96px;top:176px;margin:0">as ferramentas de cada uma · e um clique em “aprovar” passando por elas</p>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <g stroke="#C9C2F5" stroke-width="5" fill="none" stroke-linecap="round">
-      <path class="draw on2" pathLength="1" d="M556 420 H646"/><path class="draw on3" pathLength="1" d="M1110 380 L1196 330"/><path class="draw on3" pathLength="1" d="M1110 500 L1196 650"/><path class="draw on3" pathLength="1" d="M1490 660 C1515 660 1515 520 1538 520"/>
+      <path class="draw on2" pathLength="1" d="M556 420 H646"/><path class="draw on3" pathLength="1" d="M1110 380 L1196 330"/><path class="draw on3" pathLength="1" d="M1110 440 C1250 600 1480 600 1600 440"/>
     </g>
   </svg>
   <div class="A tn on1 rise" style="left:96px;top:270px;width:460px">
@@ -852,13 +852,9 @@
     <div class="hd"><i data-ico="d-server"></i><div><b>Banco · a cozinha</b></div></div>
     <ul><li>MySQL</li><li>Prisma <small>transações</small></li><li class="host">backup</li></ul>
   </div>
-  <div class="A tn q on3 rise d2" style="left:1200px;top:600px;width:290px">
-    <div class="hd"><i data-ico="d-list"></i><div><b>Fila</b><span>tarefas pesadas</span></div></div>
-    <ul><li>Redis + BullMQ</li></ul>
-  </div>
   <div class="A tn on3 rise d4" style="left:1540px;top:250px;width:284px">
     <div class="hd"><i data-ico="d-link"></i><div><b>Serviços de fora</b></div></div>
-    <ul class="col"><li>Cloudflare R2 <small>fotos</small><em>novo</em></li><li>Resend <small>e-mails</small></li><li>Asaas <small>cobrança</small><em>novo</em></li><li>consulta de CEP</li></ul>
+    <ul class="col"><li>Asaas <small>cobrança</small><em>novo</em></li><li>consulta de CEP</li></ul>
   </div>
   <div class="A qual on4 rise" style="left:96px;top:880px;width:1728px"><b>Qualidade</b><span>Jest</span><span>Vitest</span><span>Playwright</span></div>
   <div class="pk" data-mv="460 470 h|460 470 h|460 470 h|460 470 h|460 470 h|650 470|650 470 h|650 470 h|650 470 h|650 470 h">aprovar · JWT</div>
@@ -866,16 +862,12 @@
   <div class="pk" data-mv="1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1200 360|1200 360 h|1200 360 h|1200 360 h">grava junto</div>
   <div class="pk back" data-mv="650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|320 650|320 650|320 650">✓ aprovado &lt; 2 s</div>
   <p class="A note2 on7 rise d3" style="left:96px;top:700px;width:460px">o vendedor vê “aprovado” <b>em até 2 segundos</b></p>
-  <div class="pk q" data-mv="1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1190 690|1190 690 h">tarefa</div>
-  <div class="pk q" data-mv="1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1640 610">PDF · e-mail</div>
-  <div class="A lgd sm on9 rise d4" style="left:1540px;top:700px"><p><i class="sw s1"></i><b>síncrono</b> · espera</p><p><i class="sw s2"></i><b>assíncrono</b> · roda depois</p></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, quadros 7 e 34; figura 25; UC07, RF31–34, RNF06–07 · simulação ilustrativa · “novo” = sugerido depois do TCC</p>
   <aside class="notes">
     <p><strong>22 · EDUARDO</strong></p>
-    <p><b>Fala:</b> O sistema tem três peças, como um restaurante. (clique) A tela é o salão, onde o usuário clica: feita em React com TypeScript, e fica no ar pela Vercel. (clique) O servidor é o garçom: leva o pedido e confere as regras. É feito em NestJS, com login por JWT, senha em hash e uma fila (Redis e BullMQ) para tarefas pesadas, como gerar PDF e mandar e-mail. (clique) O banco é a cozinha: MySQL, com o Prisma fazendo a ponte. E alguns serviços de fora: fotos no Cloudflare R2, e-mails pelo Resend e a cobrança das assinaturas pelo Asaas. (clique) Para garantir a qualidade, os testes usam Jest, Vitest e Playwright.</p>
-    <p><b>Simulação (passos 5–9):</b> (clique) o vendedor clica em aprovar: o pedido vai com o crachá JWT e o servidor confere crachá, perfil e validade · (clique) grava a decisão e as OTs juntas, numa transação: tudo ou nada · (clique) o vendedor vê “aprovado” em até 2 segundos · (clique) o que é pesado vai para a fila · (clique) e a fila gera o PDF e manda o e-mail, sem a tela esperar.</p>
-    <p><b>Por que o Cloudflare R2 para as fotos?</b> O TCC prevê guardar arquivos no próprio banco quando não há um serviço de armazenamento (entidade Arquivo) e reserva US$ 5 por mês para “banco e arquivos”, mas não escolhe um serviço. Fotos de antes e depois crescem rápido e deixariam o banco pesado e o backup lento. O R2 guarda arquivos à parte: 10 GB por mês grátis, sem cobrar para abrir as fotos, e depois US$ 0,015 por GB. Com fotos comprimidas (~300 KB, 4 por OS), 10 GB são cerca de 8 mil OS. E ele usa o padrão S3, então dá para trocar de fornecedor sem reescrever o sistema. <b>Recomendação:</b> vale citar, deixando claro que é uma escolha posterior ao TCC.</p>
+    <p><b>Fala:</b> O sistema tem três peças, como um restaurante. (clique) A tela é o salão, onde o usuário clica: feita em React com TypeScript, e fica no ar pela Vercel. (clique) O servidor é o garçom: leva o pedido e confere as regras. É feito em NestJS, com login por JWT e senha em hash. (clique) O banco é a cozinha: MySQL, com o Prisma fazendo a ponte. E dois serviços de fora: a cobrança das assinaturas pelo Asaas e a consulta de CEP. (clique) Para garantir a qualidade, os testes usam Jest, Vitest e Playwright.</p>
+    <p><b>Simulação (passos 5–7):</b> (clique) o vendedor clica em aprovar: o pedido vai com o crachá JWT e o servidor confere crachá, perfil e validade · (clique) grava a decisão e as OTs juntas, numa transação: tudo ou nada · (clique) o vendedor vê “aprovado” em até 2 segundos.</p>
     <p><b>Se perguntarem do Supabase ou do Firebase:</b> são backends prontos. Avaliamos, mas mantivemos NestJS + MySQL porque é o que o TCC especifica e dá controle total das regras no servidor.</p>
   </aside>
 </section>
