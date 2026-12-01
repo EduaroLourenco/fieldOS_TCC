@@ -233,7 +233,7 @@
 
   /* ---------- montagem automática: cada parte aparece no tempo da fala (roteiro) ---------- */
   // ritmo fixo: começa logo e monta uma parte a cada poucos segundos até a tela final
-  var FIRST = 2, GAP = 4, GAP_DADOS = 5.5;
+  var FIRST = 1, GAP = 2.2, GAP_DADOS = 2.8;
   var DADOS = { 'pesquisa': 1, 'retorno': 1, 'preco': 1, 'simulador': 1, 'evolucao': 1, 'funcoes': 1, 'testes': 1 };
   var autoTimers = [];
   function clearAuto() { autoTimers.forEach(clearTimeout); autoTimers = []; }

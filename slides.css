@@ -616,5 +616,5 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 /* v19 · foco que anda */
 .fzw{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
 .fzw>*{pointer-events:auto}
-.jst.sm.cur i{transform:scale(1.5)}.jst.sm.cur b{font-size:27px}
+.jst.sm.cur i{transform:scale(1.25)}
 .mdl.fly{transition:opacity .6s .55s,transform .8s var(--pop)}
