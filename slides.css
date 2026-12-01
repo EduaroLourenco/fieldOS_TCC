@@ -571,3 +571,45 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 .ltv i{font-style:normal;font:700 34px var(--disp);color:#7A6CFF}
 .ltv .big9{display:flex;align-items:center;gap:14px;padding:6px 22px;border-radius:18px;background:#22C3A0}
 .ltv .big9 b{font-size:56px;color:#fff}.ltv .big9 span{color:#fff;font-weight:700;font-size:20px;max-width:90px;line-height:1.15}
+
+/* v18 · telas unidas sem sumir */
+.ppl.sm{grid-template-columns:repeat(6,56px);gap:8px}.ppl.sm i{width:56px;height:56px}
+.statbox.sm .stat{gap:22px}.statbox.sm .stat .big{font-size:84px;width:290px}.statbox.sm .stat p:nth-child(2){font-size:29px;width:700px}
+.road-t{margin:0;font-family:var(--disp);font-size:30px;font-weight:600;color:var(--ink2)}.road-t b{color:var(--ink)}
+.stop.sm i{width:96px;height:96px;padding:14px}.stop.sm b{font-size:23px}
+.sbub.sm{width:260px;padding:14px 20px;border-radius:22px}.sbub.sm .big{font-size:52px}.sbub.sm p:nth-child(2){font-size:19px}
+.ticket.sm{width:420px;padding:22px 30px;border-top-width:10px}.ticket.sm .tl{font-size:20px;margin:4px 0 10px}.ticket.sm .f{font-size:26px;padding:8px 0}
+.ot.sm{width:340px;padding:10px 20px 10px 10px;gap:14px}.ot.sm i{width:64px;height:64px;padding:8px}.ot.sm p{font-size:28px}.ot.sm p span{font-size:16px}
+.analog.sm{width:784px;gap:18px;padding:16px 26px 16px 16px;border-radius:40px}.analog.sm i{width:80px;height:80px}.analog.sm p{font-size:25px}
+.jst.sm{width:180px}.jst.sm i{width:88px;height:88px;padding:12px}.jst.sm b{font-size:23px}.jst.sm.lo b{top:98px}.jst.sm.hi b{bottom:98px}
+.jst.sm.cur i{transform:scale(1.2)}
+.loopt.sm{font-size:21px;padding:6px 18px;margin:0}
+.s1 .statbox .k1,.s2 .statbox .k2,.s3 .statbox .k3{opacity:1;transform:none}
+.s3 .ppl i:nth-child(-n+22){filter:none;transform:scale(1)}
+
+.h.pt{font-size:56px;margin:0}
+.who.sm{gap:12px}.who.sm .ava{width:72px;height:72px}.who.sm p{font-size:24px}.who.sm p span{font-size:18px}
+.pills{display:flex;gap:12px;flex-wrap:wrap;width:900px}
+.pills span{font-size:21px;font-weight:600;padding:9px 16px;border-radius:999px;background:#fff;box-shadow:0 6px 18px rgba(42,38,96,.08);color:var(--ink)}
+.pills span b{color:var(--vio);margin-right:6px}.pills span.c b{color:var(--coral)}.pills span.m b{color:var(--mint)}
+.tour.phone{background:#13283F;padding:12px;border-radius:46px}.tour.phone::after{background:#2B4058}.tour.phone .vp{inset:12px;border-radius:36px;background:#F3F5F8}
+.say.ex li{margin-bottom:12px}.say.ex li:first-child b{font-size:32px}.say.ex li:first-child span{font-size:18px}
+.say.ex li:not(:first-child) b{font-size:25px}.say.ex li:not(:first-child) span{font-size:18px}.say.ex li .n{font-size:46px}.say.ex li{grid-template-columns:52px 1fr}
+.pills span{font-size:19px;padding:8px 14px}
+
+.seal{font-weight:700;font-size:20px;padding:8px 16px;border-radius:999px;background:#0F7B63;color:#fff;box-shadow:0 10px 24px -8px rgba(15,123,99,.6);z-index:5}
+.tour.mini5{transition:transform 1s var(--out),opacity .4s;transform-origin:0 0}.s5 .tour.mini5{transform:scale(.33)}
+.s5 .tour.mini5 .spot{opacity:0}
+.fic{box-sizing:border-box;background:#F3F5F8;border-radius:22px;box-shadow:var(--sh);padding:20px 22px;font-family:Arial,Helvetica,sans-serif;color:#1C2B3A}
+.fic p{margin:0}.fic em{font-style:normal;font-size:14px;font-weight:700;padding:4px 10px;border-radius:6px;white-space:nowrap}
+.fic h3{font-size:30px;margin:4px 0;color:#14273D;display:flex;gap:12px;align-items:center}
+.fic .ui-k{font-size:13px}.fic .ui-m{font-size:17px}
+.fic-c{background:#fff;border:1px solid #E3E8EF;border-radius:14px;padding:12px 18px;margin-top:12px}
+.fic .ui-ct{font-size:19px;margin:0 0 4px!important;display:flex;align-items:center;gap:8px}
+.fic .ui-row{font-size:17px;padding:8px 0}.fic .ui-row small{font-size:14px}
+.fic-t{margin-left:auto;font-weight:700;color:#14273D}
+.fic .ui-dec{font-size:15px}
+.fic .ui-tl .ev{font-size:16px;padding:6px 0}.fic .ui-tl .ev small{font-size:13px}
+.fic-f{display:flex;justify-content:flex-end;margin-top:12px}.fic-f .ui-btn{font-size:16px}
+.fic-cap{margin:0;font-size:24px;color:var(--ink2);line-height:1.35}.fic-cap b{color:var(--ink)}
+.gwrap{transition:transform 1s var(--out);transform-origin:0 0}.s3 .gwrap{transform:translate(150px,22px) scale(.5)}
