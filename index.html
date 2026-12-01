@@ -835,6 +835,7 @@
 <section id="tecnologia" data-n="22" data-timing="65" data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:80px">Três peças, como um <span class="mk">restaurante</span></h2>
   <p class="A sub" style="left:96px;top:176px;margin:0">as ferramentas de cada uma · e um clique em “aprovar” passando por elas</p>
+  <div class="A" style="left:0;top:0;width:1920px;height:1080px;transform:translateY(90px)">
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <g stroke="#C9C2F5" stroke-width="5" fill="none" stroke-linecap="round">
       <path class="draw on2" pathLength="1" d="M556 420 H646"/><path class="draw on3" pathLength="1" d="M1110 380 L1196 330"/><path class="draw on3" pathLength="1" d="M1110 440 C1250 600 1480 600 1600 440"/>
@@ -856,18 +857,18 @@
     <div class="hd"><i data-ico="d-link"></i><div><b>Serviços de fora</b></div></div>
     <ul class="col"><li>Asaas <small>cobrança</small><em>novo</em></li><li>consulta de CEP</li></ul>
   </div>
-  <div class="A qual on4 rise" style="left:96px;top:880px;width:1728px"><b>Qualidade</b><span>Jest</span><span>Vitest</span><span>Playwright</span></div>
-  <div class="pk" data-mv="460 470 h|460 470 h|460 470 h|460 470 h|460 470 h|650 470|650 470 h|650 470 h|650 470 h|650 470 h">aprovar · JWT</div>
-  <div class="A chk on5 rise d4" style="left:660px;top:610px"><p><span>✓</span> crachá válido</p><p><span>✓</span> perfil: vendedor</p><p><span>✓</span> orçamento na validade</p></div>
-  <div class="pk" data-mv="1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1200 360|1200 360 h|1200 360 h|1200 360 h">grava junto</div>
-  <div class="pk back" data-mv="650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|320 650|320 650|320 650">✓ aprovado &lt; 2 s</div>
-  <p class="A note2 on7 rise d3" style="left:96px;top:700px;width:460px">o vendedor vê “aprovado” <b>em até 2 segundos</b></p>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <div class="pk" data-mv="460 470 h|460 470 h|460 470 h|460 470 h|650 470|650 470 h|650 470 h|650 470 h|650 470 h">aprovar · JWT</div>
+  <div class="A chk on4 rise d4" style="left:660px;top:610px"><p><span>✓</span> crachá válido</p><p><span>✓</span> perfil: vendedor</p><p><span>✓</span> orçamento na validade</p></div>
+  <div class="pk" data-mv="1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1200 360|1200 360 h|1200 360 h|1200 360 h">grava junto</div>
+  <div class="pk back" data-mv="650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|320 650|320 650|320 650">✓ aprovado &lt; 2 s</div>
+  <p class="A note2 on6 rise d3" style="left:96px;top:700px;width:460px">o vendedor vê “aprovado” <b>em até 2 segundos</b></p>
+  </div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, quadros 7 e 34; figura 25; UC07, RF31–34, RNF06–07 · simulação ilustrativa · “novo” = sugerido depois do TCC</p>
   <aside class="notes">
     <p><strong>22 · EDUARDO</strong></p>
-    <p><b>Fala:</b> O sistema tem três peças, como um restaurante. (clique) A tela é o salão, onde o usuário clica: feita em React com TypeScript, e fica no ar pela Vercel. (clique) O servidor é o garçom: leva o pedido e confere as regras. É feito em NestJS, com login por JWT e senha em hash. (clique) O banco é a cozinha: MySQL, com o Prisma fazendo a ponte. E dois serviços de fora: a cobrança das assinaturas pelo Asaas e a consulta de CEP. (clique) Para garantir a qualidade, os testes usam Jest, Vitest e Playwright.</p>
-    <p><b>Simulação (passos 5–7):</b> (clique) o vendedor clica em aprovar: o pedido vai com o crachá JWT e o servidor confere crachá, perfil e validade · (clique) grava a decisão e as OTs juntas, numa transação: tudo ou nada · (clique) o vendedor vê “aprovado” em até 2 segundos.</p>
+    <p><b>Fala:</b> O sistema tem três peças, como um restaurante. (clique) A tela é o salão, onde o usuário clica: feita em React com TypeScript, e fica no ar pela Vercel. (clique) O servidor é o garçom: leva o pedido e confere as regras. É feito em NestJS, com login por JWT e senha em hash. (clique) O banco é a cozinha: MySQL, com o Prisma fazendo a ponte. E dois serviços de fora: a cobrança das assinaturas pelo Asaas e a consulta de CEP.</p>
+    <p><b>Simulação (passos 4–6):</b> (clique) o vendedor clica em aprovar: o pedido vai com o crachá JWT e o servidor confere crachá, perfil e validade · (clique) grava a decisão e as OTs juntas, numa transação: tudo ou nada · (clique) o vendedor vê “aprovado” em até 2 segundos.</p>
     <p><b>Se perguntarem do Supabase ou do Firebase:</b> são backends prontos. Avaliamos, mas mantivemos NestJS + MySQL porque é o que o TCC especifica e dá controle total das regras no servidor.</p>
   </aside>
 </section>
