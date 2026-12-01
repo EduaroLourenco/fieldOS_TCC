@@ -665,3 +665,7 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 .zin{transform:scale(1.6);filter:blur(6px)}
 .dl6{transition-delay:.6s!important}
 .txp{margin:0;font-size:24px;font-weight:600;color:var(--ink2);padding:10px 20px;border-radius:999px;background:#fff;box-shadow:var(--shs)}.txp b{color:var(--vio)}
+#abertura .say li:not(:first-child) b,#gestao .say li:not(:first-child) b{font-size:34px;margin-top:6px}
+#abertura .say li,#gestao .say li{margin-bottom:20px;align-items:center}
+#abertura .say li .n,#gestao .say li .n{font-size:52px;grid-row:auto}
+#programacao .say li:not(:first-child) b{font-size:28px}#programacao .say li{margin-bottom:18px;align-items:center}#programacao .say li .n{grid-row:auto}
