@@ -176,7 +176,7 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 .plank .side p{font-size:24px;font-weight:600;color:var(--ink2);line-height:1.2}
 .plank .side b{font-family:var(--disp);font-size:32px;color:var(--ink)}
 .fulcrum{position:absolute;left:400px;top:176px;width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:150px solid var(--ink)}
-.ruler .track{height:16px;border-radius:8px;background:linear-gradient(90deg,#FFD0C7 0 54.7%,#BFF0E2 54.7% 100%)}
+.ruler .track{height:16px;border-radius:8px;background:linear-gradient(90deg,#FFD0C7 0 56.7%,#BFF0E2 56.7% 100%)}
 .ruler .tick{position:absolute;top:-6px;translate:-50% 0;display:flex;flex-direction:column;align-items:center}
 .ruler .tick::before{content:"";width:6px;height:28px;border-radius:3px;background:var(--ink)}
 .ruler .tick b{font-family:var(--disp);font-size:40px;font-weight:800;margin-top:6px}
@@ -452,3 +452,8 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 .flow2 span{font-size:23px;font-weight:700;padding:8px 16px;border-radius:12px;background:var(--ink);color:#fff}.flow2 span.y{background:var(--sun);color:#2A2660}
 .flow2 i{font-style:normal;font-size:20px;font-weight:600;color:var(--ink2)}.flow2 em{font-style:normal;font-size:20px;font-weight:700;color:#8A5A00}
 .flow2 small{font-size:19px;color:var(--mute);margin-left:auto}
+/* v16 · previsão de marketing */
+.mil{width:700px;padding:20px 28px;background:#fff;border-radius:24px;box-shadow:0 12px 34px rgba(42,38,96,.10);border-left:10px solid var(--vio)}
+.mil.g{border-left-color:var(--mint)}.mil.c{border-left-color:var(--coral)}
+.mil p{margin:0}.mil .mil-n{font-family:var(--mono);font-size:22px;font-weight:600;color:var(--vio)}.mil.g .mil-n{color:#12876D}.mil.c .mil-n{color:#C2412D}
+.mil .mil-t{font-family:var(--disp);font-size:34px;font-weight:700;color:var(--ink);margin:4px 0}.mil .mil-s{font-size:21px;font-weight:600;color:var(--ink2)}

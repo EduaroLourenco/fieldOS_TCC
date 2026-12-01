@@ -300,10 +300,10 @@
     });
   }
   // 18 · simulador do ponto de equilíbrio
-  var SIM = { cash: 1266.08, contrib: 77.25, salary: 5000, max: 150 };
+  var SIM = { cash: 221.73, contrib: 77.25, adsMin: 1000, adsPer: 15.40, salary: 5000, max: 150 };
   function simRender(sec, n) {
     n = Math.round(n);
-    var r = n * SIM.contrib - SIM.cash;
+    var r = n * SIM.contrib - SIM.cash - Math.max(SIM.adsMin, n * SIM.adsPer);
     sec.querySelector('#simN').textContent = n;
     var out = sec.querySelector('#simR');
     out.textContent = (r < 0 ? '− R$ ' : 'R$ ') + brl(Math.abs(r), 2);
@@ -327,7 +327,7 @@
       rng.addEventListener('change', function () { rng.blur(); });
       sec._n = 0;
     }
-    var target = [0, 17, 82, 95, 95][Math.min(step, 4)];
+    var target = [0, 16, 85, 120, 120][Math.min(step, 4)];
     var from = sec._n; sec._n = target;
     tween(from, target, instant ? 0 : 1200, function (v) { simRender(sec, v); });
   };
