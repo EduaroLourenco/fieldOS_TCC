@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="vendor/reveal/reset.css">
 <link rel="stylesheet" href="vendor/reveal/reveal.css">
 <link rel="stylesheet" href="theme.css">
-<link rel="stylesheet" href="slides.css?v=20">
+<link rel="stylesheet" href="slides.css?v=21">
 </head>
 <body>
 <!-- Ilustrações desenhadas para esta apresentação (viewBox 120×120) -->
@@ -316,55 +316,50 @@
     <li class="mint"><p class="n">5</p><b>Abrir a OS</b><span>a primeira OT nasce junto</span></li>
     <li class="mint"><p class="n">✓</p><b>Tudo ou nada</b><span>OS + 1ª OT na mesma transação</span></li>
   </ul>
-  <div class="tour" data-w="2560" data-h="1860" style="left:720px;top:140px;width:1104px;height:750px"
+  <div class="tour" data-w="2560" data-h="1860" style="left:720px;top:140px;width:640px;height:470px"
        data-cam="0,0,2560,1860|1690,540,840,360|1690,540,840,360|1690,540,840,360|1690,1150,840,280|1690,1330,840,250|0,0,2560,1860">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O06_ordens_servico.png" width="2560" height="1860" alt="Protótipo: ordens de serviço">
-      <div class="spot" data-spot="-|1742,600,716,110|-|-|1742,1185,716,180|1949,1412,378,83|-"></div>
-      <div class="ov srch on1 off2" style="left:1742px;top:618px;width:716px;height:77px">Ana Mart<i class="caret"></i></div>
+      <div class="spot" data-spot="-|1742,600,716,110|1742,600,716,250|1742,600,716,250|1742,1185,716,180|1949,1412,378,83|-"></div>
+      <div class="ov srch on1" style="left:1742px;top:618px;width:716px;height:77px" data-txt="Ana Mart&lt;i class=&quot;caret&quot;&gt;&lt;/i&gt;|Ana Mart&lt;i class=&quot;caret&quot;&gt;&lt;/i&gt;|Ana Martins ✓">Ana Mart<i class="caret"></i></div>
       <div class="ov drop on1 off2 rise d3" style="left:1742px;top:712px;width:716px"><p>Nenhum cliente encontrado</p><b>+ Novo cliente</b></div>
-      <div class="ov txpack on6 pop" style="left:1760px;top:1520px"><b>OS</b><span>+</span><b>1ª OT</b><em>1 transação</em></div>
     </div></div>
   </div>
-  <div class="A mdl-bg on2 off4" style="left:720px;top:140px;width:1104px;height:750px"></div>
-  <div class="fzw">
-  <div class="A mdl on2 off3 pop" style="left:842px;top:172px;width:860px">
-    <div class="mdl-h"><p><span>CADASTRO · RF08</span>Novo cliente</p><i>✕</i></div>
-    <div class="mdl-g">
-      <label class="w2">Nome<b>Ana Martins</b></label>
-      <label>Tipo<b class="seg"><u class="on">Pessoa física</u><u>Jurídica</u></b></label>
-      <label>CPF / CNPJ<b>123.456.789-09</b></label>
-      <label>WhatsApp<b>(16) 99812-4410</b></label>
-      <label>CEP<b>14025-000 <em class="on2 pop d6">✓ encontrado</em></b></label>
-      <label class="w2 auto on2 rise d8">Endereço<b>Av. Presidente Vargas, 1200 · Ribeirão Preto/SP <em>preenchido pelo CEP</em></b></label>
-      <label>Vendedor responsável<b>Paulo Reis ▾</b></label>
-      <label>Técnico preferencial<b>Rodrigo Santos ▾</b></label>
+  <div class="A cad on2 slideR" data-cls="||cur|" style="left:1390px;top:140px;width:434px">
+    <div class="cad-h"><span>CADASTRO · RF08</span><b>Novo cliente</b><em class="on3 pop">✓ salvo</em></div>
+    <div class="cad-g">
+      <p class="w2"><i>Nome</i>Ana Martins</p>
+      <p><i>Tipo</i>Pessoa física</p><p><i>CPF / CNPJ</i>123.456.789-09</p>
+      <p><i>WhatsApp</i>(16) 99812-4410</p><p><i>CEP</i>14025-000 <u class="on2 pop d6">✓</u></p>
+      <p class="w2 auto on2 rise d8"><i>Endereço · preenchido pelo CEP</i>Av. Pres. Vargas, 1200 · Ribeirão Preto/SP</p>
+      <p><i>Vendedor</i>Paulo Reis</p><p><i>Técnico preferencial</i>Rodrigo Santos</p>
     </div>
-    <div class="mdl-f"><span class="ghost">Cancelar</span><span>Salvar cliente</span></div>
   </div>
-  </div>
-  <div class="fzw">
-  <div class="A mdl on3 off4 pop" style="left:842px;top:172px;width:860px">
-    <div class="mdl-h"><p><span>CADASTRO · RF09</span>Novo equipamento</p><i>✕</i></div>
-    <div class="mdl-g">
-      <label class="w2">Cliente<b>Ana Martins <em>✓ cadastrada agora</em></b></label>
-      <label>Categoria<b>Notebook ▾</b></label>
-      <label>Modelo<b>Dell Inspiron 15 ▾</b></label>
-      <label>Nº de série<b>DL-7731-X</b></label>
-      <label>Situação<b class="seg"><u class="on">Ativo</u><u>Inativo</u></b></label>
-      <label class="w2">Fotos do equipamento<span class="ph"><i class="on3 pop d4">📷</i><i class="on3 pop d6">📷</i><i class="add">+</i></span></label>
+  <div class="A cad on3 slideR" data-cls="|||cur|" style="left:1390px;top:560px;width:434px">
+    <div class="cad-h"><span>CADASTRO · RF09</span><b>Novo equipamento</b><em class="on4 pop">✓ salvo</em></div>
+    <div class="cad-g">
+      <p><i>Categoria</i>Notebook</p><p><i>Modelo</i>Dell Inspiron 15</p>
+      <p><i>Nº de série</i>DL-7731-X</p><p><i>Situação</i>Ativo</p>
+      <p class="w2"><i>Fotos</i><span class="ph"><b class="on3 pop d4">📷</b><b class="on3 pop d6">📷</b><b class="add">+</b></span></p>
     </div>
-    <div class="mdl-f"><span class="ghost">Cancelar</span><span>Salvar equipamento</span></div>
   </div>
+  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+    <path class="draw on2" pathLength="1" d="M1340 300 C1365 300 1365 260 1388 260" stroke="#0F7B63" stroke-width="4" fill="none" stroke-dasharray="1" stroke-linecap="round"/>
+    <path class="draw on3" pathLength="1" d="M1606 548 V560" stroke="#0F7B63" stroke-width="4" fill="none" stroke-dasharray="1"/>
+  </svg>
+  <div class="A res on6 rise" style="left:720px;top:712px;width:640px">
+    <p class="res-k">AO CLICAR EM “ABRIR”</p>
+    <div class="res-r"><span class="os sm">OS-0042 <b>Aberta</b></span><i>+</i><span class="otc">OT-0231 · Diagnóstico</span></div>
+    <p class="res-t">gravadas juntas, numa transação: <b>se algo falha, nada fica pela metade</b></p>
   </div>
-  <div class="A seal on3 pop d2" style="left:1540px;top:118px">✓ cliente cadastrado</div>
-  <div class="A seal on4 pop d2" style="left:1540px;top:170px">✓ equipamento cadastrado</div>
-  <div class="base" style="left:660px;top:888px;width:1224px"></div>
+  <div class="A res4 on4 rise" style="left:720px;top:634px;width:640px">
+    <p><b>Problema:</b> não liga após queda de energia · <b>prioridade</b> média</p>
+  </div>
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, figura 21; UC01–03; RF08–09, RF16–17; CT03, CT04, CT15 · cadastros: dados ilustrativos</p>
   <aside class="notes">
     <p><strong>08 · EDUARDO</strong></p>
     <p><b>Fala:</b> Fernanda localiza cliente e equipamento, registra problema e prioridade. Pelos RF16 e RF17, ao abrir a OS, a primeira OT é criada conforme o papel PRIMEIRA do tipo de atendimento — as duas na mesma transação. Se algo falhar, nada fica gravado pela metade. A animação representa o comportamento previsto.</p>
-    <p><b>Complemento (cadastros):</b> se o cliente não existe, a Fernanda cadastra ali mesmo, sem sair da abertura — nome, tipo, CPF ou CNPJ, WhatsApp e CEP, que preenche o endereço sozinho; vendedor responsável e técnico preferencial (RF08). Depois o equipamento: categoria, modelo, número de série, situação e fotos (RF09).</p><p><b>Montagem automática:</b> 1 busca o cliente: não encontrado · 2 novo cliente · 3 novo equipamento · 4 problema · 5 botão abrir · 6 OS + OT em uma transação.</p>
+    <p><b>Complemento (cadastros):</b> se o cliente não existe, a Fernanda cadastra ali mesmo, sem sair da abertura — nome, tipo, CPF ou CNPJ, WhatsApp e CEP, que preenche o endereço sozinho; vendedor responsável e técnico preferencial (RF08). Depois o equipamento: categoria, modelo, número de série, situação e fotos (RF09).</p><p><b>Montagem automática:</b> 1 busca o cliente: não encontrado · 2 o cadastro do cliente entra ao lado e fica · 3 o cadastro do equipamento entra embaixo e fica · 4 problema e prioridade · 5 botão abrir · 6 OS + 1ª OT numa transação.</p>
     <p><b>Atenção:</b> a captura mostra OS-0115 (Ana Martins); OS-0042 é a etiqueta didática.</p>
   </aside>
 </section>
@@ -1233,7 +1228,7 @@
 </div>
 <script src="vendor/reveal/reveal.js"></script>
 <script src="vendor/reveal/plugin/notes/notes.js"></script>
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 <script src="remote.js?v=3"></script>
 </body>
 </html>
