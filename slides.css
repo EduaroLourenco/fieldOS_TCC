@@ -669,3 +669,14 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 #abertura .say li,#gestao .say li{margin-bottom:20px;align-items:center}
 #abertura .say li .n,#gestao .say li .n{font-size:52px;grid-row:auto}
 #programacao .say li:not(:first-child) b{font-size:28px}#programacao .say li{margin-bottom:18px;align-items:center}#programacao .say li .n{grid-row:auto}
+
+/* v28 · transições calmas: sem mola, sem desfoque, câmera suave */
+:root{--pop:cubic-bezier(.22,1,.36,1);--calm:cubic-bezier(.45,0,.2,1)}
+.pop{transform:scale(.92)}.rise{transform:translateY(22px)}.slideL{transform:translateX(-28px)}.slideR{transform:translateX(28px)}
+.zin{transform:scale(1.12);filter:none;transition-duration:.6s,.8s,.01s}
+.statbox .stat{transform:scale(1.1);filter:none}
+.cam{transition:transform 1.1s var(--calm)}
+.spot{box-shadow:0 0 0 9999px rgba(23,21,58,.3);border-width:calc(4px*var(--inv,1));transition:all 1.1s var(--calm),opacity .5s}
+.fzw{transition:transform 1s var(--calm)}
+.tour.mini5{transition:transform 1s var(--calm),opacity .4s}
+.pqtop,.pqtop *{transition-timing-function:var(--calm)!important}

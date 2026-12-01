@@ -355,7 +355,7 @@
   function setMotion(off) {
     reduced = off;
     document.documentElement.classList.toggle('motion-off', off);
-    deck.configure({ transition: off ? 'none' : 'fade', autoAnimate: !off });
+    deck.configure({ transition: off ? 'none' : 'fade', autoAnimate: false });
   }
   function resetSim() { var i = deck.getIndices(); deck.slide(i.h, i.v, -1); autoBuild(deck.getCurrentSlide()); }
   function slideById(id) { var el = document.getElementById(id); if (el) deck.slide(deck.getSlides().indexOf(el)); }
@@ -363,7 +363,7 @@
   var deck = new Reveal({
     width: 1920, height: 1080, margin: 0.04, center: false,
     controls: false, progress: false, hash: true,
-    transition: 'fade', transitionSpeed: 'default', backgroundTransition: 'fade',
+    transition: 'fade', transitionSpeed: 'default', backgroundTransition: 'fade', autoAnimate: false,
     autoSlide: 0, autoAnimateDuration: 0.8, autoAnimateEasing: 'cubic-bezier(.16,1,.3,1)',
     showNotes: false, pdfSeparateFragments: false, pdfMaxPagesPerSlide: 1, slideNumber: false,
     keyboard: window.FIELDOS_MANUAL ? true : {
