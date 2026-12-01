@@ -680,3 +680,5 @@ section.present .orbit{animation:popin .9s var(--pop) both,float 4s ease-in-out 
 .fzw{transition:transform 1s var(--calm)}
 .tour.mini5{transition:transform 1s var(--calm),opacity .4s}
 .pqtop,.pqtop *{transition-timing-function:var(--calm)!important}
+#tecnologia .tn li small{font-size:16px;color:#7A75A8;font-weight:600;margin-left:6px}
+#tecnologia .tn ul.col{gap:7px}
