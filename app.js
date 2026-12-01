@@ -239,16 +239,19 @@
   function clearAuto() { autoTimers.forEach(clearTimeout); autoTimers = []; }
   function curStep() { var f = deck.getIndices().f; return typeof f === 'number' ? f + 1 : 0; }
   var MANUAL = !!window.FIELDOS_MANUAL;   // versão manual: cada clique mostra uma parte
-  function autoBuild(s) {
+  function autoBuild(s, from) {
     clearAuto();
     if (isPrint || MANUAL) return;
     var total = fragCount(s);
     if (!total) return;
+    from = from || 0;
     var h = deck.getIndices().h, v = deck.getIndices().v;
-    if (reduced) { deck.slide(h, v, total - 1); return; }
+    var hold = parseInt(s.dataset.hold || '0', 10);           // pausa: espera o clique para continuar
+    var limit = (hold && from < hold) ? hold : total;
+    if (reduced) { deck.slide(h, v, limit - 1); return; }
     var gap = DADOS[s.id] ? GAP_DADOS : GAP;
-    for (var k = 1; k <= total; k++) {
-      var sec = FIRST + gap * (k - 1);
+    for (var k = from + 1; k <= limit; k++) {
+      var sec = from ? gap * (k - from) : FIRST + gap * (k - 1);
       (function (k) {
         autoTimers.push(setTimeout(function () {
           if (deck.getCurrentSlide() !== s || curStep() >= k) return;
@@ -269,7 +272,17 @@
     if (delta < 0) deck.slide(i, 0, fragCount(list[i]) - 1);   // voltando: já mostra a tela final
     else deck.slide(i, 0, -1);                                  // avançando: o slide se monta sozinho
   }
-  function nextSlide() { goSlide(1); }
+  function nextSlide() {
+    var s = deck.getCurrentSlide(), hold = parseInt(s.dataset.hold || '0', 10);
+    if (!MANUAL && hold && curStep() <= hold && hold < fragCount(s)) {   // slide com pausa: o clique continua a montagem
+      clearAuto();
+      var i = deck.getIndices();
+      deck.slide(i.h, i.v, hold);
+      autoBuild(s, hold + 1);
+      return;
+    }
+    goSlide(1);
+  }
   function prevSlide() { goSlide(-1); }
   // controle remoto pelo celular (remote.js)
   window.FIELDOS_NAV = {
