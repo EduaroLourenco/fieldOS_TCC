@@ -144,6 +144,18 @@
       });
     });
   }
+  // foco que anda: o grupo entra grande no centro e depois encolhe para o lugar final
+  function applyFz(sec, step) {
+    sec.querySelectorAll('[data-fz]').forEach(function (el) {
+      var o = (el.dataset.fo || '960 540').split(/\s+/).map(Number);
+      el.style.transformOrigin = o[0] + 'px ' + o[1] + 'px';
+      var v = pick(el.dataset.fz, step);
+      if (!v || v === '-') { el.style.transform = ''; el.style.zIndex = ''; return; }
+      var p = v.split(/\s+/).map(Number);
+      el.style.transform = 'translate(' + (p[0] - o[0]) + 'px,' + (p[1] - o[1]) + 'px) scale(' + p[2] + ')';
+      el.style.zIndex = 20;
+    });
+  }
   function applyTour(sec, step) {
     sec.querySelectorAll('.tour').forEach(function (t) {
       var vp = t.querySelector('.vp'), cam = t.querySelector('.cam');
@@ -206,7 +218,7 @@
     if (!sec) return;
     for (var k = 1; k <= 10; k++) sec.classList.toggle('s' + k, step >= k);
     sec.dataset.step = step;
-    applyMv(sec, step); applyOd(sec, step); applyTxt(sec, step); applyCaptions(sec, step); applyTour(sec, step);
+    applyMv(sec, step); applyOd(sec, step); applyTxt(sec, step); applyCaptions(sec, step); applyTour(sec, step); applyFz(sec, step);
     applyCount(sec, step, instant || isPrint || reduced); applyType(sec, step, instant || isPrint || reduced);
     if (hooks[sec.id]) hooks[sec.id](sec, step, instant || isPrint || reduced);
   }
