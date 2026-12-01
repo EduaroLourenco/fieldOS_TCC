@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="vendor/reveal/reset.css">
 <link rel="stylesheet" href="vendor/reveal/reveal.css">
 <link rel="stylesheet" href="theme.css">
-<link rel="stylesheet" href="slides.css?v=16">
+<link rel="stylesheet" href="slides.css?v=17">
 </head>
 <body>
 <!-- Ilustrações desenhadas para esta apresentação (viewBox 120×120) -->
@@ -76,7 +76,7 @@
     <i class="A orbit popin e5" data-ico="d-dash" style="left:330px;top:-40px;width:130px;height:130px"></i>
   </div>
   <aside class="notes">
-    <p><strong>01 · EDUARDO · 00:00–00:30</strong></p>
+    <p><strong>01 · EDUARDO</strong></p>
     <p><b>Fala:</b> Boa noite. Somos Eduardo Luiz Lourenço e Paloma Eduarda Dias Amaral, com orientação do Prof. Thiago Nicola Cajuela Garcia. Vamos apresentar o FieldOS. Nesta etapa entregamos a especificação e a proposta de desenvolvimento — não um software em operação.</p>
     <p><b>Gancho:</b> “Guardem esta etiqueta: OS-0042. Ela vai nos acompanhar até o fim.”</p>
   </aside>
@@ -91,7 +91,7 @@
     <p class="q enter e3">Por que uma ordem de serviço se perde no caminho?</p>
   </div>
   <div class="A" style="left:96px;top:760px"><div class="os" data-id="os">OS-0042 <b class="coral">perdida?</b></div></div>
-  <aside class="notes"><p><strong>02 · EDUARDO · 00:30–00:40</strong></p><p><b>Fala:</b> “Começamos pelo problema: por que uma ordem de serviço se perde no caminho?”</p></aside>
+  <aside class="notes"><p><strong>02 · EDUARDO</strong></p><p><b>Fala:</b> “Começamos pelo problema: por que uma ordem de serviço se perde no caminho?”</p></aside>
 </section>
 
 <!-- ===================== 03 · ONDE ESTÁ A OS -->
@@ -124,7 +124,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src" style="left:auto;right:96px;bottom:70px;text-align:right">Fonte: TCC FieldOS, cap. 1 e 5 · cenário ilustrativo</p>
   <aside class="notes">
-    <p><strong>03 · EDUARDO · 00:40–01:40 (1:00)</strong></p>
+    <p><strong>03 · EDUARDO</strong></p>
     <p><b>Fala:</b> Imaginem a Ana, uma cliente fictícia, que deixa um notebook que não liga. A Fernanda precisa achar o registro; o Rodrigo tem a informação técnica, que ficou nas mensagens; o Marcos quer saber se o atendimento está parado. Cada informação está num lugar — e alguém precisa juntar tudo. Não é caso observado; é um cenário ilustrativo.</p>
     <p><b>Montagem automática:</b> 1 ficha + Fernanda · 2 celular + Rodrigo · 3 planilha + Marcos · 4 tudo desconectado, a lupa procura… pergunta à banca.</p>
     <p><b>Ponte:</b> “E isso não é impressão nossa. Olhem a pesquisa.”</p>
@@ -133,45 +133,39 @@
 
 <!-- ===================== 04 · PESQUISA -->
 <section id="pesquisa" data-n="4" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
-  <p class="A eyebrow" style="left:96px;top:96px">O QUE A PESQUISA REVELOU</p>
-  <p class="A big grad" style="left:90px;top:140px;font-size:240px"><span data-count="29">0</span></p>
-  <p class="A" style="left:96px;top:380px;font-family:var(--disp);font-size:46px;font-weight:700">assistências técnicas responderam</p>
-  <p class="A cap" style="left:96px;top:445px;width:720px">questionário online · 22/09 a 05/11/2026 · amostra por conveniência</p>
-  <div class="A statbox" style="left:96px;top:560px;width:820px;height:330px">
+  <p class="A eyebrow off4" style="left:96px;top:96px">O QUE A PESQUISA REVELOU</p>
+  <p class="A big grad off4" style="left:90px;top:140px;font-size:240px"><span data-count="29">0</span></p>
+  <p class="A off4" style="left:96px;top:380px;font-family:var(--disp);font-size:46px;font-weight:700">assistências técnicas responderam</p>
+  <p class="A cap off4" style="left:96px;top:445px;width:720px">questionário online · 22/09 a 05/11/2026 · amostra por conveniência</p>
+  <div class="A statbox off4" style="left:96px;top:560px;width:820px;height:330px">
     <div class="stat k1"><p class="big"><span data-count="55.2" data-dec="1" data-at="1">0</span>%</p><p>controlam em <b>papel ou planilha</b></p></div>
     <div class="stat k2"><p class="big"><span data-count="55.2" data-dec="1" data-at="2">0</span>%</p><p>levam <b>5 min ou mais</b> para achar uma OS <b>antiga</b></p></div>
     <div class="stat k3"><p class="big"><span data-count="75.9" data-dec="1" data-at="3">0</span>%</p><p>têm <b>OS esperando orçamento</b> toda semana</p></div>
   </div>
-  <div class="A ppl" data-people="29" style="left:1050px;top:150px"></div>
-  <p class="A cap" style="left:1050px;top:900px;width:760px;font-size:21px">cada rostinho = 1 respondente · destaque ilustrativo</p>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, cap. 1.6 e 3.1.1; apêndice B · valores autodeclarados; não generalizar</p>
-  <aside class="notes">
-    <p><strong>04 · PALOMA · 01:40–02:45 (1:05)</strong></p>
-    <p><b>Fala:</b> Aplicamos um questionário no Cognito Forms, enviado por WhatsApp, de 22/09 a 05/11/2026. Pesquisa aplicada, exploratória e descritiva, com levantamento. 29 assistências responderam — amostra por conveniência, não segmentada por ramo, valores autodeclarados. Por isso não generalizamos.</p>
-    <p><b>Montagem automática:</b> 1 · 55,2% (16 de 29) controlam em papel ou planilha · 2 · 55,2% (16 de 29) levam 5 min ou mais para achar uma OS — não são necessariamente as mesmas pessoas · 3 · 75,9% (22 de 29) têm ao menos uma OS por semana esperando orçamento.</p>
-    <p><b>Ponte:</b> “E o problema não fica só no balcão.”</p>
-  </aside>
-</section>
-
-<!-- ===================== 05 · O PROBLEMA PELO CAMINHO -->
-<section id="caminho-problema" data-n="5" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">O problema <span class="mk">não para</span> no balcão</h2>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+  <div class="A ppl off4" data-people="29" style="left:1050px;top:150px"></div>
+  <p class="A cap off4" style="left:1050px;top:900px;width:760px;font-size:21px">cada rostinho = 1 respondente · destaque ilustrativo</p>
+  
+  <h2 class="A h on4 rise" style="left:96px;top:90px">O problema <span class="mk">não para</span> no balcão</h2>
+  <svg class="A on4" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <path d="M100 820 C260 820 290 600 430 600 C640 600 760 720 960 720 C1170 720 1300 520 1500 520 C1640 520 1720 560 1830 560" stroke="#E4E0FA" stroke-width="56" fill="none" stroke-linecap="round"/>
     <path d="M100 820 C260 820 290 600 430 600 C640 600 760 720 960 720 C1170 720 1300 520 1500 520 C1640 520 1720 560 1830 560" stroke="#fff" stroke-width="5" stroke-dasharray="18 22" fill="none"/>
   </svg>
-  <div class="A stop" style="left:430px;top:600px"><i data-ico="d-store"></i><b>Recepção</b></div>
-  <div class="A stop" style="left:960px;top:720px"><i data-ico="d-tools"></i><b>Bancada e campo</b></div>
-  <div class="A stop" style="left:1500px;top:520px"><i data-ico="d-clock"></i><b>Status e aprovação</b></div>
-  <div class="rider up" data-odp="start|430 600|960 720|1500 520" data-path="M100 820 C260 820 290 600 430 600 C640 600 760 720 960 720 C1170 720 1300 520 1500 520 C1640 520 1720 560 1830 560"><div class="os sm">OS-0042</div></div>
-  <div class="A sbub on1 pop" style="left:300px;top:750px"><p class="big"><span data-count="58.6" data-dec="1" data-at="1">0</span>%</p><p>levam 5 min ou mais <b>para abrir uma OS nova</b></p></div>
-  <div class="A sbub on2 pop" style="left:820px;top:300px"><p class="big"><span data-count="46.2" data-dec="1" data-at="2">0</span>%</p><p>registram o campo <b>no papel ou nem registram</b></p></div>
-  <div class="A sbub coral on3 pop" style="left:1410px;top:660px"><p class="big"><span data-count="44.8" data-dec="1" data-at="3">0</span>%</p><p>apontam <b>status ou aprovação</b> como maior dor</p></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, cap. 3.1.1 e 5.3 · 17/29 · 12/26 com técnicos externos · 7+6 de 29 · causas: Ishikawa e 5 porquês</p>
+  <div class="A stop on4 pop" style="left:430px;top:600px"><i data-ico="d-store"></i><b>Recepção</b></div>
+  <div class="A stop on4 pop" style="left:960px;top:720px"><i data-ico="d-tools"></i><b>Bancada e campo</b></div>
+  <div class="A stop on4 pop" style="left:1500px;top:520px"><i data-ico="d-clock"></i><b>Status e aprovação</b></div>
+  <div class="rider up on4" data-odp="start|start|start|start|start|430 600|960 720|1500 520" data-path="M100 820 C260 820 290 600 430 600 C640 600 760 720 960 720 C1170 720 1300 520 1500 520 C1640 520 1720 560 1830 560"><div class="os sm">OS-0042</div></div>
+  <div class="A sbub on5 pop" style="left:300px;top:750px"><p class="big"><span data-count="58.6" data-dec="1" data-at="5">0</span>%</p><p>levam 5 min ou mais <b>para abrir uma OS nova</b></p></div>
+  <div class="A sbub on6 pop" style="left:820px;top:300px"><p class="big"><span data-count="46.2" data-dec="1" data-at="6">0</span>%</p><p>registram o campo <b>no papel ou nem registram</b></p></div>
+  <div class="A sbub coral on7 pop" style="left:1410px;top:660px"><p class="big"><span data-count="44.8" data-dec="1" data-at="7">0</span>%</p><p>apontam <b>status ou aprovação</b> como maior dor</p></div>
+    <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, cap. 1.6, 3.1.1 e 5.3; apêndice B · valores autodeclarados; não generalizar · Ishikawa e 5 porquês</p>
   <aside class="notes">
-    <p><strong>05 · PALOMA · 02:45–03:45 (1:00)</strong></p>
+    <p><strong>04 · PALOMA</strong></p>
+    <p><b>Fala:</b> Aplicamos um questionário no Cognito Forms, enviado por WhatsApp, de 22/09 a 05/11/2026. Pesquisa aplicada, exploratória e descritiva, com levantamento. 29 assistências responderam — amostra por conveniência, não segmentada por ramo, valores autodeclarados. Por isso não generalizamos.</p>
+    <p><b>Montagem automática:</b> 1 · 55,2% (16 de 29) controlam em papel ou planilha · 2 · 55,2% (16 de 29) levam 5 min ou mais para achar uma OS — não são necessariamente as mesmas pessoas · 3 · 75,9% (22 de 29) têm ao menos uma OS por semana esperando orçamento.</p>
+    <p><b>Ponte (clique):</b> “E o problema não fica só no balcão.”</p>
+  <p><b>— continua (segunda parte do slide) —</b></p>
+    <p><strong>04 · PALOMA</strong></p>
     <p><b>Fala:</b> Seguindo a OS pelo caminho: na recepção, 58,6% (17 de 29) levam 5 min ou mais para abrir uma OS. Na bancada e no campo: dos 26 que têm técnicos externos, 12 registram no papel ou não registram — 46,2%. No acompanhamento: 44,8% apontam status ou aprovação de orçamento como motivo principal (7 falta de controle de status + 6 demora de aprovação). As causas-raiz foram analisadas com Ishikawa e cinco porquês, sem afirmar causalidade estatística.</p>
     <p><b>Montagem automática:</b> 3 — a OS percorre a estrada e cada parada mostra um gargalo.</p>
     <p><b>Ponte:</b> “E quem sente isso no dia a dia?”</p>
@@ -179,7 +173,7 @@
 </section>
 
 <!-- ===================== 06 · PERSONAS -->
-<section id="personas" data-n="6" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+<section id="personas" data-n="5" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:90px">Quem vive <span class="mk">esse problema</span>?</h2>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <g stroke="#7B6DFF" stroke-width="5" fill="none" stroke-linecap="round">
@@ -213,7 +207,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src" style="max-width:640px">Fonte: TCC FieldOS, cap. 1.2, figuras 1–3 · personas fictícias</p>
   <aside class="notes">
-    <p><strong>06 · PALOMA · 03:45–04:45 (1:00)</strong></p>
+    <p><strong>05 · PALOMA</strong></p>
     <p><b>Fala:</b> Construímos três personas — fictícias, não entrevistados. Fernanda Costa Lima, 26, atendente: quer abrir a OS rápido; sua dor é preencher de novo o que já está no cadastro. Rodrigo Almeida Santos, 31, técnico: preenche laudo no papel para digitar depois. Marcos Vinícius Andrade, 44, administrador: depende de ligações e mensagens para saber o status. Vendedor e gestor também são perfis previstos, e os perfis podem se acumular.</p>
     <p><b>Montagem automática:</b> 1 Fernanda se desenha · 2 Rodrigo · 3 Marcos · 4 os três se ligam à mesma OS.</p>
     <p><b>Ponte (→ Eduardo):</b> “Os três olham para a mesma OS. Qual é a nossa proposta?”</p>
@@ -221,7 +215,7 @@
 </section>
 
 <!-- ===================== 07 · ATO 2 -->
-<section id="ato2" data-n="7" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
+<section id="ato2" data-n="6" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
   <div class="wipe"></div><div class="num">2</div>
   <div class="A" style="left:96px;top:300px">
     <p class="kick enter e1">ATO 2</p>
@@ -229,61 +223,55 @@
     <p class="q enter e3">Um só lugar para toda a jornada do atendimento.</p>
   </div>
   <div class="A" style="left:96px;top:760px"><div class="os" data-id="os">OS-0042 <b class="mint">em um só lugar</b></div></div>
-  <aside class="notes"><p><strong>07 · EDUARDO · 04:45–04:55</strong></p><p><b>Fala:</b> “Nossa proposta: um só lugar para toda a jornada do atendimento.”</p></aside>
+  <aside class="notes"><p><strong>06 · EDUARDO</strong></p><p><b>Fala:</b> “Nossa proposta: um só lugar para toda a jornada do atendimento.”</p></aside>
 </section>
 
 <!-- ===================== 08 · OS E OT -->
-<section id="os-ot" data-n="8" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">1 pedido, <span class="mk">várias tarefas</span></h2>
+<section id="os-ot" data-n="7" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
+  <h2 class="A h off4" style="left:96px;top:90px">1 pedido, <span class="mk">várias tarefas</span></h2>
   <div class="chipfly" data-mv="110 330|720 520 h"><i data-ico="d-store"></i>Cliente</div>
   <div class="chipfly" data-mv="110 500|720 560 h"><i data-ico="d-laptop"></i>Equipamento</div>
   <div class="chipfly" data-mv="110 670|720 600 h"><i data-ico="d-tools"></i>Problema</div>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+  <svg class="A off4" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <g stroke="#B9B1FF" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round" fill="none">
       <path class="on2" d="M1180 560 C1280 560 1270 330 1380 330"/><path class="on2" d="M1180 560 H1380"/><path class="on2" d="M1180 560 C1280 560 1270 790 1380 790"/>
     </g>
   </svg>
-  <div class="A ticket" style="left:700px;top:370px">
+  <div class="A ticket off4" style="left:700px;top:370px">
     <div class="os plain" data-id="os" style="font-size:40px">OS-0042</div>
     <p class="tl">ordem de serviço · <b>o pedido</b></p>
     <p class="f" data-cls="|ok">Cliente</p><p class="f" data-cls="|ok">Equipamento</p><p class="f" data-cls="|ok">Problema</p>
   </div>
-  <div class="A ot on2 pop d1" style="left:1380px;top:270px;rotate:-3deg"><i data-ico="d-mag"></i><p><span>OT</span>Diagnóstico</p></div>
-  <div class="A ot on2 pop d3" style="left:1380px;top:500px;rotate:2deg"><i data-ico="d-tools"></i><p><span>OT</span>Execução</p></div>
-  <div class="A ot on2 pop d5" style="left:1380px;top:730px;rotate:-2deg"><i data-ico="d-flask"></i><p><span>OT</span>Teste</p></div>
-  <div class="A analog on3 rise" style="left:96px;top:820px"><i data-ico="d-cloche"></i><p>Como num restaurante: <b>1 pedido</b> (OS), <b>vários pratos</b> (OTs) — cada um com quem preparou e quando.</p></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src" style="left:auto;right:96px;bottom:70px">Fonte: TCC FieldOS, cap. 1.1–1.4 · o tipo de atendimento define as OTs</p>
+  <div class="A ot off4 on2 pop d1" style="left:1380px;top:270px;rotate:-3deg"><i data-ico="d-mag"></i><p><span>OT</span>Diagnóstico</p></div>
+  <div class="A ot off4 on2 pop d3" style="left:1380px;top:500px;rotate:2deg"><i data-ico="d-tools"></i><p><span>OT</span>Execução</p></div>
+  <div class="A ot off4 on2 pop d5" style="left:1380px;top:730px;rotate:-2deg"><i data-ico="d-flask"></i><p><span>OT</span>Teste</p></div>
+  <div class="A analog on3 rise off4" style="left:96px;top:820px"><i data-ico="d-cloche"></i><p>Como num restaurante: <b>1 pedido</b> (OS), <b>vários pratos</b> (OTs) — cada um com quem preparou e quando.</p></div>
+  
+  <h2 class="A h on4 rise" style="left:96px;top:90px">A jornada de uma OS</h2>
+  <p class="A sub on4 rise d1" style="left:96px;top:186px;margin:0">o fluxo completo do FieldOS</p>
+  <svg class="A on4" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+    <path d="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500" stroke="#E4E0FA" stroke-width="44" fill="none" stroke-linecap="round"/>
+    <path class="draw on9" pathLength="1" d="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500" stroke="#B9B1FF" stroke-width="10" fill="none" stroke-linecap="round" style="transition-duration:2.2s"/>
+    <path class="draw on10" pathLength="1" d="M1720 400 C1720 170 240 170 230 640" stroke="#FF6F59" stroke-width="6" stroke-dasharray="1" fill="none" stroke-linecap="round"/>
+  </svg>
+  <p class="A loopt on10 pop" style="left:1180px;top:240px">voltou? nova OS ligada à original</p>
+  <a class="A jst lo on4 pop d1" href="#/abertura" style="left:230px;top:720px" data-cls="||||cur|done|done|done|done|done|done"><i data-ico="d-paper"></i><b>Abertura</b></a>
+  <a class="A jst hi on4 pop d2" href="#/programacao" style="left:520px;top:500px" data-cls="|||||cur|done|done|done|done|done"><i data-ico="d-cal"></i><b>Programação</b></a>
+  <a class="A jst lo on4 pop d3" href="#/programacao" style="left:820px;top:720px" data-cls="||||||cur|done|done|done|done"><i data-ico="d-tools"></i><b>Execução</b></a>
+  <a class="A jst hi on4 pop d4" href="#/orcamento" style="left:1110px;top:500px" data-cls="|||||||cur|done|done|done"><i data-ico="d-coins"></i><b>Orçamento</b></a>
+  <a class="A jst lo on4 pop d5" href="#/gestao" style="left:1410px;top:720px" data-cls="||||||||cur|done|done"><i data-ico="d-dash"></i><b>Gestão</b></a>
+  <a class="A jst hi on4 pop d6" href="#/gestao" style="left:1700px;top:500px" data-cls="|||||||||cur|done"><i data-ico="d-box"></i><b>Entrega</b></a>
+  <div class="rider up on4" data-odp="start|start|start|start|start|520 500|820 720|1110 500|1410 720|end|end" data-path="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500"><div class="os sm"><span>OS-0042</span> <b data-txt="Aberta|Aberta|Aberta|Aberta|Aberta|OT programada|Em Diagnóstico|Aprovada|Aguard. Fechamento|Entregue|Entregue" data-cls="||||||||sun|mint|mint">Aberta</b></div></div>
+    <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src" style="left:auto;right:96px;bottom:70px">Fonte: TCC FieldOS, cap. 1.1–1.4 e 5–6 · clique numa etapa para abrir o detalhe</p>
   <aside class="notes">
-    <p><strong>08 · EDUARDO · 04:55–05:45 (0:50)</strong></p>
+    <p><strong>07 · EDUARDO</strong></p>
     <p><b>Pergunta de pesquisa:</b> quais requisitos e decisões de modelagem permitem registrar em um único lugar solicitação, execução, orçamento e entrega? Objetivo: especificar o FieldOS.</p>
     <p><b>Fala:</b> A ideia central separa duas coisas. A OS é o pedido do cliente. A OT é cada intervenção técnica, com responsável e evidências próprias. Uma OS pode ter várias OTs — e não são sempre três: o tipo de atendimento configurado define o fluxo. É como num restaurante: um pedido, vários pratos.</p>
     <p><b>Montagem automática:</b> 1 cliente, equipamento e problema entram na OS · 2 nascem as OTs · 3 analogia.</p>
     <p><b>Ponte:</b> “Agora vamos seguir a OS-0042 do balcão até a entrega.”</p>
-  </aside>
-</section>
-
-<!-- ===================== 09 · JORNADA -->
-<section id="jornada" data-n="9" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">A jornada de uma OS</h2>
-  <p class="A sub" style="left:96px;top:186px;margin:0">o fluxo completo do FieldOS</p>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
-    <path d="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500" stroke="#E4E0FA" stroke-width="44" fill="none" stroke-linecap="round"/>
-    <path class="draw on6" pathLength="1" d="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500" stroke="#B9B1FF" stroke-width="10" fill="none" stroke-linecap="round" style="transition-duration:2.2s"/>
-    <path class="draw on7" pathLength="1" d="M1720 400 C1720 170 240 170 230 640" stroke="#FF6F59" stroke-width="6" stroke-dasharray="1" fill="none" stroke-linecap="round"/>
-  </svg>
-  <p class="A loopt on7 pop" style="left:1180px;top:240px">voltou? nova OS ligada à original</p>
-  <a class="A jst lo" href="#/abertura" style="left:230px;top:720px" data-cls="|cur|done|done|done|done|done|done"><i data-ico="d-paper"></i><b>Abertura</b></a>
-  <a class="A jst hi" href="#/programacao" style="left:520px;top:500px" data-cls="||cur|done|done|done|done|done"><i data-ico="d-cal"></i><b>Programação</b></a>
-  <a class="A jst lo" href="#/execucao" style="left:820px;top:720px" data-cls="|||cur|done|done|done|done"><i data-ico="d-tools"></i><b>Execução</b></a>
-  <a class="A jst hi" href="#/orcamento" style="left:1110px;top:500px" data-cls="||||cur|done|done|done"><i data-ico="d-coins"></i><b>Orçamento</b></a>
-  <a class="A jst lo" href="#/gestao" style="left:1410px;top:720px" data-cls="|||||cur|done|done"><i data-ico="d-dash"></i><b>Gestão</b></a>
-  <a class="A jst hi" href="#/gestao" style="left:1700px;top:500px" data-cls="||||||cur|done"><i data-ico="d-box"></i><b>Entrega</b></a>
-  <div class="rider up" data-odp="start|start|520 500|820 720|1110 500|1410 720|end|end" data-path="M230 720 C380 720 370 500 520 500 C670 500 670 720 820 720 C970 720 960 500 1110 500 C1260 500 1260 720 1410 720 C1560 720 1550 500 1700 500"><div class="os sm"><span>OS-0042</span> <b data-txt="Aberta|Aberta|OT programada|Em Diagnóstico|Aprovada|Aguard. Fechamento|Entregue|Entregue" data-cls="|||||sun|mint|mint">Aberta</b></div></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, cap. 5–6 · fluxo com diagnóstico (execução direta também prevista) · clique numa etapa para abrir o detalhe</p>
-  <aside class="notes">
-    <p><strong>09 · EDUARDO · 05:45–06:45 (1:00)</strong></p>
+  <p><b>— continua (segunda parte: a jornada) —</b></p>
+    <p><strong>07 · EDUARDO</strong></p>
     <p><b>Fala:</b> Este é o fluxo completo. A OS nasce na abertura (Fernanda), a OT ganha técnico e horário, o Rodrigo faz o diagnóstico, o vendedor registra o orçamento e a decisão, o Marcos acompanha e fecha, e a entrega registra quem retirou e quando. Se o equipamento voltar, abre-se uma nova OS ligada à original.</p>
     <p><b>Montagem automática:</b> 7 — a OS anda de parada em parada; o último mostra o retorno.</p>
     <p><b>Dica:</b> as paradas são clicáveis — atalho útil nas perguntas.</p>
@@ -291,51 +279,93 @@
 </section>
 
 <!-- ===================== 10 · ABERTURA -->
-<section id="abertura" data-n="10" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+<section id="abertura" data-n="8" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
   <div class="trail"><span class="cur">Abertura</span><span>Programação</span><span>Execução</span><span>Orçamento</span><span>Gestão</span><span>Entrega</span></div>
   <div class="flag" style="top:50px;right:96px">protótipo · dados ilustrativos</div>
   <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="fernanda"></div><p>Fernanda<br><span>atendente</span></p></div>
   <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b>Aberta</b></div></div>
   <h2 class="A h" style="left:96px;top:370px;font-size:80px">Abertura</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:560px;height:380px">
+  <ul class="say tight xt" data-base="0" style="left:96px;top:470px;width:580px;height:500px">
     <li><b>Do balcão ao sistema</b><span>passo a passo da abertura</span></li>
-    <li><p class="n">1</p><b>Cliente e equipamento</b><span>localizados no cadastro</span></li>
-    <li><p class="n">2</p><b>Problema e prioridade</b><span>o relato do cliente fica registrado</span></li>
-    <li class="mint"><p class="n">3</p><b>Abrir a OS</b><span>a primeira OT nasce junto</span></li>
-    <li class="mint"><p class="n">✓</p><b>Tudo ou nada</b><span>OS + 1ª OT na mesma transação: se algo falha, nada fica pela metade</span></li>
+    <li><p class="n">1</p><b>Busca o cliente</b><span>não achou? cadastra ali mesmo</span></li>
+    <li><p class="n">2</p><b>Novo cliente</b><span>o CEP preenche o endereço</span></li>
+    <li><p class="n">3</p><b>Novo equipamento</b><span>série, modelo e fotos</span></li>
+    <li><p class="n">4</p><b>Problema e prioridade</b><span>o relato do cliente fica registrado</span></li>
+    <li class="mint"><p class="n">5</p><b>Abrir a OS</b><span>a primeira OT nasce junto</span></li>
+    <li class="mint"><p class="n">✓</p><b>Tudo ou nada</b><span>OS + 1ª OT na mesma transação</span></li>
   </ul>
   <div class="tour" data-w="2560" data-h="1860" style="left:720px;top:140px;width:1104px;height:750px"
-       data-cam="0,0,2560,1860|1690,540,840,360|1690,1150,840,280|1690,1330,840,250|0,0,2560,1860">
+       data-cam="0,0,2560,1860|1690,540,840,360|1690,540,840,360|1690,540,840,360|1690,1150,840,280|1690,1330,840,250|0,0,2560,1860">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O06_ordens_servico.png" width="2560" height="1860" alt="Protótipo: ordens de serviço">
-      <div class="spot" data-spot="-|1742,585,716,265|1742,1185,716,180|1949,1412,378,83|-"></div>
-      <div class="ov txpack on4 pop" style="left:1760px;top:1520px"><b>OS</b><span>+</span><b>1ª OT</b><em>1 transação</em></div>
+      <div class="spot" data-spot="-|1742,600,716,110|-|-|1742,1185,716,180|1949,1412,378,83|-"></div>
+      <div class="ov srch on1 off2" style="left:1742px;top:618px;width:716px;height:77px">Ana Mart<i class="caret"></i></div>
+      <div class="ov drop on1 off2 rise d3" style="left:1742px;top:712px;width:716px"><p>Nenhum cliente encontrado</p><b>+ Novo cliente</b></div>
+      <div class="ov txpack on6 pop" style="left:1760px;top:1520px"><b>OS</b><span>+</span><b>1ª OT</b><em>1 transação</em></div>
     </div></div>
   </div>
+  <div class="A mdl-bg on2 off4" style="left:720px;top:140px;width:1104px;height:750px"></div>
+  <div class="A mdl on2 off3 pop" style="left:842px;top:172px;width:860px">
+    <div class="mdl-h"><p><span>CADASTRO · RF08</span>Novo cliente</p><i>✕</i></div>
+    <div class="mdl-g">
+      <label class="w2">Nome<b>Ana Martins</b></label>
+      <label>Tipo<b class="seg"><u class="on">Pessoa física</u><u>Jurídica</u></b></label>
+      <label>CPF / CNPJ<b>123.456.789-09</b></label>
+      <label>WhatsApp<b>(16) 99812-4410</b></label>
+      <label>CEP<b>14025-000 <em class="on2 pop d6">✓ encontrado</em></b></label>
+      <label class="w2 auto on2 rise d8">Endereço<b>Av. Presidente Vargas, 1200 · Ribeirão Preto/SP <em>preenchido pelo CEP</em></b></label>
+      <label>Vendedor responsável<b>Paulo Reis ▾</b></label>
+      <label>Técnico preferencial<b>Rodrigo Santos ▾</b></label>
+    </div>
+    <div class="mdl-f"><span class="ghost">Cancelar</span><span>Salvar cliente</span></div>
+  </div>
+  <div class="A mdl on3 off4 pop" style="left:842px;top:172px;width:860px">
+    <div class="mdl-h"><p><span>CADASTRO · RF09</span>Novo equipamento</p><i>✕</i></div>
+    <div class="mdl-g">
+      <label class="w2">Cliente<b>Ana Martins <em>✓ cadastrada agora</em></b></label>
+      <label>Categoria<b>Notebook ▾</b></label>
+      <label>Modelo<b>Dell Inspiron 15 ▾</b></label>
+      <label>Nº de série<b>DL-7731-X</b></label>
+      <label>Situação<b class="seg"><u class="on">Ativo</u><u>Inativo</u></b></label>
+      <label class="w2">Fotos do equipamento<span class="ph"><i class="on3 pop d4">📷</i><i class="on3 pop d6">📷</i><i class="add">+</i></span></label>
+    </div>
+    <div class="mdl-f"><span class="ghost">Cancelar</span><span>Salvar equipamento</span></div>
+  </div>
   <div class="base" style="left:660px;top:888px;width:1224px"></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, figura 21; UC03; RF16–17; CT03, CT04, CT15</p>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, figura 21; UC01–03; RF08–09, RF16–17; CT03, CT04, CT15 · cadastros: dados ilustrativos</p>
   <aside class="notes">
-    <p><strong>10 · EDUARDO · 06:45–07:45 (1:00)</strong></p>
+    <p><strong>08 · EDUARDO</strong></p>
     <p><b>Fala:</b> Fernanda localiza cliente e equipamento, registra problema e prioridade. Pelos RF16 e RF17, ao abrir a OS, a primeira OT é criada conforme o papel PRIMEIRA do tipo de atendimento — as duas na mesma transação. Se algo falhar, nada fica gravado pela metade. A animação representa o comportamento previsto.</p>
-    <p><b>Montagem automática:</b> 1 zoom em cliente/equipamento · 2 problema · 3 botão abrir · 4 OS + OT em uma transação.</p>
+    <p><b>Complemento (cadastros):</b> se o cliente não existe, a Fernanda cadastra ali mesmo, sem sair da abertura — nome, tipo, CPF ou CNPJ, WhatsApp e CEP, que preenche o endereço sozinho; vendedor responsável e técnico preferencial (RF08). Depois o equipamento: categoria, modelo, número de série, situação e fotos (RF09).</p><p><b>Montagem automática:</b> 1 busca o cliente: não encontrado · 2 novo cliente · 3 novo equipamento · 4 problema · 5 botão abrir · 6 OS + OT em uma transação.</p>
     <p><b>Atenção:</b> a captura mostra OS-0115 (Ana Martins); OS-0042 é a etiqueta didática.</p>
   </aside>
 </section>
 
 <!-- ===================== 11 · PROGRAMAÇÃO -->
-<section id="programacao" data-n="11" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
-  <div class="trail"><span class="done">Abertura</span><span class="cur">Programação</span><span>Execução</span><span>Orçamento</span><span>Gestão</span><span>Entrega</span></div>
-  <div class="flag" style="top:50px;right:96px">simulação sobre protótipo</div>
-  <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="fernanda"></div><p>Atendente,<br><span>gestor ou administrador</span></p></div>
-  <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b>OT programada</b></div></div>
-  <h2 class="A h" style="left:96px;top:370px;font-size:80px">Programação</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:560px;height:380px">
+<section id="programacao" data-n="9" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
+  <div class="trail"><span class="done">Abertura</span><span data-cls="cur|cur|cur|cur|done">Programação</span><span data-cls="||||cur">Execução</span><span>Orçamento</span><span>Gestão</span><span>Entrega</span></div>
+  <div class="flag" style="top:50px;right:96px" data-txt="simulação sobre protótipo|simulação sobre protótipo|simulação sobre protótipo|simulação sobre protótipo|protótipo · dados ilustrativos">simulação sobre protótipo</div>
+  <div class="A who off4" style="left:96px;top:170px"><div class="ava" data-avatar="fernanda"></div><p>Atendente,<br><span>gestor ou administrador</span></p></div>
+  <div class="A who on4 slideL" style="left:96px;top:170px"><div class="ava" data-avatar="rodrigo"></div><p>Rodrigo<br><span>técnico</span></p></div>
+  <div class="A off4" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b>OT programada</b></div></div>
+  <div class="A on4 rise d1" style="left:96px;top:300px"><div class="os sm">OS-0042 <b data-txt="Em Diagnóstico|Em Diagnóstico|Em Diagnóstico|Em Diagnóstico|OT programada|OT programada|Em Diagnóstico">OT programada</b></div></div>
+  <h2 class="A h off4" style="left:96px;top:370px;font-size:80px">Programação</h2>
+  <h2 class="A h on4 rise d1" style="left:96px;top:370px;font-size:80px">Execução</h2>
+  <ul class="say off4" data-base="0" style="left:96px;top:480px;width:560px;height:380px">
     <li><b>Quem vai, e quando?</b><span>agenda por técnico, data e horário</span></li>
     <li><p class="n">1</p><b>Agenda do técnico</b><span>Rodrigo: 08:00–09:30</span></li>
     <li class="coral"><p class="n">✕</p><b>Horário em conflito</b><span>o mesmo técnico em dois lugares: recusado</span></li>
     <li class="mint"><p class="n">✓</p><b>Horário seguinte</b><span>consecutivo é aceito</span></li>
   </ul>
-  <div class="tour" data-w="2560" data-h="1860" style="left:720px;top:140px;width:1104px;height:750px"
+  <ul class="say tight on4" data-base="4" style="left:96px;top:480px;width:560px;height:470px">
+    <li><b>O trabalho no celular</b><span>OTs atribuídas · iniciar, pausar, retomar</span></li>
+    <li><p class="n">1</p><b>Escolhe o dia</b><span>Hoje · Semana · Todas</span></li>
+    <li><p class="n">2</p><b>Abre a OT</b><span>“Consultar e iniciar”</span></li>
+    <li><p class="n">3</p><b>Checklist e laudo</b><span>sem laudo, a OT não conclui</span></li>
+    <li><p class="n">4</p><b>Fotos</b><span>antes e depois</span></li>
+    <li class="coral"><p class="n">5</p><b>Faltou peça?</b><span>entra no orçamento para o cliente aprovar</span></li>
+  </ul>
+  <div class="tour off4" data-w="2560" data-h="1860" style="left:720px;top:140px;width:1104px;height:750px"
        data-cam="0,0,2560,1860|470,520,800,700|470,520,800,700|0,0,2560,1860">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O07_programacao.png" width="2560" height="1860" alt="Protótipo: agenda">
       <div class="ov slot coral on2 off3" style="left:660px;top:770px;width:540px;height:130px"><div class="shk2">09:00–10:00 · conflito</div></div>
@@ -343,141 +373,133 @@
       <div class="spot" data-spot="-|637,692,573,145|637,692,573,210|637,692,573,284"></div>
     </div></div>
   </div>
-  <div class="base" style="left:660px;top:888px;width:1224px"></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, figura 22; UC04; RF23; CT05–06 · blocos coloridos: demonstração</p>
-  <aside class="notes">
-    <p><strong>11 · EDUARDO · 07:45–08:35 (0:50)</strong></p>
-    <p><b>Fala:</b> A agenda é por técnico, data e horário. Atendente, gestor ou administrador podem programar. Pelo RF23, o mesmo técnico não pode ter horários sobrepostos — consecutivos são aceitos. Não prometemos roteirização automática.</p>
-    <p><b>Montagem automática:</b> 1 zoom na agenda do Rodrigo · 2 tentativa sobreposta treme e é recusada · 3 horário seguinte aceito.</p>
-  </aside>
-</section>
-
-<!-- ===================== 12 · EXECUÇÃO -->
-<section id="execucao" data-n="12" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
-  <div class="trail"><span class="done">Abertura</span><span class="done">Programação</span><span class="cur">Execução</span><span>Orçamento</span><span>Gestão</span><span>Entrega</span></div>
-  <div class="flag" style="top:50px;right:96px">protótipo · dados ilustrativos</div>
-  <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="rodrigo"></div><p>Rodrigo<br><span>técnico</span></p></div>
-  <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b >Em Diagnóstico</b></div></div>
-  <h2 class="A h" style="left:96px;top:370px;font-size:80px">Execução</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:560px;height:380px">
-    <li><b>O trabalho no celular</b><span>OTs atribuídas, iniciar, pausar, retomar · sem modo offline no MVP</span></li>
-    <li><p class="n">1</p><b>Laudo obrigatório</b><span>sem laudo, a OT não conclui</span></li>
-    <li><p class="n">2</p><b>Fotos</b><span>antes e depois</span></li>
-    <li><p class="n">3</p><b>Checklist</b><span>do tipo de intervenção</span></li>
-    <li class="coral"><p class="n">4</p><b>Faltou peça?</b><span>entra no orçamento para o cliente aprovar</span></li>
-  </ul>
-  <div class="tour soft" data-w="2200" data-h="2000" style="left:720px;top:140px;width:1104px;height:760px"
-       data-cam="0,0,2200,2000|1170,900,820,820|1170,1300,820,360|1170,480,820,480|0,0,2200,2000">
+  <div class="tour soft on4" data-w="2200" data-h="2000" style="left:720px;top:140px;width:1104px;height:760px"
+       data-cam="0,0,2200,2000|0,0,2200,2000|0,0,2200,2000|0,0,2200,2000|0,0,2200,2000|200,300,880,640|200,560,880,480|1180,500,820,860|1180,1150,820,480|1180,1250,820,420">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O09_tecnico_mobile.png" width="2200" height="2000" alt="Protótipo mobile do técnico">
-      <div class="ov badge on1 off2 pop" style="left:1610px;top:1700px">laudo obrigatório</div>
-      <div class="ov badge on4 pop" style="left:1590px;top:1505px">peça → orçamento</div>
-      <div class="spot" data-spot="-|1208,942,741,386|1207,1361,742,114|1208,529,741,382|1207,1507,366,61"></div>
+      <i class="tapr t5" style="left:378px;top:510px"></i>
+      <i class="tapr t6" style="left:621px;top:932px"></i>
+      <div class="ov okbox on7 pop d6" style="left:1240px;top:814px">✓</div>
+      <div class="ov ffill on7 rise d8" style="left:1242px;top:1219px;width:712px;height:76px">Troca da fonte · testes OK</div>
+      <div class="ov badge on7 off8 pop d10" style="left:1560px;top:960px">laudo obrigatório</div>
+      <div class="ov phf on8 pop d2" style="left:1207px;top:1361px;width:362px;height:114px"><b>📷</b> antes ✓</div>
+      <div class="ov phf on8 pop d5" style="left:1589px;top:1361px;width:362px;height:114px"><b>📷</b> depois ✓</div>
+      <div class="ov badge on9 pop d2" style="left:1600px;top:1500px">peça → orçamento</div>
+      <div class="spot" data-spot="-|-|-|-|-|258,476,241,69|251,588,742,417|1208,529,741,800|1207,1361,742,114|1207,1507,366,61"></div>
     </div></div>
   </div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, figura 24; UC05–06; RF24–30</p>
+  <div class="base" style="left:660px;top:888px;width:1224px"></div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, figuras 22 e 24; UC04–06; RF23–30; CT05–06 · blocos coloridos: demonstração · sem modo offline no MVP</p>
   <aside class="notes">
-    <p><strong>12 · EDUARDO · 08:35–09:40 (1:05)</strong></p>
+    <p><strong>09 · EDUARDO</strong></p>
+    <p><b>Fala:</b> A agenda é por técnico, data e horário. Atendente, gestor ou administrador podem programar. Pelo RF23, o mesmo técnico não pode ter horários sobrepostos — consecutivos são aceitos. Não prometemos roteirização automática.</p>
+    <p><b>Montagem automática:</b> 1 zoom na agenda do Rodrigo · 2 tentativa sobreposta treme e é recusada · 3 horário seguinte aceito.</p>
+  <p><b>— continua (segunda parte: execução) —</b></p>
+    <p><strong>09 · EDUARDO</strong></p>
     <p><b>Fala:</b> Rodrigo vê as OTs atribuídas a ele, inicia, pausa, retoma e registra evidências. O laudo é obrigatório para concluir. Se o diagnóstico mostrar que falta uma peça, ela entra no orçamento. Concluído o diagnóstico, o sistema gera um rascunho de orçamento — uma única vez. Não há operação offline no MVP. (Aguardando Peça só acontece depois, na execução, se a peça aprovada ainda não chegou.)</p>
     <p><b>Montagem automática:</b> 1 laudo · 2 fotos · 3 checklist · 4 faltou peça → entra no orçamento.</p>
-  </aside>
+  <p><b>Animação nova (execução):</b> 4 visão geral · 5 o técnico escolhe o dia (Hoje · 3) · 6 abre a OT-0201 em “Consultar e iniciar” · 7 checklist e laudo · 8 fotos antes/depois · 9 faltou peça → orçamento.</p></aside>
 </section>
 
 <!-- ===================== 13 · ORÇAMENTO -->
-<section id="orcamento" data-n="13" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+<section id="orcamento" data-n="10" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
   <div class="trail"><span class="done">Abertura</span><span class="done">Programação</span><span class="done">Execução</span><span class="cur">Orçamento</span><span>Gestão</span><span>Entrega</span></div>
-  <div class="flag" style="top:50px;right:96px">demonstração · não é captura</div>
+  <div class="flag" style="top:50px;right:96px">tela de demonstração · dados ilustrativos</div>
   <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="vendedor"></div><p>Vendedor<br><span>e cliente</span></p></div>
-  <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b data-txt="Aguardando Aprovação|Aprovada" data-cls="sun|mint">Aguardando Aprovação</b></div></div>
+  <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b data-txt="Em Diagnóstico|Em Diagnóstico|Aguardando Aprovação|Aprovada" data-cls="||sun|mint">Em Diagnóstico</b></div></div>
   <h2 class="A h" style="left:96px;top:370px;font-size:80px">Orçamento</h2>
   <p class="A sub" style="left:96px;top:470px;width:560px;margin:0">Aprovação registrada.<br><b style="color:var(--ink)">Execução autorizada.</b></p>
   <div class="tour soft" data-w="2560" data-h="1860" style="left:96px;top:640px;width:520px;height:330px;rotate:-2deg" data-cam="476,535,1204,975,1">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O08_funil_orcamentos.png" width="2560" height="1860" alt="Protótipo: funil de orçamentos"></div></div>
   </div>
   <p class="A cap" style="left:640px;top:930px;font-size:20px">↖ protótipo (figura 23)</p>
-  <div class="A lane l1" style="left:720px;top:170px"><p>Aguardando aprovação</p></div>
-  <div class="A lane l2" style="left:1290px;top:170px"><p>Aprovado</p></div>
-  <div class="qcard" data-mv="750 260|1320 260">
-    <i data-ico="d-doc" style="display:block;width:90px;height:90px"></i>
-    <div><p class="mono" style="font-size:20px;color:var(--mute)">ORÇAMENTO · versão 1</p><p style="font-family:var(--disp);font-size:38px;font-weight:700">OS-0042</p><p style="font-size:22px;color:var(--ink2)">itens · valores · validade</p></div>
-    <div class="stamp">APROVADO</div>
-  </div>
-  <div class="A evid on2" style="left:1320px;top:500px">
-    <p class="on2 slideR d1"><span>✓</span>data da decisão</p>
-    <p class="on2 slideR d3"><span>✓</span>responsável</p>
-    <p class="on2 slideR d5"><span>✓</span>evidência</p>
-  </div>
-  <div class="A otborn on3 pop" style="left:1320px;top:740px"><i data-ico="d-tools"></i><p><span>OT</span> Execução<small>liberada uma única vez</small></p></div>
-  <div class="A nope on3 rise d3" style="left:750px;top:560px"><b>Reprovou?</b><span>→ Sem Reparo: devolve sem executar</span></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <div class="A uiw" style="left:700px;top:150px;width:1124px;height:762px"><div class="ui">
+    <aside class="ui-side"><p class="ui-logo">Field<b>OS</b></p><p class="ui-sub">GESTÃO DE SERVIÇOS</p><ul><li>Visão geral</li><li>Ordens de serviço</li><li>Ordens técnicas</li><li>Programação</li><li class="on">Orçamentos</li><li>Clientes</li><li>Equipamentos</li></ul><p class="ui-foot">Assistência de informática<br><b>Ambiente demonstrativo</b></p></aside>
+    <div class="ui-main">
+      <div class="ui-top"><span>Orçamentos &nbsp;/&nbsp; ORC-0088</span><span class="ui-user"><b>PR</b>Paulo Reis · Vendedor</span></div>
+      <div class="ui-body">
+        <div class="ui-head"><div><p class="ui-k">ORÇAMENTO</p><h3>ORC-0088 · versão 1 <em data-txt="Rascunho|Rascunho|Aguardando aprovação|Aprovado" data-cls="b-open|b-open|b-pend|b-ok">Rascunho</em></h3><p class="ui-m">OS-0042 · Ana Martins · Notebook Dell Inspiron 15 · gerado após o diagnóstico (OT-0231)</p></div>
+          <div style="display:flex;gap:10px"><span class="ui-btn ghost" data-cls="||hl|">Gerar PDF</span><span class="ui-btn" data-cls="|||hl|">Registrar decisão</span></div></div>
+        <div class="ui-grid">
+          <div>
+            <div class="ui-card" data-cls="|hl|||">
+              <p class="ui-ct">Itens</p>
+              <div class="ui-row on1 slideL"><span><b>SSD 480 GB</b><small>peça · 1 un.</small></span><b>R$ 289,00</b></div>
+              <div class="ui-row on1 slideL d2"><span><b>Mão de obra</b><small>troca e instalação</small></span><b>R$ 150,00</b></div>
+              <div class="ui-sum"><span>Total</span><span>R$ <span data-count="439" data-at="1">0</span>,00</span></div>
+            </div>
+            <div class="ui-card" data-cls="||hl||">
+              <p class="ui-ct">Validade e condições</p>
+              <div class="ui-row"><span>Validade</span><b>10 dias · até 20/03/2027</b></div>
+              <div class="ui-row"><span>Condições</span><b>pagamento na retirada · garantia 90 dias</b></div>
+              <div class="ui-row on2 pop d3"><span>📄 ORC-0088-v1.pdf</span><em class="b-ok">PDF gerado ✓</em></div>
+            </div>
+          </div>
+          <div>
+            <div class="ui-card dashed off3"><p class="ui-ct">Decisão do cliente</p><p class="ui-m">aguardando a resposta do cliente…</p></div>
+            <div class="ui-card dec on3 pop" data-cls="|||hl|" style="margin-top:-168px">
+              <p class="ui-ct">Decisão do cliente &nbsp;<em class="b-ok">Aprovado</em></p>
+              <div class="ui-row"><span>Responsável</span><b>Ana Martins</b></div>
+              <div class="ui-row"><span>Data</span><b>10/03/2027 · 09:05</b></div>
+              <div class="ui-row"><span>Evidência</span><b>📎 mensagem do cliente</b></div>
+            </div>
+            <div class="ui-card on4 rise" data-cls="||||hl">
+              <p class="ui-ct">OTs criadas pela aprovação</p>
+              <div class="ui-row on4 slideR d2"><span><b>OT-0232 · Execução</b><small>Rodrigo Santos · troca de SSD</small></span><em class="b-pend">Pendente</em></div>
+              <div class="ui-row on4 slideR d4"><span><b>OT-0233 · Teste final</b><small>depois da execução</small></span><em class="b-pend">Pendente</em></div>
+              <p class="ui-dec" style="background:#FFF1EE;color:#B4432F">Reprovou? → Sem Reparo: devolve sem executar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, figura 23; UC07; RF30–34 · portal público do cliente é expansão futura</p>
   <aside class="notes">
-    <p><strong>13 · EDUARDO · 09:40–10:40 (1:00)</strong></p>
+    <p><strong>10 · EDUARDO</strong></p>
     <p><b>Fala:</b> O vendedor registra itens, valores, versão, validade e a decisão — com data, responsável e evidência. A aprovação libera as OTs de execução sem duplicar; uma alteração exige nova versão e nova decisão. Se o cliente reprovar, não há execução: a OS vai para Sem Reparo e o equipamento é devolvido. Portal público do cliente é trabalho futuro.</p>
-    <p><b>Montagem automática:</b> 1 o orçamento desliza para “Aprovado” e leva o carimbo · 2 evidências · 3 nasce a OT de execução (uma vez) e o caminho da reprovação.</p>
+    <p><b>Tela:</b> ORC-0088, versão 1, da OS-0042 (Ana Martins, Dell Inspiron 15): SSD 480 GB R$ 289 + mão de obra R$ 150 = R$ 439; validade 10 dias; PDF; decisão aprovada por Ana Martins em 10/03/2027 09:05 com evidência; a aprovação cria a OT-0232 (Execução) e a OT-0233 (Teste final).</p><p><b>Montagem automática:</b> 1 itens e total · 2 validade, condições e PDF (Aguardando aprovação) · 3 decisão com responsável, data e evidência (Aprovado) · 4 as OTs criadas, uma única vez, e o caminho da reprovação.</p>
   </aside>
 </section>
 
 <!-- ===================== 14 · GESTÃO -->
-<section id="gestao" data-n="14" data-timing="45" data-auto-animate data-background-color="#F5F3FF">
+<section id="gestao" data-n="11" data-timing="45" data-auto-animate data-background-color="#F5F3FF">
   <div class="trail"><span class="done">Abertura</span><span class="done">Programação</span><span class="done">Execução</span><span class="done">Orçamento</span><span class="cur">Gestão</span><span>Entrega</span></div>
-  <div class="flag" style="top:50px;right:96px">protótipo · dados ilustrativos</div>
+  <div class="flag" style="top:50px;right:96px" data-txt="protótipo · dados ilustrativos|protótipo · dados ilustrativos|protótipo · dados ilustrativos|protótipo · dados ilustrativos|protótipo · dados ilustrativos|tela de demonstração · dados ilustrativos">protótipo · dados ilustrativos</div>
   <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="marcos"></div><p>Marcos<br><span>administrador</span></p></div>
   <div class="A" style="left:96px;top:300px"><div class="os sm" data-id="os">OS-0042 <b class="sun">Aguard. Fechamento</b></div></div>
   <h2 class="A h" style="left:96px;top:370px;font-size:80px">Gestão</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:560px;height:380px">
+  <ul class="say tight" data-base="0" style="left:96px;top:480px;width:580px;height:480px">
     <li><b>Tudo à vista</b><span>do que entrou ao que está pronto</span></li>
     <li><p class="n">1</p><b>Panorama</b><span>abertas, em execução, pendentes, prontas</span></li>
     <li><p class="n">2</p><b>Ordens paradas</b><span>o que precisa de atenção</span></li>
     <li><p class="n">3</p><b>Carga da equipe</b><span>quantas OTs cada técnico tem</span></li>
-    <li class="coral"><p class="n">4</p><b>Prazos</b><span>há quanto tempo sem atualização · fechar e entregar são registros separados</span></li>
+    <li class="coral"><p class="n">4</p><b>Prazos</b><span>há quanto tempo sem atualização</span></li>
+    <li class="mint"><p class="n">5</p><b>A ficha da OS</b><span>OTs, orçamento e linha do tempo num só lugar</span></li>
   </ul>
   <div class="tour" data-w="2560" data-h="1860" style="left:720px;top:140px;width:1104px;height:750px"
-       data-cam="0,0,2560,1860|476,400,2023,330|477,746,1385,841|1880,1210,640,500|0,0,2560,1860">
+       data-cam="0,0,2560,1860|476,400,2023,330|477,746,1385,841|1880,1210,640,500|0,0,2560,1860|0,0,2560,1860">
     <div class="vp"><div class="cam"><img src="assets/prototipos/O05_dashboard.png" width="2560" height="1860" alt="Protótipo: visão geral">
-      <div class="spot" data-spot="-|477,418,2020,282|477,746,1385,841|1902,1231,597,459|1574,870,288,630"></div>
-      <div class="spot coral nodim" data-spot="-|-|-|-|477,1623,1385,88"></div>
+      <div class="spot" data-spot="-|477,418,2020,282|477,746,1385,841|1902,1231,597,459|1574,870,288,630|-"></div>
+      <div class="spot coral nodim" data-spot="-|-|-|-|477,1623,1385,88|-"></div>
     </div></div>
   </div>
-  <div class="base" style="left:660px;top:888px;width:1224px"></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, figura 20; UC08, UC10; RF19, RF37 · indicadores apoiam decisões; redução de tempo não medida</p>
-  <aside class="notes">
-    <p><strong>14 · EDUARDO · 10:40–11:25 (0:45)</strong></p>
-    <p><b>Fala:</b> Marcos vê os estados, as ordens paradas e a distribuição das OTs por técnico. Os indicadores apoiam decisões; não afirmamos redução de tempo. Concluídas as OTs obrigatórias, fechamento e entrega são registros distintos, com recebedor e data obrigatórios.</p>
-    <p><b>Atenção:</b> a captura mostra “Marcos Andrade · Gestor”; a persona é Administrador (perfis acumuláveis).</p>
-    <p><b>Ponte (→ Paloma):</b> “E se o equipamento voltar?”</p>
-  </aside>
-</section>
-
-<!-- ===================== NOVO · FICHA DA OS -->
-<section id="ficha-os" data-n="15" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
-  <div class="flag" style="top:50px;right:96px">tela de exemplo · dados ilustrativos</div>
-  <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="fernanda"></div><p>Fernanda<br><span>atendente</span></p></div>
-  <div class="A" style="left:96px;top:300px"><div class="os sm">OS-0042 <b class="mint">Em execução</b></div></div>
-  <h2 class="A h" style="left:96px;top:370px;font-size:80px">Ficha da OS</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:540px;height:380px">
-    <li><b>Tudo de uma OS numa tela</b><span>a cliente liga e a Fernanda responde na hora</span></li>
-    <li><p class="n">1</p><b>Tarefas (OTs)</b><span>quem faz e em que etapa está</span></li>
-    <li><p class="n">2</p><b>Orçamento</b><span>valor, versão e quem aprovou, com evidência</span></li>
-    <li><p class="n">3</p><b>Linha do tempo</b><span>cada mudança com data e usuário</span></li>
-  </ul>
-  <div class="A uiw" style="left:700px;top:150px;width:1124px;height:762px"><div class="ui">
+  <div class="A uiw on5 pop" style="left:720px;top:140px;width:1104px;height:750px;z-index:4"><div class="ui">
     <aside class="ui-side"><p class="ui-logo">Field<b>OS</b></p><p class="ui-sub">GESTÃO DE SERVIÇOS</p><ul><li>Visão geral</li><li class="on">Ordens de serviço</li><li>Ordens técnicas</li><li>Programação</li><li>Orçamentos</li><li>Clientes</li><li>Equipamentos</li></ul><p class="ui-foot">Assistência de informática<br><b>Ambiente demonstrativo</b></p></aside>
     <div class="ui-main">
-      <div class="ui-top"><span>Ordens de serviço &nbsp;/&nbsp; OS-0042</span><span class="ui-user"><b>FL</b>Fernanda Lima · Atendente</span></div>
+      <div class="ui-top"><span>Ordens de serviço &nbsp;/&nbsp; OS-0042</span><span class="ui-user"><b>MA</b>Marcos Andrade · Administrador</span></div>
       <div class="ui-body">
-        <div class="ui-head"><div><p class="ui-k">ORDEM DE SERVIÇO</p><h3>OS-0042 <em class="b-exec">Em execução</em></h3><p class="ui-m">Ana Martins · Notebook Dell Inspiron 15 · Manutenção corretiva · prazo 12/03/2027</p></div><span class="ui-btn ghost">Registrar entrega</span></div>
+        <div class="ui-head"><div><p class="ui-k">ORDEM DE SERVIÇO</p><h3>OS-0042 <em class="b-pend">Aguard. Fechamento</em></h3><p class="ui-m">Ana Martins · Notebook Dell Inspiron 15 · Manutenção corretiva · prazo 12/03/2027</p></div><span class="ui-btn">Fechar e registrar entrega</span></div>
         <div class="ui-grid">
           <div>
-            <div class="ui-card" data-cls="|hl||">
+            <div class="ui-card">
               <p class="ui-ct">Ordens técnicas</p>
               <div class="ui-row"><span><b>OT-0231 · Diagnóstico</b><small>Rodrigo Santos · laudo preenchido</small></span><em class="b-done">Concluída</em></div>
-              <div class="ui-row"><span><b>OT-0232 · Execução</b><small>Rodrigo Santos · troca de SSD</small></span><em class="b-exec">Em execução</em></div>
-              <div class="ui-row"><span><b>OT-0233 · Teste final</b><small>a fazer depois da execução</small></span><em class="b-pend">Pendente</em></div>
+              <div class="ui-row"><span><b>OT-0232 · Execução</b><small>Rodrigo Santos · troca de SSD</small></span><em class="b-done">Concluída</em></div>
+              <div class="ui-row"><span><b>OT-0233 · Teste final</b><small>Rodrigo Santos · equipamento ok</small></span><em class="b-done">Concluída</em></div>
             </div>
-            <div class="ui-card" data-cls="||hl|">
+            <div class="ui-card">
               <p class="ui-ct">Orçamento ORC-0088 · versão 1 &nbsp;<em class="b-ok">Aprovado</em></p>
               <div class="ui-row"><span>SSD 480 GB</span><b>R$ 289,00</b></div>
               <div class="ui-row"><span>Mão de obra · troca e instalação</span><b>R$ 150,00</b></div>
@@ -485,29 +507,32 @@
               <p class="ui-dec">Aprovado por Ana Martins · 10/03/2027 09:05 · evidência: mensagem do cliente anexada</p>
             </div>
           </div>
-          <div class="ui-card ui-tl" data-cls="|||hl">
+          <div class="ui-card ui-tl">
             <p class="ui-ct">Linha do tempo</p>
-            <div class="ev"><i class="dot"></i><p><b>Em execução</b><small>10/03 10:30 · Rodrigo Santos</small></p></div>
+            <div class="ev"><i class="dot"></i><p><b>Aguard. fechamento</b><small>11/03 16:20 · OTs obrigatórias concluídas</small></p></div><div class="ev"><i class="dot"></i><p><b>Em execução</b><small>10/03 10:30 · Rodrigo Santos</small></p></div>
             <div class="ev"><i class="dot"></i><p><b>Aprovada</b><small>10/03 09:05 · vendedor · decisão registrada</small></p></div>
             <div class="ev"><i class="dot"></i><p><b>Aguardando aprovação</b><small>09/03 16:40 · orçamento enviado</small></p></div>
-            <div class="ev"><i class="dot"></i><p><b>Em diagnóstico</b><small>09/03 14:00 · Rodrigo Santos</small></p></div>
+            
             <div class="ev"><i class="dot"></i><p><b>Aberta</b><small>09/03 08:12 · Fernanda Lima</small></p></div>
           </div>
         </div>
       </div>
     </div>
   </div></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Tela de exemplo feita para a apresentação, no estilo dos protótipos do TCC · RF16–RF19, RF31, UC08 · dados fictícios</p>
+  <div class="base" style="left:660px;top:888px;width:1224px"></div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, figura 20; UC08, UC10; RF19, RF37 · indicadores apoiam decisões; redução de tempo não medida</p>
   <aside class="notes">
-    <p><strong>15 · EDUARDO</strong></p>
-    <p><b>Fala:</b> Esta é a ficha de uma OS. Quando a Ana liga perguntando do notebook, a Fernanda abre esta tela e responde na hora. (clique) Aqui estão as tarefas: o diagnóstico já foi feito, a troca de SSD está em execução e o teste final vem depois. (clique) Aqui o orçamento: R$ 439, versão 1, aprovado pela Ana, com data e a evidência anexada. (clique) E a linha do tempo mostra cada mudança de etapa, com data e quem fez. É o fim do “deixa eu perguntar para o técnico”.</p>
-    <p><b>Se perguntarem:</b> é uma tela de exemplo feita para a apresentação, no mesmo estilo dos protótipos do TCC. Os dados são fictícios.</p>
+    <p><strong>11 · EDUARDO</strong></p>
+    <p><b>Fala:</b> Marcos vê os estados, as ordens paradas e a distribuição das OTs por técnico. Os indicadores apoiam decisões; não afirmamos redução de tempo. Concluídas as OTs obrigatórias, fechamento e entrega são registros distintos, com recebedor e data obrigatórios.</p>
+    <p><b>Complemento (passo 5):</b> clicando numa OS, o Marcos abre a ficha completa: as três OTs (diagnóstico, execução, teste final), o orçamento aprovado com a decisão registrada e a linha do tempo com quem fez o quê e quando. Com as OTs concluídas, a OS fica Aguardando Fechamento; fechar e entregar são registros separados.</p>
+    <p><b>Atenção:</b> a captura mostra “Marcos Andrade · Gestor”; a persona é Administrador (perfis acumuláveis).</p>
+    <p><b>Ponte (→ Paloma):</b> “E se o equipamento voltar?”</p>
   </aside>
 </section>
 
 <!-- ===================== 15 · RETORNO -->
-<section id="retorno" data-n="16" data-timing="55" class="dark" data-auto-animate data-background-color="#17153A">
+<section id="retorno" data-n="12" data-timing="55" class="dark" data-auto-animate data-background-color="#17153A">
   <h2 class="A h" style="left:96px;top:90px">E se o notebook <span class="mk">voltar</span>?</h2>
   <p class="A sub" style="left:96px;top:190px;margin:0">Perguntamos: mesma OS ou uma nova?</p>
   <div class="A vote" style="left:1000px;top:330px;width:820px;height:400px"></div>
@@ -528,75 +553,26 @@
   <span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, figura 9; UC14; RF40–41; CT41–42 · 44,8% × 44,8% · n = 29</p>
   <aside class="notes">
-    <p><strong>16 · PALOMA · 11:25–12:20 (0:55)</strong></p>
+    <p><strong>12 · PALOMA</strong></p>
     <p><b>Fala:</b> Perguntamos o que fazer quando o equipamento volta. Empate: 13 registrariam na mesma OS, 13 numa nova e 3 não souberam — 44,8% em cada grupo. Isso orientou a solução: histórico por equipamento e uma nova OS de retorno ou garantia, vinculada à original (RF40 e RF41). O novo registro não perde o histórico, o equipamento precisa ser o mesmo e a garantia admite fechamento sem cobrança.</p>
     <p><b>Montagem automática:</b> 1 os 29 pontos se dividem em 13 / 13 / 3 · 2 o notebook volta e nasce a OS-0043 ligada à origem.</p>
     <p><b>Ponte:</b> “Resolve o problema. Mas faz sentido como negócio?”</p>
   </aside>
 </section>
 
-<!-- ===================== NOVO · FICHA DO EQUIPAMENTO -->
-<section id="ficha-equip" data-n="17" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
-  <div class="flag" style="top:50px;right:96px">tela de exemplo · dados ilustrativos</div>
-  <div class="A who" style="left:96px;top:170px"><div class="ava" data-avatar="rodrigo"></div><p>Rodrigo<br><span>técnico</span></p></div>
-  <div class="A" style="left:96px;top:300px"><div class="os sm">OS-0043 <b class="sun">retorno · garantia</b></div></div>
-  <h2 class="A h" style="left:96px;top:376px;font-size:64px">Ficha do aparelho</h2>
-  <ul class="say" data-base="0" style="left:96px;top:480px;width:540px;height:380px">
-    <li><b>Lê o QR code da etiqueta</b><span>e cai direto na ficha do notebook</span></li>
-    <li><p class="n">1</p><b>Histórico completo</b><span>todas as OS do aparelho, com laudo e orçamento</span></li>
-    <li><p class="n">2</p><b>Abrir retorno</b><span>nova OS ligada à original · garantia sem cobrança</span></li>
-  </ul>
-  <div class="A uiw" style="left:700px;top:150px;width:1124px;height:762px"><div class="ui">
-    <aside class="ui-side"><p class="ui-logo">Field<b>OS</b></p><p class="ui-sub">GESTÃO DE SERVIÇOS</p><ul><li>Visão geral</li><li>Ordens de serviço</li><li>Ordens técnicas</li><li>Programação</li><li>Orçamentos</li><li>Clientes</li><li class="on">Equipamentos</li></ul><p class="ui-foot">Assistência de informática<br><b>Ambiente demonstrativo</b></p></aside>
-    <div class="ui-main">
-      <div class="ui-top"><span>Equipamentos &nbsp;/&nbsp; EQ-0318</span><span class="ui-user"><b>RS</b>Rodrigo Santos · Técnico</span></div>
-      <div class="ui-body">
-        <div class="ui-head"><div><p class="ui-k">EQUIPAMENTO</p><h3>Notebook Dell Inspiron 15</h3><p class="ui-m">Cliente: Ana Martins · nº de série BR-DL15-07731 · categoria: notebook</p></div><span class="ui-btn" data-cls="||hl">+ Abrir retorno</span></div>
-        <div class="ui-grid g2">
-          <div class="ui-card ui-label" data-cls="|">
-            <p class="ui-ct">Etiqueta do equipamento</p>
-            <svg class="qr" viewBox="-2 -2 25 25" aria-hidden="true"><rect x="-2" y="-2" width="25" height="25" fill="#fff"/><g fill="#14273D"><rect x="0" y="0" width="1" height="1"/><rect x="1" y="0" width="1" height="1"/><rect x="2" y="0" width="1" height="1"/><rect x="3" y="0" width="1" height="1"/><rect x="4" y="0" width="1" height="1"/><rect x="5" y="0" width="1" height="1"/><rect x="6" y="0" width="1" height="1"/><rect x="9" y="0" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="11" y="0" width="1" height="1"/><rect x="14" y="0" width="1" height="1"/><rect x="15" y="0" width="1" height="1"/><rect x="16" y="0" width="1" height="1"/><rect x="17" y="0" width="1" height="1"/><rect x="18" y="0" width="1" height="1"/><rect x="19" y="0" width="1" height="1"/><rect x="20" y="0" width="1" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="11" y="1" width="1" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="14" y="1" width="1" height="1"/><rect x="20" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="2" y="2" width="1" height="1"/><rect x="3" y="2" width="1" height="1"/><rect x="4" y="2" width="1" height="1"/><rect x="6" y="2" width="1" height="1"/><rect x="8" y="2" width="1" height="1"/><rect x="10" y="2" width="1" height="1"/><rect x="11" y="2" width="1" height="1"/><rect x="14" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="17" y="2" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="20" y="2" width="1" height="1"/><rect x="0" y="3" width="1" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="3" y="3" width="1" height="1"/><rect x="4" y="3" width="1" height="1"/><rect x="6" y="3" width="1" height="1"/><rect x="9" y="3" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="14" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="17" y="3" width="1" height="1"/><rect x="18" y="3" width="1" height="1"/><rect x="20" y="3" width="1" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="2" y="4" width="1" height="1"/><rect x="3" y="4" width="1" height="1"/><rect x="4" y="4" width="1" height="1"/><rect x="6" y="4" width="1" height="1"/><rect x="10" y="4" width="1" height="1"/><rect x="11" y="4" width="1" height="1"/><rect x="14" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="17" y="4" width="1" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="9" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="14" y="5" width="1" height="1"/><rect x="20" y="5" width="1" height="1"/><rect x="0" y="6" width="1" height="1"/><rect x="1" y="6" width="1" height="1"/><rect x="2" y="6" width="1" height="1"/><rect x="3" y="6" width="1" height="1"/><rect x="4" y="6" width="1" height="1"/><rect x="5" y="6" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="12" y="6" width="1" height="1"/><rect x="14" y="6" width="1" height="1"/><rect x="15" y="6" width="1" height="1"/><rect x="16" y="6" width="1" height="1"/><rect x="17" y="6" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="19" y="6" width="1" height="1"/><rect x="20" y="6" width="1" height="1"/><rect x="1" y="8" width="1" height="1"/><rect x="2" y="8" width="1" height="1"/><rect x="3" y="8" width="1" height="1"/><rect x="4" y="8" width="1" height="1"/><rect x="5" y="8" width="1" height="1"/><rect x="6" y="8" width="1" height="1"/><rect x="7" y="8" width="1" height="1"/><rect x="9" y="8" width="1" height="1"/><rect x="10" y="8" width="1" height="1"/><rect x="11" y="8" width="1" height="1"/><rect x="12" y="8" width="1" height="1"/><rect x="16" y="8" width="1" height="1"/><rect x="18" y="8" width="1" height="1"/><rect x="19" y="8" width="1" height="1"/><rect x="5" y="9" width="1" height="1"/><rect x="6" y="9" width="1" height="1"/><rect x="7" y="9" width="1" height="1"/><rect x="8" y="9" width="1" height="1"/><rect x="9" y="9" width="1" height="1"/><rect x="12" y="9" width="1" height="1"/><rect x="14" y="9" width="1" height="1"/><rect x="16" y="9" width="1" height="1"/><rect x="17" y="9" width="1" height="1"/><rect x="18" y="9" width="1" height="1"/><rect x="20" y="9" width="1" height="1"/><rect x="2" y="10" width="1" height="1"/><rect x="3" y="10" width="1" height="1"/><rect x="6" y="10" width="1" height="1"/><rect x="7" y="10" width="1" height="1"/><rect x="8" y="10" width="1" height="1"/><rect x="11" y="10" width="1" height="1"/><rect x="12" y="10" width="1" height="1"/><rect x="13" y="10" width="1" height="1"/><rect x="18" y="10" width="1" height="1"/><rect x="1" y="11" width="1" height="1"/><rect x="3" y="11" width="1" height="1"/><rect x="4" y="11" width="1" height="1"/><rect x="5" y="11" width="1" height="1"/><rect x="8" y="11" width="1" height="1"/><rect x="10" y="11" width="1" height="1"/><rect x="13" y="11" width="1" height="1"/><rect x="16" y="11" width="1" height="1"/><rect x="0" y="12" width="1" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="2" y="12" width="1" height="1"/><rect x="6" y="12" width="1" height="1"/><rect x="7" y="12" width="1" height="1"/><rect x="10" y="12" width="1" height="1"/><rect x="12" y="12" width="1" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="18" y="12" width="1" height="1"/><rect x="20" y="12" width="1" height="1"/><rect x="8" y="13" width="1" height="1"/><rect x="11" y="13" width="1" height="1"/><rect x="12" y="13" width="1" height="1"/><rect x="15" y="13" width="1" height="1"/><rect x="17" y="13" width="1" height="1"/><rect x="18" y="13" width="1" height="1"/><rect x="19" y="13" width="1" height="1"/><rect x="0" y="14" width="1" height="1"/><rect x="1" y="14" width="1" height="1"/><rect x="2" y="14" width="1" height="1"/><rect x="3" y="14" width="1" height="1"/><rect x="4" y="14" width="1" height="1"/><rect x="5" y="14" width="1" height="1"/><rect x="6" y="14" width="1" height="1"/><rect x="8" y="14" width="1" height="1"/><rect x="9" y="14" width="1" height="1"/><rect x="10" y="14" width="1" height="1"/><rect x="12" y="14" width="1" height="1"/><rect x="15" y="14" width="1" height="1"/><rect x="16" y="14" width="1" height="1"/><rect x="18" y="14" width="1" height="1"/><rect x="19" y="14" width="1" height="1"/><rect x="0" y="15" width="1" height="1"/><rect x="6" y="15" width="1" height="1"/><rect x="12" y="15" width="1" height="1"/><rect x="13" y="15" width="1" height="1"/><rect x="14" y="15" width="1" height="1"/><rect x="15" y="15" width="1" height="1"/><rect x="16" y="15" width="1" height="1"/><rect x="20" y="15" width="1" height="1"/><rect x="0" y="16" width="1" height="1"/><rect x="2" y="16" width="1" height="1"/><rect x="3" y="16" width="1" height="1"/><rect x="4" y="16" width="1" height="1"/><rect x="6" y="16" width="1" height="1"/><rect x="8" y="16" width="1" height="1"/><rect x="9" y="16" width="1" height="1"/><rect x="11" y="16" width="1" height="1"/><rect x="12" y="16" width="1" height="1"/><rect x="13" y="16" width="1" height="1"/><rect x="14" y="16" width="1" height="1"/><rect x="15" y="16" width="1" height="1"/><rect x="16" y="16" width="1" height="1"/><rect x="18" y="16" width="1" height="1"/><rect x="0" y="17" width="1" height="1"/><rect x="2" y="17" width="1" height="1"/><rect x="3" y="17" width="1" height="1"/><rect x="4" y="17" width="1" height="1"/><rect x="6" y="17" width="1" height="1"/><rect x="8" y="17" width="1" height="1"/><rect x="14" y="17" width="1" height="1"/><rect x="16" y="17" width="1" height="1"/><rect x="17" y="17" width="1" height="1"/><rect x="18" y="17" width="1" height="1"/><rect x="19" y="17" width="1" height="1"/><rect x="0" y="18" width="1" height="1"/><rect x="2" y="18" width="1" height="1"/><rect x="3" y="18" width="1" height="1"/><rect x="4" y="18" width="1" height="1"/><rect x="6" y="18" width="1" height="1"/><rect x="8" y="18" width="1" height="1"/><rect x="10" y="18" width="1" height="1"/><rect x="11" y="18" width="1" height="1"/><rect x="16" y="18" width="1" height="1"/><rect x="17" y="18" width="1" height="1"/><rect x="0" y="19" width="1" height="1"/><rect x="6" y="19" width="1" height="1"/><rect x="9" y="19" width="1" height="1"/><rect x="13" y="19" width="1" height="1"/><rect x="15" y="19" width="1" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="19" y="19" width="1" height="1"/><rect x="20" y="19" width="1" height="1"/><rect x="0" y="20" width="1" height="1"/><rect x="1" y="20" width="1" height="1"/><rect x="2" y="20" width="1" height="1"/><rect x="3" y="20" width="1" height="1"/><rect x="4" y="20" width="1" height="1"/><rect x="5" y="20" width="1" height="1"/><rect x="6" y="20" width="1" height="1"/><rect x="9" y="20" width="1" height="1"/><rect x="12" y="20" width="1" height="1"/><rect x="16" y="20" width="1" height="1"/><rect x="18" y="20" width="1" height="1"/><rect x="19" y="20" width="1" height="1"/></g></svg>
-            <p class="ui-lab"><b>EQ-0318</b><br>Ana Martins · Dell Inspiron 15</p>
-            <p class="ui-m" style="font-size:13px">o QR code é gerado no próprio sistema</p>
-          </div>
-          <div class="ui-card" data-cls="|hl|">
-            <p class="ui-ct">Histórico de atendimentos · 3 OS</p>
-            <div class="ui-row"><span><b>OS-0043 · 02/04/2027</b><small>retorno · garantia · origem: OS-0042</small></span><em class="b-open">Aberta</em></div>
-            <div class="ui-row"><span><b>OS-0042 · 09/03/2027</b><small>não liga · troca de SSD · laudo ✓ · orçamento R$ 439,00</small></span><em class="b-done">Entregue</em></div>
-            <div class="ui-row"><span><b>OS-0019 · 18/01/2027</b><small>lentidão · formatação · laudo ✓ · orçamento R$ 120,00</small></span><em class="b-done">Entregue</em></div>
-            <p class="ui-dec">Garantia: a OS-0043 pode ser fechada sem cobrança.</p>
-          </div>
-          <div class="ui-card ui-ph" data-cls="|hl|">
-            <p class="ui-ct">Fotos da OS-0042 · antes e depois</p>
-            <div class="ph"><span>antes</span><span>antes</span><span class="af">depois</span><span class="af">depois</span></div>
-            <p class="ui-m" style="font-size:13px">guardadas fora do banco (Cloudflare R2), ligadas à OT de execução</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Tela de exemplo feita para a apresentação, no estilo dos protótipos do TCC · RF21, RF40, RF41, UC14 · dados fictícios</p>
-  <aside class="notes">
-    <p><strong>17 · PALOMA</strong></p>
-    <p><b>Fala:</b> No sistema, fica assim. O Rodrigo lê o QR code da etiqueta e cai na ficha do notebook. (clique) Ali está todo o histórico do aparelho: as OS anteriores, com laudo e orçamento. (clique) E o botão de abrir retorno cria a OS-0043 já ligada à OS-0042. Se for garantia, ela pode fechar sem cobrança.</p>
-    <p><b>Se perguntarem do QR code:</b> é gerado no próprio sistema, sem serviço externo (RE10), e identifica o equipamento.</p>
-  </aside>
-</section>
-
 <!-- ===================== 16 · ATO 3 -->
-<section id="ato3" data-n="18" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
+<section id="ato3" data-n="13" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
   <div class="wipe"></div><div class="num">3</div>
   <div class="A" style="left:96px;top:300px">
     <p class="kick enter e1">ATO 3</p>
     <h2 class="h enter e2">Faz sentido<br>como negócio?</h2>
     <p class="q enter e3">Sim. E a conta é simples.</p>
   </div>
-  <aside class="notes"><p><strong>18 · PALOMA · 12:20–12:30</strong></p><p><b>Fala:</b> “Faz sentido como negócio?”</p></aside>
+  <aside class="notes"><p><strong>13 · PALOMA</strong></p><p><b>Fala:</b> “Faz sentido como negócio?”</p></aside>
 </section>
 
 <!-- ===================== 17 · PREÇO -->
-<section id="preco" data-n="19" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+<section id="preco" data-n="14" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:90px">Quanto pagariam?</h2>
   <p class="A sub" style="left:96px;top:186px;margin:0">faixa escolhida na pesquisa · não é intenção de compra comprovada</p>
   <div class="A bins" style="left:96px;top:330px;width:1080px;height:320px"></div>
@@ -614,7 +590,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, cap. 2, 3.1 e 3.3; quadros 1 e 10; apêndice B, tabela 1</p>
   <aside class="notes">
-    <p><strong>19 · PALOMA · 12:30–13:30 (1:00)</strong></p>
+    <p><strong>14 · PALOMA</strong></p>
     <p><b>Fala:</b> Na faixa de mensalidade, 9 escolheram R$ 80–149 e 9 escolheram R$ 150–249 — juntos, 62,1%. 3 ficaram em até R$ 79, 3 acima de R$ 250 e 5 não pagariam mensalidade. Isso não é intenção de compra comprovada. No Canvas definimos público, proposta de valor, canais (apresentação direta, site e indicação), receita por assinatura (hipótese) e custos. Concorrentes como GestãoClick, Milvus, OS System e AgoraOS têm escopos e cobranças diferentes — não afirmamos exclusividade. Planos hipotéticos (quadros 1 e 10): Essencial R$ 99 (até dois usuários), Profissional R$ 149 (equipe com atendimento, venda e execução separados) e Completo R$ 249 (depende das expansões implementadas).</p>
     <p><b>Como o cliente paga:</b> assinatura mensal pelo Asaas. Pix ou boleto custam R$ 1,99 por cobrança recebida; cartão, 2,99% + R$ 0,49. Não tem mensalidade nem taxa de adesão: só pagamos quando recebemos. Escolhemos o Asaas porque faz cobrança recorrente por Pix, boleto e cartão, tem API para ligar ao sistema e avisa quando o cliente pagou.</p>
     <p><b>Se perguntarem “por que não Mercado Pago?”:</b> o Pix do Mercado Pago é 0,99% (R$ 1,52 em R$ 154), mas a assinatura automática dele é no cartão, a 4,49%. Para cobrança mensal de empresa, Pix e boleto recorrentes pesam mais.</p>
@@ -623,7 +599,7 @@
 </section>
 
 <!-- ===================== 18 · SIMULADOR -->
-<section id="simulador" data-n="20" data-timing="70" data-auto-animate data-background-color="#F5F3FF">
+<section id="simulador" data-n="15" data-timing="70" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:90px">Se paga a partir do <span class="mk">16º cliente</span></h2>
   <p class="A sub" style="left:96px;top:186px;margin:0">arraste a bolinha e veja quanto sobra para a equipe</p>
   <div class="A simp" style="left:96px;top:290px;width:700px">
@@ -641,7 +617,7 @@
     <p style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;font-size:25px;line-height:1.3;padding:9px 0"><span>servidor próprio<small style="display:block;font-size:19px;font-weight:500;color:#8A86A8;margin-top:2px">cada cliente tem o seu</small></span><b style="color:#FF6F59">− R$ 65,52</b></p>
     <p style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;font-size:25px;line-height:1.3;padding:9px 0"><span>cobrança (Asaas)<small style="display:block;font-size:19px;font-weight:500;color:#8A86A8;margin-top:2px">Pix ou boleto, 1 por mês</small></span><b style="color:#FF6F59">− R$ 1,99</b></p>
     <p style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;font-size:25px;line-height:1.3;padding:9px 0"><span>marketing<small style="display:block;font-size:19px;font-weight:500;color:#8A86A8;margin-top:2px">10% do que ele paga</small></span><b style="color:#FF6F59">− R$ 15,40</b></p>
-    <p style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;font-size:25px;line-height:1.3;padding:9px 0;border-top:3px solid #E4E0FA;margin-top:8px;padding-top:14px;font-size:30px"><span>sobra</span><b style="color:#1FB092">R$ 61,85</b></p>
+    <p style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0;font-size:25px;line-height:1.3;padding:9px 0;border-top:3px solid #E4E0FA;margin-top:8px;padding-top:14px;font-size:30px"><span>sobra</span><b style="color:#1FB092">R$ 61,85 <small style="font-size:20px;padding:3px 10px;border-radius:999px;background:#DDF7EF;vertical-align:4px">40%</small></b></p>
   </div>
   <div class="A" style="left:1372px;top:280px;width:452px;padding:26px 30px;background:#fff;border-radius:28px;box-shadow:0 12px 34px rgba(42,38,96,.10)">
     <p class="eyebrow" style="margin:0 0 8px">CUSTO FIXO, POR MÊS</p>
@@ -662,7 +638,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Base: TCC FieldOS, quadros 7–9 (cenário provável: 66 clientes) + marketing (10% do faturamento, mínimo R$ 1.000/mês) e taxa do Asaas (R$ 1,99 por cobrança) · modelo hipotético</p>
   <aside class="notes">
-    <p><strong>20 · PALOMA</strong></p>
+    <p><strong>15 · PALOMA</strong></p>
     <p><b>Fala:</b> Manter o FieldOS custa R$ 5.221 por mês, e R$ 5.000 disso é o nosso próprio trabalho: 80 horas de programação e 20 de suporte, a R$ 50 a hora. O que sai do bolso são R$ 221 de site, e-mail e domínio, mais os anúncios.</p>
     <p>Cada cliente paga em média R$ 154. Tirando imposto, o servidor dele, a taxa do Asaas e 10% para marketing, sobram R$ 62.</p>
     <p>(clique) Com 16 clientes, as contas e o mínimo de anúncios estão pagos. (clique) Com 85, recebemos o salário cheio, R$ 50 a hora. (clique) Com 120, sobram R$ 2.200 de lucro por mês além do salário.</p>
@@ -673,107 +649,63 @@
   </aside>
 </section>
 
-<!-- ===================== NOVO · AQUISIÇÃO -->
-<section id="aquisicao" data-n="21" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">Previsão: o marketing <span class="mk">cresce junto</span></h2>
-  <p class="A sub" style="left:96px;top:186px;margin:0">anúncios = 10% do faturamento, no mínimo R$ 1.000 por mês · previsão hipotética</p>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
-    <line x1="150" x2="1030" y1="860" y2="860" stroke="#E4E0FA" stroke-width="2"/><text x="132" y="867" text-anchor="end" font-size="20" fill="#8A86A8" font-weight="600">0</text><line x1="150" x2="1030" y1="700" y2="700" stroke="#E4E0FA" stroke-width="2"/><text x="132" y="707" text-anchor="end" font-size="20" fill="#8A86A8" font-weight="600">50</text><line x1="150" x2="1030" y1="540" y2="540" stroke="#E4E0FA" stroke-width="2"/><text x="132" y="547" text-anchor="end" font-size="20" fill="#8A86A8" font-weight="600">100</text><line x1="150" x2="1030" y1="380" y2="380" stroke="#E4E0FA" stroke-width="2"/><text x="132" y="387" text-anchor="end" font-size="20" fill="#8A86A8" font-weight="600">150</text><text x="150" y="896" text-anchor="middle" font-size="20" fill="#8A86A8" font-weight="600">0</text><text x="370" y="896" text-anchor="middle" font-size="20" fill="#8A86A8" font-weight="600">6</text><text x="590" y="896" text-anchor="middle" font-size="20" fill="#8A86A8" font-weight="600">12</text><text x="810" y="896" text-anchor="middle" font-size="20" fill="#8A86A8" font-weight="600">18</text><text x="1030" y="896" text-anchor="middle" font-size="20" fill="#8A86A8" font-weight="600">24</text>
-    <text x="150" y="312" font-size="22" font-weight="700" fill="#56527A">clientes</text>
-    <text x="1030" y="930" text-anchor="end" font-size="20" font-weight="600" fill="#8A86A8">meses depois do lançamento</text>
-    <path class="on1" d="M150 860 L150 860 L187 845 L223 829 L260 814 L297 799 L333 783 L370 768 L407 753 L443 738 L480 722 L517 707 L553 692 L590 676 L627 661 L663 646 L700 630 L737 613 L773 595 L810 575 L847 554 L883 532 L920 507 L957 481 L993 454 L1030 424 L1030 860 Z" fill="#5B4BFF" fill-opacity=".08"/>
-    <polyline class="draw on1" pathLength="1" points="150,860 187,845 223,829 260,814 297,799 333,783 370,768 407,753 443,738 480,722 517,707 553,692 590,676 627,661 663,646 700,630 737,613 773,595 810,575 847,554 883,532 920,507 957,481 993,454 1030,424" fill="none" stroke="#5B4BFF" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1"/>
-    <line class="on3" x1="150" x2="1030" y1="588" y2="588" stroke="#22C3A0" stroke-width="3" stroke-dasharray="8 8"/><text class="on3" x="170" y="576" text-anchor="start" font-size="20" font-weight="700" fill="#12876D">85 clientes = salário cheio</text><circle class="on2" cx="297" cy="799" r="13" fill="#5B4BFF" stroke="#fff" stroke-width="5"/><circle class="on3" cx="810" cy="575" r="13" fill="#22C3A0" stroke="#fff" stroke-width="5"/><circle class="on4" cx="1030" cy="424" r="13" fill="#FF6F59" stroke="#fff" stroke-width="5"/>
-  </svg>
-  <div class="A mil on2 rise" style="left:1120px;top:290px"><p class="mil-n">MÊS 4</p><p class="mil-t">~19 clientes · <b>contas pagas</b></p><p class="mil-s">anúncios no mínimo: R$ 1.000</p></div>
-  <div class="A mil g on3 rise" style="left:1120px;top:470px"><p class="mil-n">MÊS 18</p><p class="mil-t">~89 clientes · <b>salário cheio</b></p><p class="mil-s">anúncios: R$ 1.277 (10% do faturamento)</p></div>
-  <div class="A mil c on4 rise" style="left:1120px;top:650px"><p class="mil-n">MÊS 24</p><p class="mil-t">~136 clientes · <b>+ R$ 3.200 de lucro</b></p><p class="mil-s">anúncios: R$ 1.956 · sempre 10%, nunca descontrola</p></div>
-  <p class="A on4 rise d3" style="left:1120px;top:850px;width:700px;font-size:22px;font-weight:600;color:var(--ink2);line-height:1.4;margin:0">Cada cliente novo custa ≈ R$ 209 em anúncios e devolve isso em menos de 4 meses. Indicação e o piloto aceleram sem custo.</p>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Hipóteses a validar no piloto: ≈ R$ 209 de anúncio por cliente novo, sem contar cancelamentos · referências 2026: SaaS B2B simples gasta R$ 150–250 por cliente (Avorbi); verba mínima para anúncios B2B dar resultado, R$ 600–1.500 por mês (Inteligência Setorial)</p>
-  <aside class="notes">
-    <p><strong>21 · PALOMA</strong></p>
-    <p><b>Fala:</b> E como os clientes chegam? Com anúncios no Google e no Instagram. A regra é simples: o marketing é 10% do faturamento, com um mínimo de R$ 1.000 por mês. Assim ele cresce junto com o negócio, sem ficar caro. (clique) Começamos com R$ 1.000 por mês. Se cada cliente novo custar uns R$ 209 em anúncios, no 4º mês já são uns 19 clientes e as contas estão pagas. (clique) No 18º mês, com uns 89 clientes, recebemos o salário cheio. Os anúncios já são R$ 1.277, os 10%. (clique) E no 24º mês, uns 136 clientes e R$ 3.200 de lucro por mês além do salário. O marketing segue em 10%: quanto mais entra, mais investimos, mas nunca passa disso.</p>
-    <p><b>Por que tem um mínimo?</b> No começo, 10% de quase nada é quase nada. Sem um mínimo, não haveria dinheiro para anunciar justamente quando mais precisamos. O mercado indica pelo menos R$ 600 a 1.500 por mês para os anúncios darem resultado.</p>
-    <p><b>Se perguntarem “e se der errado?”:</b> é uma previsão. Não conta cancelamentos e usa uma média de mercado para o custo por cliente. O piloto e os primeiros meses servem para medir o custo real e ajustar.</p>
-    <p><b>Conta:</b> mínimo de R$ 1.000 ÷ R$ 209 ≈ 5 clientes por mês. O mínimo vale até uns 65 clientes (10% de 65 × R$ 154 ≈ R$ 1.000); depois, os 10% passam do mínimo.</p>
-  </aside>
-</section>
-
-<!-- ===================== NOVO · PILOTO -->
-<section id="piloto" data-n="22" data-timing="55" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">Primeiro piloto: <span class="mk">Black Color</span></h2>
-  <p class="A sub" style="left:96px;top:186px;margin:0">onde vamos testar os casos de uso antes de vender</p>
-  <div class="A store pop on1" style="left:96px;top:300px">
-    <i data-ico="d-store"></i>
-    <h3>Black Color</h3>
-    <p>Assistência técnica<br>Pitangueiras (SP)</p>
-    <p class="who2">contato: <b>Everton Cardoso</b></p>
-    <span class="pill mint">uso gratuito no piloto</span>
-  </div>
-  <ol class="A pst" style="left:760px;top:300px;width:1064px">
-    <li class="on1 slideL"><p class="n">1</p><div><b>Usa o FieldOS de graça</b><span>sem mensalidade durante o teste</span></div></li>
-    <li class="on2 slideL"><p class="n">2</p><div><b>Testa os 14 casos de uso na rotina real</b><span class="chips"><i>abrir OS</i><i>agenda</i><i>execução e laudo</i><i>orçamento</i><i>entrega</i><i>retorno</i></span></div></li>
-    <li class="on3 slideL"><p class="n">3</p><div><b>Mede as metas do TCC</b><span>abrir uma OS em menos de 5 min · OS paradas à vista · respostas em até 2 s</span></div></li>
-    <li class="on4 slideL"><p class="n">4</p><div><b>Em troca, nós ganhamos</b><span>ajustes antes de vender e um caso real para mostrar aos próximos clientes</span></div></li>
-  </ol>
-  <p class="A on4 rise d3" style="left:842px;top:790px;width:980px;font-size:26px;font-weight:700;color:var(--vio);margin:0">Quando: na construção, em 2027, antes de começar a vender.</p>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Piloto planejado com contato da equipe · resultados ainda não medidos · metas: as mesmas de qualidade do TCC (RNF06 e metas dos testes)</p>
-  <aside class="notes">
-    <p><strong>22 · PALOMA</strong></p>
-    <p><b>Fala:</b> Antes de vender, vamos testar numa assistência de verdade: a Black Color, em Pitangueiras. Nosso contato lá é o Everton Cardoso. (clique) Eles usam o FieldOS de graça durante o piloto. (clique) Em troca, testamos os 14 casos de uso na rotina real: abrir OS, agenda, execução, orçamento, entrega e retorno. (clique) E medimos as metas do TCC: abrir uma OS em menos de 5 minutos, ver as OS paradas e responder em até 2 segundos. (clique) Nós ganhamos ajustes antes de vender e um caso real para mostrar aos próximos clientes. Isso acontece na construção, em 2027.</p>
-    <p><b>Se perguntarem “eles já aceitaram?”:</b> responda conforme o combinado com o Everton. Não diga que há contrato assinado se não houver.</p>
-  </aside>
-</section>
-
 <!-- ===================== 19 · EVOLUÇÃO -->
-<section id="evolucao" data-n="23" data-timing="50" class="dark" data-auto-animate data-background-color="#17153A">
-  <h2 class="A h" style="left:96px;top:90px;width:700px">Crescer <span class="mk">custa pouco</span></h2>
-  <ol class="A evo" style="left:96px;top:300px;width:640px">
+<section id="evolucao" data-n="16" data-timing="50" class="dark" data-auto-animate data-background-color="#17153A">
+  <h2 class="A h" style="left:96px;top:90px;width:900px">Crescer <span class="mk">custa pouco</span></h2>
+  <p class="A sub" style="left:96px;top:186px;margin:0">previsão de 24 meses · anúncios = 10% do faturamento, mínimo R$ 1.000 · hipotética</p>
+  <ol class="A evo" style="left:96px;top:262px;width:700px">
     <li class="on1 slideL"><b>Mais clientes, mesmo sistema</b><span>o custo fixo não aumenta a cada cliente novo</span></li>
     <li class="on2 slideL"><b>+ R$ 62 por cliente</b><span>acima de 85, quase tudo o que entra é lucro</span></li>
     <li class="on3 slideL"><b>Módulos novos, plano maior</b><span>portal do cliente, contratos e pagamentos levam ao plano de R$ 249</span></li>
   </ol>
-  <svg class="A" style="left:820px;top:140px" width="1004" height="840" viewBox="0 0 1004 840" aria-hidden="true">
-    <ellipse class="on2" cx="502" cy="420" rx="300" ry="230" fill="none" stroke="#4A4592" stroke-width="3"/>
-    <ellipse class="on3" cx="502" cy="420" rx="470" ry="370" fill="none" stroke="#6E68B8" stroke-width="3" stroke-dasharray="10 14"/>
+  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+    <defs><linearGradient id="evoFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A6CFF" stop-opacity=".45"/><stop offset="1" stop-color="#7A6CFF" stop-opacity="0"/></linearGradient>
+    <linearGradient id="evoLine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7A6CFF"/><stop offset=".7" stop-color="#22C3A0"/><stop offset="1" stop-color="#FF8E7A"/></linearGradient></defs>
+    <line x1="900" x2="1760" y1="760" y2="760" stroke="#2E2A5E" stroke-width="2"/><text x="884" y="767" text-anchor="end" font-size="20" fill="#8C87C9" font-weight="600">0</text><line x1="900" x2="1760" y1="620" y2="620" stroke="#2E2A5E" stroke-width="2"/><text x="884" y="627" text-anchor="end" font-size="20" fill="#8C87C9" font-weight="600">50</text><line x1="900" x2="1760" y1="480" y2="480" stroke="#2E2A5E" stroke-width="2"/><text x="884" y="487" text-anchor="end" font-size="20" fill="#8C87C9" font-weight="600">100</text><line x1="900" x2="1760" y1="340" y2="340" stroke="#2E2A5E" stroke-width="2"/><text x="884" y="347" text-anchor="end" font-size="20" fill="#8C87C9" font-weight="600">150</text><text x="900" y="796" text-anchor="middle" font-size="20" fill="#8C87C9" font-weight="600">0</text><text x="1115" y="796" text-anchor="middle" font-size="20" fill="#8C87C9" font-weight="600">6</text><text x="1330" y="796" text-anchor="middle" font-size="20" fill="#8C87C9" font-weight="600">12</text><text x="1545" y="796" text-anchor="middle" font-size="20" fill="#8C87C9" font-weight="600">18</text><text x="1760" y="796" text-anchor="middle" font-size="20" fill="#8C87C9" font-weight="600">24</text>
+    <text x="900" y="318" font-size="22" font-weight="700" fill="#B9B4E8">clientes</text>
+    <text x="1760" y="830" text-anchor="end" font-size="20" font-weight="600" fill="#8C87C9">meses depois do lançamento</text>
+    <path class="on1" d="M900 760 L900 760 L936 747 L971 733 L1007 720 L1044 707 L1079 693 L1115 680 L1151 666 L1186 653 L1222 639 L1259 626 L1294 613 L1330 599 L1366 586 L1401 573 L1437 559 L1474 544 L1509 528 L1545 511 L1581 492 L1616 473 L1652 451 L1689 428 L1724 405 L1760 378 L1760 760 Z" fill="url(#evoFill)" style="transition-delay:.8s"/>
+    <polyline class="draw on1" pathLength="1" points="900,760 936,747 971,733 1007,720 1044,707 1079,693 1115,680 1151,666 1186,653 1222,639 1259,626 1294,613 1330,599 1366,586 1401,573 1437,559 1474,544 1509,528 1545,511 1581,492 1616,473 1652,451 1689,428 1724,405 1760,378" fill="none" stroke="url(#evoLine)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1" style="transition-duration:2s"/>
+    <line class="on2" x1="900" x2="1760" y1="522" y2="522" stroke="#22C3A0" stroke-width="3" stroke-dasharray="8 8"/>
+    <text class="on2" x="1755" y="552" text-anchor="end" font-size="20" font-weight="700" fill="#5FE0B6">85 clientes = salário cheio</text>
+    <circle class="on1 pop" cx="1044" cy="707" r="13" fill="#7A6CFF" stroke="#17153A" stroke-width="5" style="transition-delay:1.4s"/>
+    <circle class="on2 pop" cx="1545" cy="511" r="13" fill="#22C3A0" stroke="#17153A" stroke-width="5"/>
+    <circle class="on3 pop" cx="1760" cy="378" r="15" fill="#FF8E7A" stroke="#17153A" stroke-width="5"/>
   </svg>
-  <div class="core" data-mv="1322 560 0.2|1322 560|1322 560"><i data-ico="d-gear"></i><b>OS/OT</b></div>
-  <div class="moon" data-mv="1322 560 h|1322 560 h|1322 330|1322 330">Tipo de atendimento</div>
-  <div class="moon" data-mv="1322 560 h|1322 560 h|1610 470|1610 470">Tipos de problema</div>
-  <div class="moon" data-mv="1322 560 h|1322 560 h|1530 760|1530 760">OT</div>
-  <div class="moon" data-mv="1322 560 h|1322 560 h|1110 760|1110 760">Checklist</div>
-  <div class="moon" data-mv="1322 560 h|1322 560 h|1035 470|1035 470">Preços</div>
-  <div class="sat on3 pop d1" style="left:1000px;top:200px">novos segmentos</div>
-  <div class="sat on3 pop d2" style="left:1650px;top:220px">portal do cliente</div>
-  <div class="sat on3 pop d3" style="left:960px;top:930px">contratos e pagamentos</div>
-  <div class="sat on3 pop d4" style="left:1680px;top:910px">multiempresa</div>
+  <div class="A evm on1 rise" style="left:930px;top:520px;transition-delay:1.5s"><p>MÊS 4</p><b>~19 clientes · contas pagas</b><span>anúncios no mínimo: R$ 1.000</span></div>
+  <div class="A evm g on2 rise d2" style="left:1150px;top:380px"><p>MÊS 18</p><b>~89 clientes · salário cheio</b><span>anúncios: R$ 1.277</span></div>
+  <div class="A evm c on3 rise d2" style="left:1300px;top:236px"><p>MÊS 24</p><b>~136 clientes · + R$ 3.200 de lucro</b><span>anúncios: R$ 1.956 · sempre 10%</span></div>
+  <div class="A ltv on3 rise d5" style="left:96px;top:868px;width:1728px">
+    <p><span>conquistar um cliente custa</span><b>≈ R$ 209</b></p><i>→</i>
+    <p><span>ele deixa, por mês</span><b>R$ 77</b></p><i>→</i>
+    <p><span>em 2 anos</span><b>≈ R$ 1.850</b></p><i>=</i>
+    <p class="big9"><b>9×</b><span>o que custou</span></p>
+  </div>
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, cap. 1.3 e 3.2 · começa por assistências de informática · expansões dependem de avaliação futura</p>
+  <p class="src">Previsão hipotética, sem cancelamentos · ≈ R$ 209 de anúncio por cliente (SaaS B2B simples: R$ 150–250, Avorbi 2026) · R$ 77 = mensalidade − imposto, servidor e cobrança · TCC FieldOS, cap. 1.3 e 3.2</p>
   <aside class="notes">
-    <p><strong>23 · PALOMA · 14:40–15:30 (0:50)</strong></p>
+    <p><strong>16 · PALOMA</strong></p>
     <p><b>Fala:</b> E crescer custa pouco. O sistema é um só, para 85 ou para 200 clientes — o custo fixo não aumenta a cada cliente novo. Então, acima de 85, cada cliente que entra deixa R$ 62 de lucro por mês, já descontado o marketing. E os módulos futuros, como o portal do cliente e os contratos, levam mais clientes para o plano de R$ 249, que deixa ainda mais.</p>
     <p><b>Se perguntarem:</b> o núcleo é configurável — cada loja escolhe tipos de atendimento, checklist e preços sem programar. Começamos por informática; outros ramos são expansão.</p>
     <p><b>Colinha · outros ramos:</b> celulares ≈ 63 mil CNPJs (9512-6/00), eletrodomésticos ≈ 47 mil (9521-5/00), ar-condicionado ≈ 109 mil (4322-3/02). Juntos, uns 220 mil, todos com o mesmo fluxo: pedido, tarefas, orçamento e entrega. Pesquisa extra, fora do TCC.</p>
     <p><b>Montagem automática:</b> 1 núcleo · 2 o que cada loja configura · 3 expansões futuras.</p>
     <p><b>Ponte (→ Eduardo):</b> “E como garantimos que o sistema funciona?”</p>
-  </aside>
+  <p><b>Complemento (gráfico):</b> (clique 1) o cliente novo usa o mesmo sistema; com anúncios de R$ 1.000, no 4º mês são uns 19 clientes e as contas estão pagas · (clique 2) no 18º mês, uns 89 clientes: salário cheio, e cada cliente acima de 85 deixa uns R$ 62 · (clique 3) no 24º mês, uns 136 clientes e R$ 3.200 de lucro. E vale a pena: conquistar um cliente custa uns R$ 209; ele deixa R$ 77 por mês; em 2 anos são uns R$ 1.850, 9 vezes o que custou.</p><p><b>Se perguntarem:</b> R$ 77 é o que sobra antes do marketing (154 − 9,24 − 65,52 − 1,99). 24 × 77 ≈ 1.850; 1.850 ÷ 209 ≈ 9. Não conta cancelamentos; o piloto serve para medir.</p></aside>
 </section>
 
 <!-- ===================== 20 · ATO 4 -->
-<section id="ato4" data-n="24" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
+<section id="ato4" data-n="17" data-timing="10" class="dark divider" data-auto-animate data-background-color="#17153A">
   <div class="wipe"></div><div class="num">4</div>
   <div class="A" style="left:96px;top:300px">
     <p class="kick enter e1">ATO 4</p>
     <h2 class="h enter e2">Como foi<br>construído</h2>
     <p class="q enter e3">Cada decisão tem um motivo. E será testada.</p>
   </div>
-  <aside class="notes"><p><strong>24 · EDUARDO · 15:30–15:40</strong></p><p><b>Fala:</b> “Agora, como tudo isso foi construído — da pesquisa ao teste.”</p></aside>
+  <aside class="notes"><p><strong>17 · EDUARDO</strong></p><p><b>Fala:</b> “Agora, como tudo isso foi construído — da pesquisa ao teste.”</p></aside>
 </section>
 
 <!-- ===================== 21 · CAMINHO DO PROJETO -->
-<section id="caminho" data-n="25" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
+<section id="caminho" data-n="18" data-timing="50" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:90px">Tudo saiu da <span class="mk">pesquisa</span></h2>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <path d="M170 700 C290 700 300 470 420 470 C560 470 560 700 700 700 C840 700 840 470 980 470 C1120 470 1120 700 1260 700 C1400 700 1400 470 1540 470 C1660 470 1690 600 1780 600" stroke="#E4E0FA" stroke-width="44" fill="none" stroke-linecap="round"/>
@@ -790,7 +722,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, cap. 6–9 · RF = requisito funcional, ou seja, algo que o sistema precisa fazer</p>
   <aside class="notes">
-    <p><strong>25 · EDUARDO · 15:40–16:30 (0:50)</strong></p>
+    <p><strong>18 · EDUARDO</strong></p>
     <p><b>Fala:</b> O TCC seguiu uma escada. Ouvimos 29 assistências. Depois investigamos a causa raiz do problema. Daí saíram 41 requisitos — requisito é algo que o sistema precisa fazer, como “abrir uma OS”. 36 entram na primeira versão e 5 ficam para depois. Desenhamos as 36 tabelas do banco e as 14 ações que cada pessoa faz no sistema. Fizemos 5 telas de protótipo e planejamos 47 testes. Em 2027, construímos.</p>
     <p><b>Os 5 que ficam para depois:</b> configuração pronta por ramo, campos personalizados, cliente aprovar orçamento por link, cliente acompanhar a OS sozinho, contratos e pagamentos detalhados.</p>
     <p><b>Se perguntarem da causa raiz:</b> usamos o diagrama de Ishikawa e os cinco porquês — perguntar “por quê?” até chegar na origem.</p>
@@ -799,28 +731,58 @@
 </section>
 
 <!-- ===================== 22 · AS 41 FUNÇÕES -->
-<section id="funcoes" data-n="26" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:70px">As <span class="mk">41 funções</span> do sistema</h2>
-  <p class="A sub" style="left:96px;top:166px;margin:0">36 entram na 1ª versão (MVP) · 5 ficam para a expansão</p>
-  <div class="A" style="left:96px;top:240px;width:570px;height:625px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span>OS e tarefas</span><b style="font-size:34px;color:#5B4BFF">14</b></p><p style="margin:0 0 8px;font-size:17px;color:#8A86A8;font-family:var(--mono,monospace)">RF16 a RF29</p><ul style="margin:0;padding:0 0 0 24px;font-size:19px;line-height:1.42;color:#2A2660"><li>Abrir OS com numeração automática</li><li>1ª tarefa criada junto com a OS</li><li>Buscar e filtrar ordens</li><li>Controlar situações e registrar entrega</li><li>Assinatura do cliente</li><li>Etiqueta com QR code e recibo</li><li>Tarefas extras na mesma OS</li><li>Agenda sem conflito de horário</li><li>Lista de tarefas do técnico</li><li>Iniciar, pausar e concluir tarefa</li><li>Laudo obrigatório para concluir</li><li>Fotos antes e depois</li><li>Pedir peças e acompanhar</li><li>Teste final criado sozinho</li></ul></div>
-  <div class="A" style="left:696px;top:240px;width:550px;height:305px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span>Acesso e segurança</span><b style="font-size:34px;color:#5B4BFF">7</b></p><p style="margin:0 0 8px;font-size:17px;color:#8A86A8;font-family:var(--mono,monospace)">RF01 a RF07</p><ul style="margin:0;padding:0 0 0 24px;font-size:19px;line-height:1.42;color:#2A2660"><li>Login com e-mail e senha</li><li>Bloqueio após 5 senhas erradas</li><li>Troca da própria senha</li><li>Permissão por perfil (5 perfis)</li><li>Cadastro e inativação de usuários</li><li>Registro de todas as ações</li><li>Dados da empresa e avisos</li></ul></div>
-  <div class="A" style="left:1274px;top:240px;width:550px;height:305px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span>Cadastros</span><b style="font-size:34px;color:#5B4BFF">6</b></p><p style="margin:0 0 8px;font-size:17px;color:#8A86A8;font-family:var(--mono,monospace)">RF08 a RF13</p><ul style="margin:0;padding:0 0 0 24px;font-size:19px;line-height:1.42;color:#2A2660"><li>Clientes e contatos (CEP automático)</li><li>Equipamentos: série, modelo, fotos</li><li>Categorias e modelos</li><li>Tipos de atendimento, problema e tarefa</li><li>Tabela de preços (serviços e peças)</li><li>Modelos de checklist</li></ul></div>
-  <div class="A" style="left:696px;top:560px;width:550px;height:305px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span>Orçamento</span><b style="font-size:34px;color:#5B4BFF">5</b></p><p style="margin:0 0 8px;font-size:17px;color:#8A86A8;font-family:var(--mono,monospace)">RF30 a RF34</p><ul style="margin:0;padding:0 0 0 24px;font-size:19px;line-height:1.42;color:#2A2660"><li>Rascunho automático após diagnóstico</li><li>Itens, valores, validade e decisão</li><li>Funil: aguardando, aprovado, perdido</li><li>Orçamento em PDF</li><li>Aprovar libera as tarefas, sem duplicar</li></ul></div>
-  <div class="A" style="left:1274px;top:560px;width:550px;height:305px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span>Painel e histórico</span><b style="font-size:34px;color:#5B4BFF">4</b></p><p style="margin:0 0 8px;font-size:17px;color:#8A86A8;font-family:var(--mono,monospace)">RF37, RF38, RF40, RF41</p><ul style="margin:0;padding:0 0 0 24px;font-size:19px;line-height:1.42;color:#2A2660"><li>Painel: OS por situação e paradas</li><li>Relatório por tipo de atendimento</li><li>Histórico de cada equipamento</li><li>OS de retorno ligada à original</li></ul></div>
-  <div class="A" style="left:96px;top:882px;width:1728px;box-sizing:border-box;padding:16px 26px;border-radius:22px;background:#FFF4D6;border:3px dashed #FFC63D;font-size:21px;line-height:1.4;color:#2A2660">
-    <b style="font-family:var(--disp);font-size:24px">Expansão · 5</b> &nbsp; configuração pronta por ramo (RF14) · campos personalizados (RF15) · cliente aprova orçamento por link (RF35) · cliente acompanha a OS e recebe avisos (RF36) · contratos e pagamentos detalhados (RF39)
+<section id="funcoes" data-n="19" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+  <h2 class="A h" style="left:96px;top:70px"><span class="mk">41 funções</span> e 36 tabelas</h2>
+  <p class="A sub" style="left:96px;top:166px;margin:0">o que o sistema faz · e onde ele guarda</p>
+  <div class="A ft-panel" style="left:96px;top:240px;width:820px;height:700px">
+    <div class="ft-head"><b class="ft-num"><span data-count="41" data-at="1">0</span></b><p><b>funções</b> (requisitos)<span>36 na 1ª versão · 5 na expansão</span></p></div>
+    <div class="ft-row" style="top:150px;--w:100.0%;--d:0.00s"><p class="ft-l"><b>OS e tarefas</b><span>abrir OS · agenda · iniciar e pausar · laudo · fotos · peças · entrega</span></p><div class="ft-bar"><i></i><em style="color:#fff">14</em></div></div><div class="ft-row" style="top:236px;--w:50.0%;--d:0.12s"><p class="ft-l"><b>Acesso e segurança</b><span>login · bloqueio após 5 erros · perfis · registro das ações</span></p><div class="ft-bar"><i></i><em>7</em></div></div><div class="ft-row" style="top:322px;--w:42.9%;--d:0.24s"><p class="ft-l"><b>Cadastros</b><span>clientes (CEP automático) · equipamentos · tipos · preços · checklists</span></p><div class="ft-bar"><i></i><em>6</em></div></div><div class="ft-row" style="top:408px;--w:35.7%;--d:0.36s"><p class="ft-l"><b>Orçamento</b><span>rascunho automático · decisão · funil · PDF · libera as tarefas</span></p><div class="ft-bar"><i></i><em>5</em></div></div><div class="ft-row" style="top:494px;--w:28.6%;--d:0.48s"><p class="ft-l"><b>Painel e histórico</b><span>painel por situação · relatório · histórico · OS de retorno</span></p><div class="ft-bar"><i></i><em>4</em></div></div>
+    <div class="ft-exp on2 rise"><b>Expansão · 5</b> configuração por ramo · campos personalizados · aprovação por link · cliente acompanha a OS · contratos e pagamentos</div>
   </div>
-  <p class="src">Fonte: TCC FieldOS, quadro 20 · RF = requisito funcional</p>
-  <aside class="notes">
-    <p><strong>26 · EDUARDO</strong></p>
+  <div class="A ft-panel on3 slideR" style="left:948px;top:240px;width:876px;height:700px">
+    <div class="ft-head"><b class="ft-num mint"><span data-count="36" data-at="3">0</span></b><p><b>tabelas</b> no banco<span>o coração: Cliente → Equipamento → OS → OT</span></p></div>
+    <svg class="ft-svg" width="876" height="700" aria-hidden="true">
+      <g stroke="#B9B1FF" stroke-width="5" fill="none" stroke-linecap="round">
+        <path class="draw on3" pathLength="1" d="M232 250 H300"/><path class="draw on3" pathLength="1" d="M512 250 H580"/>
+        <path class="draw on3" pathLength="1" d="M680 282 V360"/>
+      </g>
+      <path class="draw on4" pathLength="1" d="M610 218 C610 160 690 160 690 218" stroke="#FF6F59" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="ft-e on3 pop" style="left:32px;top:218px">Cliente</div>
+    <div class="ft-e on3 pop d2" style="left:300px;top:218px">Equipamento</div>
+    <div class="ft-e main on3 pop d4" style="left:580px;top:218px">OS</div>
+    <div class="ft-e on3 pop d6" style="left:580px;top:360px">OT</div>
+    <span class="ft-m on3 pop d3" style="left:228px;top:198px">1 : 0..N</span>
+    <span class="ft-m on3 pop d5" style="left:496px;top:198px">0..1 : 0..N</span>
+    <span class="ft-m on3 pop d7" style="left:696px;top:306px">1 : 1..N</span>
+    <span class="ft-loop on4 pop" style="left:400px;top:122px">↺ os_origem_id · retorno</span>
+    <p class="ft-side on3 rise d8" style="left:32px;top:372px">ligadas à OS: <b>Histórico</b> · <b>Orçamento</b> · <b>Laudo</b></p>
+    <div class="ft-seg on4" style="left:32px;top:470px;width:812px"><i style="flex:12;background:#5B4BFF"></i><i style="flex:10;background:#22C3A0"></i><i style="flex:6;background:#FFB72E"></i><i style="flex:8;background:#FF6F59"></i></div>
+    <div class="ft-legs on4 rise d3" style="left:32px;top:520px;width:812px"><div class="ft-g" style="--c:#5B4BFF"><b>12</b><p>Cadastros e abertura</p><span>Cliente · Equipamento · OrdemServico</span></div><div class="ft-g" style="--c:#22C3A0"><b>10</b><p>Execução e históricos</p><span>OrdemTecnica · Laudo · Foto · Histórico</span></div><div class="ft-g" style="--c:#FFB72E"><b>6</b><p>Orçamento e pagamento</p><span>Orcamento · Itens · Decisão</span></div><div class="ft-g" style="--c:#FF6F59"><b>8</b><p>Usuários e controle</p><span>Usuario · Perfil · LogAtividade</span></div></div>
+  </div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, quadros 20, 31 e 32; cap. 7; figuras 16–19 · RF = requisito funcional</p>
+  <aside class="notes"><p><b>Divisão:</b> Eduardo fala o lado esquerdo (funções, passos 1–2); Paloma fala o lado direito (dados, passos 3–4).</p>
+    <p><strong>19 · EDUARDO</strong></p>
     <p><b>Fala:</b> Estas são as 41 funções. 36 entram na primeira versão, divididas em cinco áreas. A maior é OS e tarefas, com 14: abrir a OS, criar a primeira tarefa junto, agendar sem conflito, o técnico iniciar, pausar e concluir, laudo obrigatório, fotos, peças e entrega com assinatura. Acesso e segurança tem 7: login, bloqueio após 5 erros, permissão por perfil e registro das ações. Cadastros tem 6: clientes, equipamentos, tipos, preços e checklists. Orçamento tem 5: rascunho automático, decisão registrada, funil, PDF e aprovação que libera as tarefas sem duplicar. E painel e histórico tem 4.</p>
     <p>As 5 da expansão, embaixo, ficam para depois: configuração pronta por ramo, campos personalizados, o cliente aprovar o orçamento por link, o cliente acompanhar a OS sozinho, e contratos e pagamentos detalhados.</p>
     <p><b>Se perguntarem por que essas 5 ficaram de fora:</b> nenhuma é necessária para o fluxo principal da OS funcionar; todas dependem do núcleo pronto.</p>
-  </aside>
+  <p><b>— Paloma: dados —</b></p>
+    <p><strong>19 · PALOMA</strong></p>
+    <p><b>Fala:</b> Este é o coração do banco. Cliente, Equipamento, OS e as tabelas ligadas à OS. Os números nas setas são as multiplicidades. Cliente “1 : 0..N” Equipamento: um cliente pode ter nenhum ou vários equipamentos. Equipamento “0..1 : 0..N” OS: um equipamento pode ter várias OS. OS “1 : 1..N” Tarefa: toda OS tem pelo menos uma tarefa. OS “1 : 0..N” Histórico e Orçamento: uma OS pode ter vários registros de histórico e várias versões de orçamento. Tarefa “1 : 0..1” Laudo: cada tarefa tem no máximo um laudo.</p>
+    <p>E o laço do retorno: o campo os_origem_id dentro da própria OS aponta para a OS original. “0..1 : 0..N”: uma OS nova pode ter uma origem ou nenhuma, e uma OS antiga pode gerar vários retornos.</p>
+    <p><b>Montagem automática:</b> 1 cliente → equipamento → OS · 2 tarefa, histórico, orçamento, laudo · 3 o laço do retorno e os 4 grupos.</p>
+    <p><b>Ponte:</b> “E estas são todas as tabelas.”</p>
+  
+    <p><strong>19 · PALOMA</strong></p>
+    <p><b>Fala:</b> O banco tem 36 tabelas em quatro grupos. Cadastros e abertura, com 12: cliente, equipamento, os tipos de atendimento e a própria OS. Execução e históricos, com 10: a tarefa do técnico, laudo, fotos, pausas, peças, checklist e os históricos de mudança da OS e da tarefa. Orçamento e pagamento, com 6. E usuários e controle, com 8: empresa, usuários, perfis, assinatura e o log de atividades.</p>
+    <p>Para ler as setas: “1 : 0..N” quer dizer “um para nenhum ou vários”. Um cliente pode ter nenhum ou vários equipamentos, mas cada equipamento pertence a um cliente. Já a OS é “1 : 1..N” com a tarefa: toda OS tem pelo menos uma tarefa, porque a primeira nasce junto.</p>
+    <p><b>Se perguntarem:</b> PK é a chave primária, o id que identifica cada linha. FK é a chave estrangeira, o campo que aponta para outra tabela — por exemplo, cliente_id dentro de Equipamento. A integridade referencial garante que uma OS nunca aponte para um equipamento que não existe. Os históricos só aceitam inclusão: ninguém edita nem apaga. As regras de exclusão (R1 e R2) estão no quadro 32.</p>
+  <p><b>Montagem:</b> 1 as 5 áreas crescem (41) · 2 expansão · 3 Cliente → Equipamento → OS → OT (36 tabelas) · 4 laço do retorno e os 4 grupos.</p></aside>
 </section>
 
 <!-- ===================== 22 · ESTADOS -->
-<section id="estados" data-n="27" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
+<section id="estados" data-n="20" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:80px">Não dá para <span class="mk">pular etapa</span></h2>
   <p class="A rule" style="left:96px;top:186px" data-txt="Toda OS nasce Aberta.|O diagnóstico gera um rascunho de orçamento.|Sem aprovação registrada, nada de execução.|Aprovada: as OTs de execução são liberadas.|Faltou peça indispensável: a OS espera.|A peça chegou: volta para a execução.|Fechar exige as OTs obrigatórias concluídas.|Entregar exige identificar quem retirou.|Reprovou? Sem Reparo. Cancelar preserva os dados.">Toda OS nasce Aberta.</p>
   <button class="act-btn" data-next style="left:1400px;top:90px" data-cls="||||||||hide"><svg class="ico" viewBox="0 0 48 48"><use href="#i-arrow"/></svg><span data-txt="Iniciar diagnóstico|Enviar orçamento|Cliente aprovou|Faltou uma peça|A peça chegou|Concluir as OTs|Cliente retirou|E se reprovar?|">Iniciar diagnóstico</span></button>
@@ -851,71 +813,15 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, figura 15 · versão simplificada (completa no apêndice)</p>
   <aside class="notes">
-    <p><strong>27 · EDUARDO · 16:30–17:35 (1:05)</strong></p>
+    <p><strong>20 · EDUARDO</strong></p>
     <p><b>Fala:</b> A OS funciona como um rastreio de encomenda: ela passa por situações, e o sistema não deixa pular etapa. Toda OS nasce Aberta. O diagnóstico gera um orçamento. Sem o cliente aprovar, nada é executado. Se faltar peça, a OS espera. Para fechar, todas as tarefas precisam estar concluídas. Para entregar, registramos quem retirou. Se o cliente reprovar, vai para Sem Reparo. E cancelar não apaga nada.</p>
     <p><b>Interação:</b> o botão roxo (ou →) avança a OS — 8 cliques.</p>
     <p><b>Ponte (→ Paloma):</b> “Para guardar tudo isso, precisamos organizar os dados.”</p>
   </aside>
 </section>
 
-<!-- ===================== 23 · DADOS -->
-<section id="dados" data-n="28" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">Nenhum histórico <span class="mk">se perde</span></h2>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
-    <g stroke="#B9B1FF" stroke-width="5" fill="none" stroke-linecap="round">
-      <path class="draw on1" pathLength="1" d="M370 470 H460"/><path class="draw on1" pathLength="1" d="M760 470 H870"/>
-      <path class="draw on2" pathLength="1" d="M1300 470 H1400"/>
-      <path class="draw on2" pathLength="1" d="M960 532 C960 650 600 640 560 730"/><path class="draw on2" pathLength="1" d="M1080 532 V730"/><path class="draw on2" pathLength="1" d="M1500 540 C1500 640 1560 640 1560 730"/>
-    </g>
-  </svg>
-  <div class="A ent on1 pop" style="left:110px;top:400px"><i data-ico="d-store"></i>Cliente</div>
-  <div class="A ent on1 pop d2" style="left:460px;top:400px"><i data-ico="d-laptop"></i>Equipamento</div>
-  <div class="A ent main" style="left:870px;top:360px"><i data-ico="d-paper"></i><div><div class="os plain" data-id="os" style="font-size:32px">OS-0042</div><p class="fk" data-cls="|||hl">os_origem_id (FK)</p><p class="loopic on3 pop">↺ retorno · 0..1 : 0..N</p></div></div>
-  <div class="A ent on2 pop" style="left:1400px;top:400px"><i data-ico="d-tools"></i>OT</div>
-  <div class="A ent soft on2 pop d2" style="left:420px;top:730px"><i data-ico="d-clock"></i>Histórico</div>
-  <div class="A ent soft on2 pop d3" style="left:920px;top:730px"><i data-ico="d-coins"></i>Orçamento</div>
-  <div class="A ent soft on2 pop d4" style="left:1420px;top:730px"><i data-ico="d-doc"></i>Laudo</div>
-  <span class="A card mult on1 pop d3" style="left:358px;top:400px">1 : 0..N</span>
-  <span class="A card mult on1 pop d4" style="left:740px;top:400px">0..1 : 0..N</span>
-  <span class="A card mult on2 pop d2" style="left:1300px;top:400px">1 : 1..N</span>
-  <span class="A card mult on2 pop d3" style="left:700px;top:640px">1 : 0..N</span>
-  <span class="A card mult on2 pop d4" style="left:1100px;top:640px">1 : 0..N</span>
-  <span class="A card mult on2 pop d5" style="left:1540px;top:640px">1 : 0..1</span>
-  <div class="A groups on3 rise" style="left:96px;top:900px"><b>36 tabelas</b><span class="g1">cadastros e abertura</span><span class="g2">execução e históricos</span><span class="g3">orçamento, contratos, pagamentos</span><span class="g4">usuários e auditoria</span></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src" style="left:auto;right:96px;top:120px;bottom:auto;text-align:right;max-width:600px">Fonte: TCC FieldOS, cap. 7 · recorte (desenho completo no apêndice)</p>
-  <aside class="notes">
-    <p><strong>28 · PALOMA</strong></p>
-    <p><b>Fala:</b> Este é o coração do banco. Cliente, Equipamento, OS e as tabelas ligadas à OS. Os números nas setas são as multiplicidades. Cliente “1 : 0..N” Equipamento: um cliente pode ter nenhum ou vários equipamentos. Equipamento “0..1 : 0..N” OS: um equipamento pode ter várias OS. OS “1 : 1..N” Tarefa: toda OS tem pelo menos uma tarefa. OS “1 : 0..N” Histórico e Orçamento: uma OS pode ter vários registros de histórico e várias versões de orçamento. Tarefa “1 : 0..1” Laudo: cada tarefa tem no máximo um laudo.</p>
-    <p>E o laço do retorno: o campo os_origem_id dentro da própria OS aponta para a OS original. “0..1 : 0..N”: uma OS nova pode ter uma origem ou nenhuma, e uma OS antiga pode gerar vários retornos.</p>
-    <p><b>Montagem automática:</b> 1 cliente → equipamento → OS · 2 tarefa, histórico, orçamento, laudo · 3 o laço do retorno e os 4 grupos.</p>
-    <p><b>Ponte:</b> “E estas são todas as tabelas.”</p>
-  </aside>
-</section>
-
-<!-- ===================== 25 · AS 36 TABELAS -->
-<section id="tabelas" data-n="29" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:70px">As <span class="mk">36 tabelas</span>, em 4 grupos</h2>
-  <p class="A sub" style="left:96px;top:166px;margin:0">o modelo de dados completo (diagramas nas figuras 16 a 19)</p>
-  <div class="A" style="left:96px;top:240px;width:410px;height:560px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px;border-top:10px solid #5B4BFF"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:24px">Cadastros e abertura</span><b style="font-size:34px;color:#5B4BFF">12</b></p><ul style="font-size:20px;line-height:1.5;margin:0;padding:0 0 0 22px;font-family:var(--mono,monospace);color:#2A2660"><li>Cliente</li><li>ClienteContato</li><li>Equipamento</li><li>FotoEquipamento</li><li>CategoriaEquipamento</li><li>ModeloEquipamento</li><li>TipoAtendimento</li><li>TipoIncidente</li><li>TipoOT</li><li>TipoAtendimentoTipoOT</li><li>OrdemServico</li><li>EnderecoAtendimento</li></ul></div>
-  <div class="A" style="left:536px;top:240px;width:410px;height:560px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px;border-top:10px solid #22C3A0"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:24px">Execução e históricos</span><b style="font-size:34px;color:#5B4BFF">10</b></p><ul style="font-size:20px;line-height:1.5;margin:0;padding:0 0 0 22px;font-family:var(--mono,monospace);color:#2A2660"><li>OrdemTecnica</li><li>LaudoTecnico</li><li>FotoOT</li><li>PausaOT</li><li>PecaSolicitada</li><li>ModeloChecklist</li><li>ItemChecklist</li><li>RespostaChecklist</li><li>HistoricoOS</li><li>HistoricoOT</li></ul></div>
-  <div class="A" style="left:976px;top:240px;width:410px;height:560px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px;border-top:10px solid #FFB72E"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:24px">Orçamento e pagamento</span><b style="font-size:34px;color:#5B4BFF">6</b></p><ul style="font-size:20px;line-height:1.5;margin:0;padding:0 0 0 22px;font-family:var(--mono,monospace);color:#2A2660"><li>TabelaPreco</li><li>Orcamento</li><li>ItemOrcamento</li><li>DecisaoOrcamento</li><li>Contrato</li><li>Pagamento</li></ul></div>
-  <div class="A" style="left:1414px;top:240px;width:410px;height:560px;box-sizing:border-box;background:#fff;border-radius:26px;box-shadow:0 12px 34px rgba(42,38,96,.10);padding:22px 28px;border-top:10px solid #FF6F59"><p style="font-family:var(--disp);font-size:28px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:24px">Usuários e controle</span><b style="font-size:34px;color:#5B4BFF">8</b></p><ul style="font-size:20px;line-height:1.5;margin:0;padding:0 0 0 22px;font-family:var(--mono,monospace);color:#2A2660"><li>Empresa</li><li>Usuario</li><li>UsuarioPerfil</li><li>Assinatura</li><li>AssinaturaOS</li><li>LogAtividade</li><li>ConfigNotificacao</li><li>Arquivo</li></ul></div>
-  <div class="A" style="left:96px;top:822px;width:1728px;box-sizing:border-box;padding:16px 26px;border-radius:22px;background:#fff;border:3px solid #E4E0FA;font-size:21px;line-height:1.45;color:#2A2660">
-    <b style="font-family:var(--disp);font-size:23px">Como ler as setas:</b> &nbsp;<b>1</b> = exatamente um · <b>0..1</b> = nenhum ou um · <b>0..N</b> = nenhum ou vários · <b>1..N</b> = pelo menos um<br>
-    Ex.: <b>Cliente 1 : 0..N Equipamento</b> = cada equipamento é de 1 cliente; um cliente pode ter nenhum ou vários equipamentos. &nbsp;<b>PK</b> = identificador da linha · <b>FK</b> = campo que aponta para outra tabela.
-  </div>
-  <p class="src">Fonte: TCC FieldOS, quadros 31 e 32; figuras 16–19</p>
-  <aside class="notes">
-    <p><strong>29 · PALOMA</strong></p>
-    <p><b>Fala:</b> O banco tem 36 tabelas em quatro grupos. Cadastros e abertura, com 12: cliente, equipamento, os tipos de atendimento e a própria OS. Execução e históricos, com 10: a tarefa do técnico, laudo, fotos, pausas, peças, checklist e os históricos de mudança da OS e da tarefa. Orçamento e pagamento, com 6. E usuários e controle, com 8: empresa, usuários, perfis, assinatura e o log de atividades.</p>
-    <p>Para ler as setas: “1 : 0..N” quer dizer “um para nenhum ou vários”. Um cliente pode ter nenhum ou vários equipamentos, mas cada equipamento pertence a um cliente. Já a OS é “1 : 1..N” com a tarefa: toda OS tem pelo menos uma tarefa, porque a primeira nasce junto.</p>
-    <p><b>Se perguntarem:</b> PK é a chave primária, o id que identifica cada linha. FK é a chave estrangeira, o campo que aponta para outra tabela — por exemplo, cliente_id dentro de Equipamento. A integridade referencial garante que uma OS nunca aponte para um equipamento que não existe. Os históricos só aceitam inclusão: ninguém edita nem apaga. As regras de exclusão (R1 e R2) estão no quadro 32.</p>
-  </aside>
-</section>
-
 <!-- ===================== 24 · RASTREABILIDADE -->
-<section id="rastreabilidade" data-n="30" data-timing="60" class="dark" data-auto-animate data-background-color="#17153A">
+<section id="rastreabilidade" data-n="21" data-timing="60" class="dark" data-auto-animate data-background-color="#17153A">
   <h2 class="A h" style="left:96px;top:90px">Cada teste tem <span class="mk">origem</span></h2>
   <p class="A sub" style="left:96px;top:186px;margin:0">um fio liga cada decisão</p>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
@@ -933,7 +839,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src">Fonte: TCC FieldOS, quadro 30; apêndice C</p>
   <aside class="notes">
-    <p><strong>30 · PALOMA · 18:35–19:35 (1:00)</strong></p>
+    <p><strong>21 · PALOMA</strong></p>
     <p><b>Fala:</b> Nada no sistema existe “porque sim”. Um exemplo: na pesquisa deu empate sobre o equipamento que volta — 13 a 13. Isso virou dois requisitos, depois duas ações no sistema, depois o campo “OS de origem” no banco e, por fim, dois testes. Se alguém perguntar “de onde veio este teste?”, a resposta é: da pesquisa.</p>
     <p><b>Montagem automática:</b> 4 acendem as contas do colar · 5º: uma faísca volta do teste até a pesquisa.</p>
     <p><b>Ponte (→ Eduardo):</b> “E com qual tecnologia isso será construído?”</p>
@@ -941,99 +847,96 @@
 </section>
 
 <!-- ===================== 25 · TECNOLOGIA -->
-<section id="tecnologia" data-n="31" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">Três peças, como um <span class="mk">restaurante</span></h2>
-  <p class="A sub" style="left:96px;top:186px;margin:0">e as ferramentas de cada uma · gratuitas ou de baixo custo, muito usadas no mercado</p>
-  <div class="A tcol on1 rise" style="left:96px;top:290px">
-    <div class="hd"><i data-ico="d-ui"></i><div><b>Tela · o salão</b><span>onde o usuário clica</span></div></div>
-    <ul><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>React Router</li><li>TanStack Query</li><li>React Hook Form + Zod</li><li class="host">no ar pela Vercel</li></ul>
-  </div>
-  <div class="A tcol on2 rise" style="left:536px;top:290px">
-    <div class="hd"><i data-ico="d-api"></i><div><b>Servidor · o garçom</b><span>leva o pedido, confere as regras</span></div></div>
-    <ul><li>Node.js</li><li>NestJS</li><li>TypeScript</li><li>JWT + senha em hash</li><li>OpenAPI / Swagger</li><li>Redis + BullMQ <small>fila</small></li><li class="host">no ar pelo Render</li></ul>
-  </div>
-  <div class="A tcol on3 rise" style="left:976px;top:290px">
-    <div class="hd"><i data-ico="d-server"></i><div><b>Banco · a cozinha</b><span>onde tudo fica guardado</span></div></div>
-    <ul><li>MySQL</li><li>Prisma <small>consultas, migrações, transações</small></li><li class="host">banco gerenciado, com backup</li></ul>
-  </div>
-  <div class="A tcol on3 rise d3" style="left:1416px;top:290px">
-    <div class="hd"><i data-ico="d-link"></i><div><b>Serviços de fora</b><span>o que não vale fazer em casa</span></div></div>
-    <ul><li>Cloudflare R2 <small>fotos</small><em>novo</em></li><li>Resend <small>e-mails</small></li><li>Asaas <small>cobrança</small><em>novo</em></li><li>consulta de CEP</li></ul>
-  </div>
+<section id="tecnologia" data-n="22" data-timing="65" data-auto-animate data-background-color="#F5F3FF">
+  <h2 class="A h" style="left:96px;top:80px">Três peças, como um <span class="mk">restaurante</span></h2>
+  <p class="A sub" style="left:96px;top:176px;margin:0">as ferramentas de cada uma · e um clique em “aprovar” passando por elas</p>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
-    <g stroke="#C9C2F5" stroke-width="5" fill="none" stroke-linecap="round"><path class="draw on2" pathLength="1" d="M478 330 H522" stroke-dasharray="1"/><path class="draw on3" pathLength="1" d="M918 330 H962" stroke-dasharray="1"/><path class="draw on3" pathLength="1" d="M1358 330 H1402" stroke-dasharray="1"/></g>
+    <g stroke="#C9C2F5" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 14">
+      <path class="on2" d="M556 420 H646"/><path class="on3" d="M1110 380 L1196 330"/><path class="on3" d="M1110 500 L1196 650"/><path class="on3" d="M1490 660 C1515 660 1515 520 1538 520"/>
+    </g>
   </svg>
-  <div class="A qual on4 rise" style="left:96px;top:700px;width:1728px"><b>Qualidade</b><span>Jest</span><span>Supertest</span><span>Vitest</span><span>Testing Library</span><span>Playwright</span><span>ESLint</span><span>Prettier</span></div>
-  <div class="A flow2 on4 rise d3" style="left:96px;top:830px;width:1728px"><b>Como conversam</b><span>Tela</span><i>HTTPS + JWT →</i><span>Servidor</span><i>Prisma →</i><span>Banco</span><i>·</i><span>Servidor</span><em>tarefa pesada →</em><span class="y">Fila</span><em>→</em><span>R2 · Resend</span></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, quadros 7 e 34; figura 25 · “novo” = sugerido depois do TCC (fotos e cobrança)</p>
+  <div class="A tn on1 rise" style="left:96px;top:270px;width:460px">
+    <div class="hd"><i data-ico="d-ui"></i><div><b>Tela · o salão</b><span>onde o usuário clica</span></div></div>
+    <ul><li>React</li><li>TypeScript</li><li>Vite</li><li>Tailwind</li><li>React Router</li><li>TanStack Query</li><li>RHF + Zod</li><li class="host">Vercel</li></ul>
+  </div>
+  <div class="A tn on2 rise" style="left:650px;top:270px;width:460px">
+    <div class="hd"><i data-ico="d-api"></i><div><b>Servidor · o garçom</b><span>leva o pedido, confere as regras</span></div></div>
+    <ul><li>Node.js</li><li>NestJS</li><li>TypeScript</li><li>JWT + hash</li><li>OpenAPI / Swagger</li><li class="host">Render</li></ul>
+  </div>
+  <div class="A tn on3 rise" style="left:1200px;top:250px;width:290px">
+    <div class="hd"><i data-ico="d-server"></i><div><b>Banco · a cozinha</b></div></div>
+    <ul><li>MySQL</li><li>Prisma <small>transações</small></li><li class="host">backup</li></ul>
+  </div>
+  <div class="A tn q on3 rise d2" style="left:1200px;top:600px;width:290px">
+    <div class="hd"><i data-ico="d-list"></i><div><b>Fila</b><span>tarefas pesadas</span></div></div>
+    <ul><li>Redis + BullMQ</li></ul>
+  </div>
+  <div class="A tn on3 rise d4" style="left:1540px;top:250px;width:284px">
+    <div class="hd"><i data-ico="d-link"></i><div><b>Serviços de fora</b></div></div>
+    <ul class="col"><li>Cloudflare R2 <small>fotos</small><em>novo</em></li><li>Resend <small>e-mails</small></li><li>Asaas <small>cobrança</small><em>novo</em></li><li>consulta de CEP</li></ul>
+  </div>
+  <div class="A qual on4 rise" style="left:96px;top:880px;width:1728px"><b>Qualidade</b><span>Jest</span><span>Supertest</span><span>Vitest</span><span>Testing Library</span><span>Playwright</span><span>ESLint</span><span>Prettier</span></div>
+  <div class="pk" data-mv="460 470 h|460 470 h|460 470 h|460 470 h|460 470 h|650 470|650 470 h|650 470 h|650 470 h|650 470 h">aprovar · JWT</div>
+  <div class="A chk on5 rise d4" style="left:660px;top:610px"><p><span>✓</span> crachá válido</p><p><span>✓</span> perfil: vendedor</p><p><span>✓</span> orçamento na validade</p></div>
+  <div class="pk" data-mv="1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1110 400 h|1200 360|1200 360 h|1200 360 h|1200 360 h">grava junto</div>
+  <p class="A note2 sm on6 rise d3" style="left:660px;top:740px;width:420px">decisão + OTs numa transação: <b>tudo ou nada</b></p>
+  <div class="pk back" data-mv="650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|650 560 h|320 650|320 650|320 650">✓ aprovado &lt; 2 s</div>
+  <p class="A note2 on7 rise d3" style="left:96px;top:700px;width:460px">o vendedor vê “aprovado” <b>em até 2 segundos</b></p>
+  <div class="pk q" data-mv="1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1110 520 h|1190 690|1190 690 h">tarefa</div>
+  <p class="A note2 sm on8 rise d3" style="left:1200px;top:790px;width:300px">em segundo plano: <b>a tela não espera</b></p>
+  <div class="pk q" data-mv="1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1490 660 h|1640 610">PDF · e-mail</div>
+  <div class="A lgd sm on9 rise d4" style="left:1540px;top:700px"><p><i class="sw s1"></i><b>síncrono</b> · espera</p><p><i class="sw s2"></i><b>assíncrono</b> · roda depois</p></div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, quadros 7 e 34; figura 25; UC07, RF31–34, RNF06–07 · simulação ilustrativa · “novo” = sugerido depois do TCC</p>
   <aside class="notes">
-    <p><strong>31 · EDUARDO</strong></p>
+    <p><strong>22 · EDUARDO</strong></p>
     <p><b>Fala:</b> O sistema tem três peças, como um restaurante. (clique) A tela é o salão, onde o usuário clica: feita em React com TypeScript, e fica no ar pela Vercel. (clique) O servidor é o garçom: leva o pedido e confere as regras. É feito em NestJS, com login por JWT, senha em hash e uma fila (Redis e BullMQ) para tarefas pesadas, como gerar PDF e mandar e-mail. (clique) O banco é a cozinha: MySQL, com o Prisma fazendo a ponte. E alguns serviços de fora: fotos no Cloudflare R2, e-mails pelo Resend e a cobrança das assinaturas pelo Asaas. (clique) Para garantir a qualidade, os testes usam Jest, Supertest, Vitest e Playwright.</p>
+    <p><b>Simulação (passos 5–9):</b> (clique) o vendedor clica em aprovar: o pedido vai com o crachá JWT e o servidor confere crachá, perfil e validade · (clique) grava a decisão e as OTs juntas, numa transação: tudo ou nada · (clique) o vendedor vê “aprovado” em até 2 segundos · (clique) o que é pesado vai para a fila · (clique) e a fila gera o PDF e manda o e-mail, sem a tela esperar.</p>
     <p><b>Por que o Cloudflare R2 para as fotos?</b> O TCC prevê guardar arquivos no próprio banco quando não há um serviço de armazenamento (entidade Arquivo) e reserva US$ 5 por mês para “banco e arquivos”, mas não escolhe um serviço. Fotos de antes e depois crescem rápido e deixariam o banco pesado e o backup lento. O R2 guarda arquivos à parte: 10 GB por mês grátis, sem cobrar para abrir as fotos, e depois US$ 0,015 por GB. Com fotos comprimidas (~300 KB, 4 por OS), 10 GB são cerca de 8 mil OS. E ele usa o padrão S3, então dá para trocar de fornecedor sem reescrever o sistema. <b>Recomendação:</b> vale citar, deixando claro que é uma escolha posterior ao TCC.</p>
     <p><b>Se perguntarem do Supabase ou do Firebase:</b> são backends prontos. Avaliamos, mas mantivemos NestJS + MySQL porque é o que o TCC especifica e dá controle total das regras no servidor.</p>
   </aside>
 </section>
 
-<!-- ===================== NOVO · SIMULAÇÃO DA ARQUITETURA -->
-<section id="simulacao" data-n="32" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
-  <h2 class="A h" style="left:96px;top:90px">Um clique, por dentro: <span class="mk">aprovar</span></h2>
-  <p class="A sub" style="left:96px;top:186px;margin:0">simulação do caso de uso UC07 passando pela arquitetura</p>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
-    <g stroke="#D6D0F7" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 14">
-      <path d="M396 500 H600"/><path d="M900 470 L1100 380"/><path d="M900 530 L1100 700"/><path d="M1400 690 L1560 630"/><path d="M1400 750 L1560 840"/>
-    </g>
-  </svg>
-  <div class="A nd" style="left:96px;top:400px"><i data-ico="d-ui"></i><b>Tela</b><small>React · o vendedor clica “Aprovar”</small></div>
-  <div class="A nd" style="left:600px;top:400px"><i data-ico="d-api"></i><b>Servidor</b><small>NestJS · confere as regras</small></div>
-  <div class="A nd" style="left:1100px;top:260px"><i data-ico="d-server"></i><b>Banco</b><small>MySQL + Prisma</small></div>
-  <div class="A nd q" style="left:1100px;top:620px"><i data-ico="d-list"></i><b>Fila</b><small>Redis + BullMQ</small></div>
-  <div class="A nd sm" style="left:1560px;top:550px"><i data-ico="d-doc"></i><b>PDF</b><small>guardado no R2</small></div>
-  <div class="A nd sm" style="left:1560px;top:770px"><i data-ico="d-paper"></i><b>E-mail</b><small>enviado pelo Resend</small></div>
-  <div class="pk" data-mv="420 450 h|680 450|680 450 h">aprovar · crachá JWT</div>
-  <div class="pk" data-mv="880 430 h|880 430 h|1000 385|1000 385 h">grava junto</div>
-  <div class="pk back" data-mv="560 570 h|560 570 h|560 570 h|300 640|300 640">✓ aprovado</div>
-  <div class="pk q" data-mv="880 580 h|880 580 h|880 580 h|880 580 h|1020 690|1020 690 h">tarefa na fila</div>
-  <div class="pk q" data-mv="1420 680 h|1420 680 h|1420 680 h|1420 680 h|1420 680 h|1480 605">gera PDF</div>
-  <div class="pk q" data-mv="1420 760 h|1420 760 h|1420 760 h|1420 760 h|1420 760 h|1470 880">envia e-mail</div>
-  <div class="A chk on1 rise d2" style="left:600px;top:620px"><p><span>✓</span> crachá válido</p><p><span>✓</span> perfil: vendedor</p><p><span>✓</span> orçamento na validade</p></div>
-  <p class="A note2 on2 rise d2" style="left:1424px;top:290px;width:400px">decisão + OTs de execução numa transação: <b>tudo ou nada</b> · clique duplo não duplica</p>
-  <p class="A note2 on3 rise d2" style="left:96px;top:690px;width:440px">o vendedor vê “aprovado” <b>em até 2 segundos</b></p>
-  <p class="A note2 on4 rise d2" style="left:1100px;top:840px;width:300px">em segundo plano:<br><b>a tela não espera</b></p>
-  <div class="A lgd on5 rise d3" style="left:96px;top:880px"><p><i class="sw s1"></i><b>síncrono</b> · o usuário espera a resposta</p><p><i class="sw s2"></i><b>assíncrono</b> · vai para a fila e roda depois</p></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Simulação ilustrativa · TCC FieldOS: UC07, RF31, RF33, RF34, RNF06, RNF07, CT10, CT15; quadro 34 (Redis e BullMQ, quando necessários)</p>
-  <aside class="notes">
-    <p><strong>32 · EDUARDO</strong></p>
-    <p><b>Fala:</b> Vamos ver um clique por dentro: o vendedor aprova um orçamento. (clique) A tela manda o pedido com o crachá, o JWT. O servidor confere: o crachá é válido, a pessoa é vendedor e o orçamento está na validade. (clique) Então o banco grava a decisão e cria as OTs de execução numa transação: ou grava tudo, ou nada. Se clicarem duas vezes, não duplica. (clique) O vendedor vê “aprovado” em até 2 segundos. (clique) O que é pesado vai para uma fila: (clique) gerar o PDF, que fica guardado no R2, e mandar o e-mail pelo Resend. Isso roda em segundo plano, sem travar a tela.</p>
-    <p><b>Tipos de processamento:</b> síncrono é quando o usuário espera a resposta (aprovar). Assíncrono é quando a tarefa entra numa fila e roda depois (PDF e e-mail). O TCC prevê Redis e BullMQ “quando necessários”, sem serem obrigatórios no fluxo básico.</p>
-  </aside>
-</section>
-
 <!-- ===================== 26 · SEGURANÇA -->
-<section id="seguranca" data-n="33" data-timing="50" class="dark" data-auto-animate data-background-color="#17153A">
+<section id="seguranca" data-n="23" data-timing="50" class="dark" data-auto-animate data-background-color="#17153A">
   <h2 class="A h" style="left:96px;top:90px">Cada um vê <span class="mk">só o que pode</span></h2>
   <p class="A sub" style="left:96px;top:186px;margin:0">quem é você · o que pode ver · o que ficou registrado</p>
-  <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
+  <svg class="A off3" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <path d="M120 600 H1800" stroke="#34306E" stroke-width="40" stroke-linecap="round"/>
   </svg>
-  <div class="A gate" style="left:520px"><i data-ico="d-lock"></i><b>Login</b><small>quem é você?</small></div>
-  <div class="A gate" style="left:960px"><i data-ico="d-shield"></i><b>Permissão</b><small>o que você pode ver?</small></div>
-  <div class="A gate" style="left:1400px"><i data-ico="d-doc"></i><b>Registro</b><small>o que foi feito?</small></div>
-  <div class="tok good" data-mv="80 574 h|1610 574|1610 574">✓ permitido</div>
-  <div class="tok bad" data-mv="80 574 h|80 574 h|770 574"><div class="shk2">✕ sem acesso</div></div>
+  <div class="A gate off3" style="left:520px"><i data-ico="d-lock"></i><b>Login</b><small>quem é você?</small></div>
+  <div class="A gate off3" style="left:960px"><i data-ico="d-shield"></i><b>Permissão</b><small>o que você pode ver?</small></div>
+  <div class="A gate off3" style="left:1400px"><i data-ico="d-doc"></i><b>Registro</b><small>o que foi feito?</small></div>
+  <div class="tok good off3" data-mv="80 574 h|1610 574|1610 574">✓ permitido</div>
+  <div class="tok bad off3" data-mv="80 574 h|80 574 h|770 574"><div class="shk2">✕ sem acesso</div></div>
+  <div class="A mdl on3 pop" style="left:96px;top:260px;width:900px">
+    <div class="mdl-h"><p><span>USUÁRIOS · RF05</span>Novo usuário</p><i>✕</i></div>
+    <div class="mdl-g">
+      <label>Nome<b>Marcos Andrade</b></label>
+      <label>E-mail<b>marcos@assistencia.com.br</b></label>
+      <label class="w2">Perfis <small style="font-weight:400;color:#8EA2B8">· pode marcar mais de um</small><span class="pf"><u>Atendente</u><u class="on on3 pop d6">✓ Técnico</u><u>Vendedor</u><u>Gestor</u><u class="on on3 pop d4">✓ Administrador</u></span></label>
+      <label>Situação<b class="seg"><u class="on">Ativo</u><u>Inativo</u></b></label>
+      <label>Senha inicial<b>enviada por e-mail · troca no 1º acesso</b></label>
+    </div>
+    <div class="mdl-f"><span class="ghost">Cancelar</span><span>Salvar usuário</span></div>
+  </div>
+  <div class="A secn on3" style="left:1060px;top:280px">
+    <p class="on3 slideR d6"><b>Perfis se somam</b><span>administrador + técnico na mesma pessoa (CT20)</span></p>
+    <p class="on3 slideR d8"><b>O servidor confere</b><span>a cada pedido, não só na tela</span></p>
+    <p class="on3 slideR d10"><b>Inativar, não apagar</b><span>quem sai perde o acesso; o histórico fica</span></p>
+  </div>
   <div class="A chips" style="left:96px;top:830px"><span>senha guardada embaralhada</span><span>conexão segura</span><span>cada perfil vê só o seu</span><span>histórico de ações</span><span>LGPD como requisito</span></div>
-  <span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, RF01, RF04, RF06 · LGPD tratada como requisito, sem declarar certificação</p>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, RF01, RF04–06; CT20 · LGPD tratada como requisito, sem declarar certificação</p>
   <aside class="notes">
-    <p><strong>33 · EDUARDO · 20:40–21:30 (0:50)</strong></p>
+    <p><strong>23 · EDUARDO</strong></p>
     <p><b>Fala:</b> A segurança funciona como a entrada de um prédio, com três portões. O login é a portaria: confirma quem você é. A permissão é o crachá: mesmo logado, o sistema confere se o seu perfil pode ver aquela OS. E o registro é a câmera: tudo o que é feito fica anotado. As senhas são guardadas embaralhadas, a conexão é segura, e a LGPD foi tratada como requisito — sem dizer que somos certificados.</p>
-    <p><b>Montagem automática:</b> 1 um acesso permitido passa pelos três portões · 2 um acesso indevido é barrado na permissão.</p>
+    <p><b>Complemento (passo 3):</b> e quem dá esse crachá é o administrador, no cadastro de usuário (RF05): nome, e-mail e os perfis — atendente, técnico, vendedor, gestor e administrador. Os perfis se somam: a mesma pessoa pode ser administrador e técnico (CT20). O servidor confere a permissão a cada pedido. E quem sai é inativado, não apagado: perde o acesso e o histórico fica.</p><p><b>Montagem automática:</b> 1 um acesso permitido passa pelos três portões · 2 um acesso indevido é barrado na permissão · 3 o cadastro de usuário com perfis.</p>
   </aside>
 </section>
 
 <!-- ===================== 27 · TESTES -->
-<section id="testes" data-n="34" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
+<section id="testes" data-n="24" data-timing="60" data-auto-animate data-background-color="#F5F3FF">
   <h2 class="A h" style="left:96px;top:90px">47 testes antes de <span class="mk">entregar</span></h2>
   <p class="A sub" style="left:96px;top:186px;margin:0"><b style="color:var(--ink)">47 casos planejados</b> · resultados esperados, ainda não executados</p>
   <div class="A pyr" style="left:96px;top:330px">
@@ -1051,7 +954,7 @@
   <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
   <p class="src" style="left:auto;right:96px;top:120px;bottom:auto;text-align:right;max-width:560px">Fonte: TCC FieldOS, cap. 9; quadros 36–38 · nenhuma métrica medida ainda</p>
   <aside class="notes">
-    <p><strong>34 · EDUARDO · 21:30–22:30 (1:00)</strong></p>
+    <p><strong>24 · EDUARDO</strong></p>
     <p><b>Fala:</b> Como vamos provar que funciona? Planejamos 47 testes, que serão rodados na construção. Eles vão de baixo para cima: primeiro cada regra sozinha, depois as partes conversando, e no topo um teste que usa o sistema como uma pessoa usaria.</p>
     <p>Um exemplo: se alguém clicar duas vezes em “aprovar orçamento”, o sistema cria a tarefa uma vez só. Outros exemplos: a agenda recusa horário sobreposto; a OS e a primeira OT são gravadas juntas ou nada é gravado; sem login, o servidor recusa. As metas são responder em até 2 segundos, ter menos de 1% de falhas, abrir uma OS em menos de 5 minutos e 100% dos testes essenciais aprovados. Nada disso foi medido ainda.</p>
     <p><b>Montagem automática:</b> 1 a pirâmide · 2 primeira aprovação (1 tarefa) · 3 segunda aprovação (continua 1) · 4 metas.</p>
@@ -1060,7 +963,7 @@
 </section>
 
 <!-- ===================== 28 · O QUE FALTA -->
-<section id="falta" data-n="35" data-timing="55" class="dark" data-auto-animate data-background-color="#17153A">
+<section id="falta" data-n="25" data-timing="55" class="dark" data-auto-animate data-background-color="#17153A">
   <h2 class="A h" style="left:96px;top:90px">Rumo a <span class="mk">2027</span></h2>
   <svg class="A" style="left:0;top:0" width="1920" height="1080" aria-hidden="true">
     <path d="M150 380 C600 260 1100 470 1700 330" stroke="#34306E" stroke-width="30" fill="none" stroke-linecap="round"/>
@@ -1070,22 +973,27 @@
   <i class="A on1 pop" data-ico="d-flag" style="left:1660px;top:190px;width:150px;height:150px;transition-delay:1.4s"></i>
   <div class="A mile r on1" style="left:1700px;top:380px;transition-delay:1.4s"><b>2027</b><span>construir e testar · até junho</span></div>
   <div class="rider" data-odp="start|end|end" data-path="M150 380 C600 260 1100 470 1700 330"><i data-ico="d-rocket" style="display:block;width:110px;height:110px;rotate:90deg"></i></div>
-  <div class="A flips" style="left:96px;top:540px">
+  <div class="A flips sm" style="left:96px;top:600px">
     <div class="flip"><div class="fr"><span>risco 1</span><b>Prazo</b></div><div class="bk"><span>✓</span><b>fazer primeiro o essencial</b></div></div>
     <div class="flip d2"><div class="fr"><span>risco 2</span><b>Banco de dados</b></div><div class="bk"><span>✓</span><b>testar antes e ter um plano B</b></div></div>
     <div class="flip d3"><div class="fr"><span>risco 3</span><b>Segurança</b></div><div class="bk"><span>✓</span><b>testar quem pode ver o quê</b></div></div>
   </div>
-  <span class="fragment mk"></span><span class="fragment mk"></span>
-  <p class="src">Fonte: TCC FieldOS, cap. 4 e 9 · fora desta etapa: uso real e modo offline</p>
+  <div class="A pilot on3 rise" style="left:96px;top:818px;width:1728px">
+    <i data-ico="d-store" class="pil-ic"></i>
+    <div class="pil-t"><span>PRIMEIRO PILOTO</span><b>Black Color</b><small>assistência técnica em Pitangueiras (SP) · contato: Everton Cardoso</small></div>
+    <div class="pil-c"><em class="on3 pop d4">uso gratuito</em><em class="on3 pop d6">testar os 14 casos de uso</em><em class="on3 pop d8">antes de vender</em></div>
+  </div>
+  <span class="fragment mk"></span><span class="fragment mk"></span><span class="fragment mk"></span>
+  <p class="src">Fonte: TCC FieldOS, cap. 4 e 9 · piloto: acordo com o parceiro · modo offline fora desta etapa</p>
   <aside class="notes">
-    <p><strong>35 · PALOMA · 22:30–23:25 (0:55)</strong></p>
+    <p><strong>25 · PALOMA</strong></p>
     <p><b>Fala:</b> 2026 foi o projeto no papel. Em 2027, até junho, construímos e testamos, com revisões com o orientador. Mapeamos três riscos e o que fazer com cada um: prazo — fazer primeiro o essencial; banco de dados — testar antes e ter um plano B; segurança — testar quem pode ver o quê. Uso real e modo offline ficam fora desta etapa.</p>
-    <p><b>Montagem automática:</b> 1 o foguete vai até 2027 · 2 os riscos viram e mostram a solução.</p>
+    <p><b>Complemento (passo 3):</b> e o primeiro piloto já tem nome: a Black Color, assistência técnica de Pitangueiras, com o Everton Cardoso como contato. Eles usam de graça, e ali testamos os 14 casos de uso na vida real antes de vender.</p><p><b>Montagem automática:</b> 1 o foguete vai até 2027 · 2 os riscos viram e mostram a solução · 3 o piloto.</p>
   </aside>
 </section>
 
 <!-- ===================== 29 · FIM -->
-<section id="fim" data-n="36" data-noacts data-timing="35" class="dark" data-auto-animate data-background-color="#17153A">
+<section id="fim" data-n="26" data-noacts data-timing="35" class="dark" data-auto-animate data-background-color="#17153A">
   <style>#fim .A,#fim .frag{transition:opacity .45s ease}#fim.s2 .A,#fim.s2 .frag{opacity:0!important;pointer-events:none}</style>
   <h2 class="A h" style="left:96px;top:180px;width:1000px;font-size:96px">Do atendimento espalhado à <span class="mk">OS conectada</span></h2>
   <p class="A sub" style="left:96px;top:530px">Uma OS. Um histórico. Uma visão.</p>
@@ -1103,7 +1011,7 @@
   </div>
   <span class="fragment mk"></span><span class="fragment mk"></span>
   <aside class="notes">
-    <p><strong>36 · PALOMA · 23:25–24:00 (0:35)</strong></p>
+    <p><strong>26 · PALOMA</strong></p>
     <p><b>Fala:</b> Lembram das peças soltas do começo? (clique) O resultado deste TCC é uma especificação rastreável que junta pesquisa, requisitos, dados, protótipos e testes numa só OS. O sistema pretende apoiar a organização e o acompanhamento — a eficiência real ainda não foi medida. (clique) Obrigado! Estamos à disposição da banca.</p>
     <p><b>Montagem automática:</b> 1 ficha, celular e planilha se fundem na OS-0042 Entregue · 2 marca final.</p>
     <p><b>Perguntas:</b> tecla A = apêndices.</p>
@@ -1310,7 +1218,7 @@
 <script src="vendor/reveal/reveal.js"></script>
 <script src="vendor/reveal/plugin/notes/notes.js"></script>
 <script>window.FIELDOS_MANUAL = true;</script>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=17"></script>
 <script src="remote.js?v=3"></script>
 </body>
 </html>

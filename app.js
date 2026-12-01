@@ -1,8 +1,8 @@
 /* FieldOS · motor da apresentação (Reveal.js) — somente apresentação, não é o produto. */
 (function () {
   'use strict';
-  var ACTS = [['Problema', 2, 6], ['Proposta', 7, 17], ['Negócio', 18, 23], ['Engenharia', 24, 35]];
-  var TOTAL = 36;
+  var ACTS = [['Problema', 2, 5], ['Proposta', 6, 12], ['Negócio', 13, 16], ['Engenharia', 17, 25]];
+  var TOTAL = 26;
   var isPrint = /print-pdf/gi.test(location.search);
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hooks = {};
@@ -222,7 +222,7 @@
   /* ---------- montagem automática: cada parte aparece no tempo da fala (roteiro) ---------- */
   // ritmo fixo: começa logo e monta uma parte a cada poucos segundos até a tela final
   var FIRST = 2, GAP = 4, GAP_DADOS = 5.5;
-  var DADOS = { 'pesquisa': 1, 'caminho-problema': 1, 'retorno': 1, 'preco': 1, 'simulador': 1, 'aquisicao': 1, 'dados': 1, 'testes': 1 };
+  var DADOS = { 'pesquisa': 1, 'retorno': 1, 'preco': 1, 'simulador': 1, 'evolucao': 1, 'funcoes': 1, 'testes': 1 };
   var autoTimers = [];
   function clearAuto() { autoTimers.forEach(clearTimeout); autoTimers = []; }
   function curStep() { var f = deck.getIndices().f; return typeof f === 'number' ? f + 1 : 0; }
